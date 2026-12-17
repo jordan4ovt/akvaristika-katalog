@@ -917,17 +917,16 @@ def build():
   </div>
 </section>''')
     body = "\n".join(secs_html)
-    # Галерията включва ВСИЧКИ 44 записа: със снимка, с лого или само с име.
+    # Галерията включва ВСИЧКИ 44 записа, но плочките показват САМО лого
+    # (или само име, ако записът няма лого). Снимките на участниците стоят
+    # само в картите, като малка снимка в края на записа.
     # Всяка плочка е връзка към картата на записа (id="e-{раздел}-{slug}").
     gallery_tiles = []
     for sec_id, title, intro, entries in SECTIONS:
         for e in entries:
             slug = slugify(e["name"])
-            photo = PHOTOS.get(e["name"])
             logo = LOGOS.get(e["name"])
-            if photo:
-                inner = f'<img src="images/{esc(photo)}" alt="Снимка — {esc(e["name"])}" loading="lazy">'
-            elif logo:
+            if logo:
                 inner = f'<img class="tile-logo" src="images/logos/{esc(logo)}" alt="Лого — {esc(e["name"])}" loading="lazy">'
             else:
                 inner = f'<span class="tile-name">{esc(e["name"])}</span>'
