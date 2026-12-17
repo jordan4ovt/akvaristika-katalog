@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jordan4ovt.github.io/akvaristika-katalog/sitemap.xml
