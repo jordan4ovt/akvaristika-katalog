@@ -17,7 +17,8 @@ META_DESC = "Каталог за акваристика в България: м�
 # Снимки на участниците (папка в Drive: 1rdBSBXmXRNPTEw4eFnBFllHFiu5E30Zp,
 # изтеглени на 17.12.2026, оптимизирани в images/ — макс. 1000 px, JPEG q80).
 # Ключът е точното име на записа; стойността — файлът в images/.
-# Само 17 от 44-те записа имат снимка. Снимката стои като малък тъмбнайл
+# Само 17 уникални файла за 45-те записа (25 записа имат снимка — някои файлове
+# се ползват за няколко записа). Снимката стои като малък тъмбнайл
 # накрая на картата; записите без снимка и без лого започват направо с името.
 # Бележки по съпоставянето (виж и README.md):
 # - Aquadream / Akvatika / Kuks Aqua се срещат в два раздела — една и съща снимка и за двата записа.
@@ -42,6 +43,7 @@ PHOTOS = {
  "„Valchev farm pleco breeding“": "ValchevFarm.jpg",
  "„Аквариумни растения“ / „Растението“": "Rastenieto.jpg",
  "Онлайн магазин Aquarium Boutique": "Aquarium_Boutique.jpg",
+ "Зоомагазин Aquarium Boutique and Pet Shop": "Aquarium_Boutique.jpg",
  "Зоохрани": "Zoocentar_Zoohrani.jpg",
  "Храни „МАКСИМА“": "Maxima.jpg",
  "Ферма за африкански цихлиди на Васил Василев": "VasilVasilev_Farm.jpg",
@@ -85,10 +87,12 @@ PHOTOS = {
 # go-akvarist.png и niagara.png бяха с черен фон (грешка при първото извличане)
 # и са заменени с правилно извадените версии.
 # Записи без снимка и без лого (нямат лого в каталога и нямат официален сайт):
-# Зоомагазин Пираня (само снимка на пираня), Killiman Ltd, Diskus Fish Bulgaria,
+# Killiman Ltd, Diskus Fish Bulgaria,
 # Милчо Василев, Станислав Великов Желев, Тоньо Тонев, Димитър Дерменджиев.
+# Логото на Зоомагазин Пираня е направено от Йордан (17.12.2026) — piranya.jpg.
 LOGOS = {
  "Зоомагазини AquariumBG": "aquarium-bg.png",
+ "Зоомагазин Пираня": "piranya.jpg",
  "Фирма AquariumBG": "aquarium-bg.png",
  "Зоомагазин Fish & Pets zone": "fish-pets-zone.png",
  "Зоомагазини на „Аква Зона“": "akva-zona.png",
@@ -110,7 +114,17 @@ LOGOS = {
  "Зоомагазин Еуфория": "euforia.png",
  "„Valchev farm pleco breeding“": "valchev-farm.png",
  "Зоохрани": "zoohrani.png",
- "Онлайн магазин Aquarium Boutique": "aquarium-boutique.png",
+ "Онлайн магазин Aquarium Boutique": "aquarium-boutique.jpg",
+ "Зоомагазин Aquarium Boutique and Pet Shop": "aquarium-boutique.jpg",
+ "Diskus Fish Bulgaria": "diskus-fish-bulgaria.jpg",  # червеният дискус от тяхна снимка, с надпис — одобрено от Йордан 17.12.2026; тъмният от профилната им снимка е запазен в drafts/diskus-profile-photo-dark.jpg
+ "Милчо Василев": "milcho-vasilev.jpg",  # реалистичен анциструс с надпис — одобрено 17.12.2026
+ "Димитър Дерменджиев": "dermendzhiev.jpg",  # реалистично зеброво L-сомче с надпис — одобрено 17.12.2026
+ "Станислав Великов Желев": "zhelev.jpg",  # реалистична гупа с надпис — одобрено 17.12.2026
+ "Тоньо Тонев": "tonev.jpg",  # реалистична червена скарида с надпис — одобрено 17.12.2026
+ "Ферма за африкански цихлиди на Васил Василев": "vasil-vasilev.jpg",  # реалистична синьо-жълта цихлида с надпис — одобрено 17.12.2026
+ "Николай Кайджиев": "kaydjiev.jpg",  # реалистична аулонокара с надпис — одобрено 17.12.2026
+ "Killiman Ltd": "killiman.jpg",  # реалистична кили рибка с надпис — одобрено 17.12.2026
+ "Зоомагазин Воден свят – Waterworld": "waterworld.jpg",  # рисувана синя цихлида с надпис — одобрено 17.12.2026
  "„Аквариумни растения“ / „Растението“": "rastenieto.png",
  "Neo srimps and plants BG": "neo-shrimps.png",
  "Храни „МАКСИМА“": "maxima.png",
@@ -120,9 +134,9 @@ LOGOS = {
 }
 
 # Връзки за навигация — извадени от самия PDF каталог (линк анотациите,
-# 17.12.2026). Всеки запис, който в документа има „Навигирай с Google maps
-# или Навигирай с Waze“, получава същите две връзки. Общо 28 двойки:
-# 17 към записи и 11 към подзаписи (магазини към родителски запис).
+# 17.12.2026; допълнени от новия PDF на 18.12.2026). Всеки запис, който в документа има „Навигирай с Google maps
+# или Навигирай с Waze“, получава същите две връзки. Общо 30 двойки:
+# 18 към записи и 12 към подзаписи (магазини към родителски запис).
 # Ключ NAV: (номер на раздел, точно име на записа) -> (Google Maps, Waze).
 NAV = {
  (1, 'Зоомагазин Aqua Life'): ('https://maps.app.goo.gl/SZT4THHt7kU6GiQf6', 'https://ul.waze.com/ul?place=ChIJw01X6MCUpkARFfQvtTdrf_U&ll=42.49482870%2C27.47406480&navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location'),
@@ -135,6 +149,7 @@ NAV = {
  (1, 'Зоомагазин Ниагара'): ('https://maps.app.goo.gl/aZsXVkEfNU9g3tGL9', 'https://ul.waze.com/ul?place=ChIJu-W15NYpqUARIv_c7rgK2hc&ll=43.12292830%2C25.69025290&navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location'),
  (1, 'Зоомагазин Пираня'): ('https://maps.app.goo.gl/og8HjpAzfCCe62UZ7', 'https://ul.waze.com/ul?place=ChIJRf2_73VpqEARJSdixF_GPro&ll=42.42446390%2C25.63440880&navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location'),
  (1, 'Зоомагазин „Акватика“'): ('https://maps.app.goo.gl/mduWhcwEb4REHy6i7', 'https://ul.waze.com/ul?place=ChIJz1RYi8bRrBQRwmOF29H5TTk&ll=42.14789820%2C24.73349920&navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location'),
+ (1, 'Зоомагазин Aquarium Boutique and Pet Shop'): ('https://maps.app.goo.gl/f2Ey3Jj4LGU4TFEW9', 'https://ul.waze.com/ul?place=ChIJUdeabLRVpEARhhVCMaAuqEE&ll=43.21968810%2C27.91936740&navigate=yes&utm_campaign=live_map&utm_source=waze_website&utm_medium=lm_share_location'),
  (2, 'Diskus Fish Bulgaria'): ('https://maps.app.goo.gl/bQ7h6z8HQ3FzMKLw6', 'https://ul.waze.com/ul?place=EkPQti7Qui4g0JzQu9Cw0LTQvtGB0YIgNE1sYWRvc3QsIHVsLiAiTm92IGRlbiIsIDE3MTUgU29maWEsIEJ1bGdhcmlhIi4qLAoUChIJvSXSSc-GqkARR7FWStCS4b0SFAoSCfV7McuChqpAEWBev2kSoAAE&ll=42.63154070%2C23.37709620&navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location'),
  (2, 'Killiman Ltd'): ('https://maps.app.goo.gl/qbLtT5Sfm2AuRrfd7', 'https://ul.waze.com/ul?ll=42.65893556%2C23.24166298&navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location'),
  (2, 'База на фирма „Аква Зона“'): ('https://maps.app.goo.gl/MBV7hWUP8F79r2yF6', 'https://ul.waze.com/ul?place=ChIJK7zyn7XdqUARBKNFeiddiYs&ll=42.36785350%2C24.59428350&navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location'),
@@ -148,6 +163,7 @@ NAV = {
 SUBNAV = {
  ('Зоомагазин ЛЮСИ / Lusizoo', 'Магазин 1', 'гр. Варна, кв. Младост 1'): ('https://maps.app.goo.gl/4Dub6Jv3T7enEum4A', 'https://ul.waze.com/ul?place=ChIJxT8nfBBVpEARTTgeFhz-ahk&ll=43.23393380%2C27.87313090&navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location'),
  ('Зоомагазин ЛЮСИ / Lusizoo', 'Магазин 2', 'гр. Варна, кв. Трошево'): ('https://maps.app.goo.gl/mL8fTJc1bma6AgtX7', 'https://ul.waze.com/ul?ll=43.22375407%2C27.88047910&navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location'),
+ ('Зоомагазин ЛЮСИ / Lusizoo', 'Магазин 3', 'гр. Варна, Цветен квартал'): ('https://maps.app.goo.gl/hCHveAmBx2ReK3bJ7', 'https://ul.waze.com/ul?ll=43.22189145%2C27.91450127&navigate=yes&utm_campaign=live_map&utm_source=waze_website&utm_medium=lm_share_location'),
  ('Зоомагазини AquariumBG', 'Магазин Люлин', ''): ('https://maps.app.goo.gl/DCR2qNqCzw6AQxAh6', 'https://ul.waze.com/ul?place=ChIJl6W_C0ubqkAReBFi_UKvPqM&ll=42.72036300%2C23.25323230&navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location'),
  ('Зоомагазини AquariumBG', 'Магазин Младост', ''): ('https://maps.app.goo.gl/1piZePEwhbmeTyeX9', 'https://ul.waze.com/ul?place=ChIJAQDcvpCGqkARRcL7nogDJf0&ll=42.64893130%2C23.37226450&navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location'),
  ('Зоомагазини AquariumBG', 'Магазин Пазарджик', ''): ('https://maps.app.goo.gl/iHoTqXfFgzFMmKBP6', 'https://ul.waze.com/ul?place=ChIJR5TDFIylrBQRsa2aMoH1PDY&ll=42.18998240%2C24.32069040&navigate=yes&utm_campaign=default&utm_source=waze_website&utm_medium=lm_share_location'),
@@ -175,10 +191,12 @@ SUBNAV = {
 #   'Африкански Тетри' е покрита от автоматичния котва 'африкански тетри' в същото изречение
 # - Фирма КУКС АКВА ЕООД: 'акваскейпинг' — PDF: 'Aquascaping'; в сайта думата е на български: 'акваскейпинг'
 # - Карбон Аква: 'акваскейпинг' — PDF: '(Aquascaping)'; в сайта: '(акваскейпинг)'
-# Общо: 185 връзки в 31 записа.
+# Общо: 199 връзки в 32 записа (186 в 31 записа на 17.12.2026; +13 на 18.12.2026
+# от новия PDF — 12 в новия физически магазин на Aquarium Boutique и 1 нова
+# връзка „оборудване“ в онлайн магазина им).
 INLINE_LINKS = {
  (1, 'Зоомагазин Аквадрийм', None): [
-  ('риби,', 'https://aquadream.bg/product-category/%d1%80%d0%b8%d0%b1%d0%b8/%d0%be%d1%85%d0%bb%d1%8e%d0%b2%d0%b8/'),
+  ('риби,', 'https://aquadream.bg/product-category/%d1%80%d0%b8%d0%b1%d0%b8/'),
   ('растения,', 'https://aquadream.bg/product-category/%d0%b0%d0%ba%d0%b2%d0%b0%d1%80%d0%b8%d1%83%d0%bc%d0%bd%d0%b8-%d1%80%d0%b0%d1%81%d1%82%d0%b5%d0%bd%d0%b8%d1%8f/'),
   ('торове и препарати,', 'https://aquadream.bg/product-category/%d1%82%d0%b5%d1%81%d1%82%d0%be%d0%b2%d0%b5-%d0%bf%d1%80%d0%b5%d0%bf%d0%b0%d1%80%d0%b0%d1%82%d0%b8-%d0%bb%d0%b5%d0%ba%d0%b0%d1%80%d1%81%d1%82%d0%b2%d0%b0-%d0%b8-%d0%b2%d0%b8%d1%82%d0%b0%d0%bc%d0%b8/'),
   ('храни,', 'https://aquadream.bg/product-category/%d1%85%d1%80%d0%b0%d0%bd%d0%b8/'),
@@ -249,6 +267,25 @@ INLINE_LINKS = {
   ('аквариуми,', 'https://aquav.bg/product-category/akvariumi/'),
   ('оборудване,', 'https://aquav.bg/product-category/tehnika-za-akvariumi/'),
   ('декорация,', 'https://aquav.bg/product-category/dekoraciq-za-akvariumi/'),
+ ],
+ (1, 'Зоомагазин Aquarium Boutique and Pet Shop', None): [
+  # Връзките са от новия PDF (18.12.2026). Връзката върху думата „Viber“ е
+  # ОПРАВЕНА спрямо PDF-а: в документа е viber://chat/?number=+359898454145
+  # (с наклонена черта след chat и с некодиран +), а така Viber мълчаливо не
+  # отваря чата — правилният вид е viber://chat?number=%2B359898454145
+  # (без черта след chat, + кодиран като %2B). Йордан да оправи и линка в PDF-а.
+  ('оборудване', 'https://aquarium-boutique.com/bg/collections/aquarium-equipment'),
+  ('осветление,', 'https://aquarium-boutique.com/bg/collections/aquarium-lighting'),
+  ('филтри', 'https://aquarium-boutique.com/bg/collections/aquarium-filter'),
+  ('CO2 системи.', 'https://aquarium-boutique.com/bg/collections/co2-equipment-1'),
+  ('торове', 'https://aquarium-boutique.com/bg/collections/fertilizers'),
+  ('субстрати,', 'https://aquarium-boutique.com/bg/collections/substrates'),
+  ('камъни и корени', 'https://aquarium-boutique.com/bg/collections/aquarium-decoration'),
+  ('камъни и корени', 'https://aquarium-boutique.com/bg/collections/aquarium-decoration', 2),
+  ('живи растения', 'https://aquarium-boutique.com/bg/collections/aquarium-plants'),
+  ('храни за риби и скариди.', 'https://aquarium-boutique.com/bg/collections/fish-shrimp-food'),
+  ('аквариуми.', 'https://aquarium-boutique.com/bg/collections/aquariums'),
+  ('Viber', 'viber://chat?number=%2B359898454145'),
  ],
  (1, 'Зоомагазин Зооцентър', None): [
   ('оборудване,', 'https://zoohrani.com/ribi/ribi-oborudvane'),
@@ -349,6 +386,7 @@ INLINE_LINKS = {
  ],
  (2, 'Онлайн магазин Aquarium Boutique', None): [
   ('храни за декоративни риби,', 'https://aquarium-boutique.com/bg/collections/premium-fish-food'),
+  ('оборудване', 'https://aquarium-boutique.com/bg/collections/equipment'),
   ('аксесоари и декорации за акваристика,', 'https://aquarium-boutique.com/bg/collections/aquarium-decoration'),
   ('торове и препарати за растения.', 'https://aquarium-boutique.com/bg/collections/fertilizers'),
  ],
@@ -461,7 +499,7 @@ S1 = [
   fb="AquaDream Bulgaria", links=[("Уебсайт","https://www.aquadream.bg")], phone="0885 976 164"),
  dict(name="Зоомагазин Кукс Аква",
   addr="гр. София, ул. „Българска морава“ 99",
-  desc="Физически и онлайн магазин. Разнообразие от над 150 вида аквариумни рибки и повече от 50 вида растения, сухи и замразени храни за аквариумни обитатели. Аквариуми и цялото необходимо оборудване, аксесоари и декорация за тях. Магазинът зарежда рибки два пъти седмично от Чехия и Словакия, а два пъти в месеца зарежда пълна гама нови растения. Специализирана селекция от L-сомчета – наше, родно производство.",
+  desc="Физически и онлайн магазин Кукс Аква, предлага разнообразие от над 150 вида аквариумни рибки и повече от 50 вида растения, сухи и замразени храни за аквариумни обитатели. Аквариуми и цялото необходимо оборудване, аксесоари и декорация за тях. Магазинът зарежда рибки два пъти седмично от Чехия и Словакия, а два пъти в месеца зареждаме пълна гама нови растения. Специализирана селекция от L-сомчета – наше, родно производство.",
   fb="Kuks Aqua", links=[("Уебсайт","https://kuksaqua.com")], phone="0894 896 948", email="kuksaqua@gmail.com"),
  dict(name="Зоомагазин Fish & Pets zone",
   addr="гр. София, ж.к. Младост 3, ул. „полк. Владимир Серафимов“, бл. 378, магазин 6, до църквата, 1712",
@@ -491,7 +529,13 @@ S1 = [
   subs=[
    dict(name="Магазин 1", addr="гр. Варна, кв. Младост 1, пазар „Панелчето“, между бл. 107 и 108", hours="10:00 – 19:00 ч.; събота: 10:00 – 15:00 ч.; неделя: почивен ден"),
    dict(name="Магазин 2", addr="гр. Варна, кв. Трошево, ул. Радост (гаражите под ОУ Д. Чинтулов)", hours="10:30 – 18:00 ч.; събота: 10:30 – 15:00 ч.; неделя: почивен ден"),
+   dict(name="Магазин 3", addr="гр. Варна, Цветен квартал, ул. Роза, къща номер 17", hours="Понеделник – Петък: 10:00 – 18:00 ч.; събота: 10:00 – 15:00 ч.; неделя: почивен ден"),
   ]),
+ dict(name="Зоомагазин Aquarium Boutique and Pet Shop",
+  addr="гр. Варна, бул. „Братя Бъкстон“ 30",
+  hours="Сряда – неделя: 10:00 – 19:00; понеделник и вторник: почивни",
+  desc="Aquarium Boutique and Pet Shop е бутиков магазин на два етажа за акваристи и домашните Ви любимци. Горният етаж е аквариумен шоурум с готови засадени аквариуми и пълна гама оборудване – осветление, филтри и CO2 системи. Премиум торове и субстрати, камъни и корени за акваскейп, живи растения и храни за риби и скариди. В магазина има акваскейп маса, на която можете да пробвате подредбата на камъни и корени преди покупка. Живи рибки по седмичен каталог във Viber – с резервация и вземане от магазина. Предлагаме монтаж и стартиране на аквариуми. На долния етаж – храни и аксесоари за кучета и котки. Тук можете да вземете и поръчките си от онлайн магазина.",
+  fb="Aquarium Boutique", phone="0898 454 145", email="info@aquarium-boutique.com"),
  dict(name="Зоомагазин Aquav",
   addr="гр. Варна, бул. „Владислав Варненчик“ 110",
   desc="Изработка и продажба на дребно на аквариуми, рибки, растения, оборудване, декорация, храни – на място и чрез транспортиране.",
@@ -561,8 +605,8 @@ S2 = [
   desc="Развъждане на аквариумни растения. Мангрови корени, торове, грундове и всички необходимо за тяхното отглеждане. Лампи, филтри, канистри, поставки за колби, системи за CO2 и др. На място или по Еконт.",
   fb="Аквариумни Растения; Растението; Жоро Химчев", links=[("Уебсайт","https://rastenieto.kingeshop.com")], phone="0897 728 266 – Жоро Химчев"),
  dict(name="Онлайн магазин Aquarium Boutique",
-  addr="София, Зона Б18, улица Одрин",
-  desc="Висококачествени храни за декоративни риби, висококачествени аксесоари и декорации за акваристика, торове и препарати за растения. Изпраща по всички куриери.",
+  addr="гр. Варна, бул. „Братя Бъкстон“ 30",
+  desc="Висококачествени храни за декоративни риби, водещи марки оборудване, аксесоари и декорации за акваристика, торове и препарати за растения. Изпраща по всички куриери.",
   fb="Aquarium Boutique", phone="0895 532 829"),
  dict(name="Diskus Fish Bulgaria",
   addr="ж.к. Младост 4, ул. „Нов ден“",
@@ -577,7 +621,7 @@ S2 = [
   fb="Акваристи от Плевен", phone="098 897 7781 – Илиан", email="maksifokus@gmail.com"),
  dict(name="Ферма за африкански цихлиди на Васил Василев",
   addr="гр. Търговище",
-  desc="Собствено производство на африкански цихлиди от езерата Малави и Танганика, както и храни за тяхната диета! Работя всеки ден! Рибите могат да се видят на място, както и да се изпратят с куриер или автобус!",
+  desc="Собствено производство Африкански цихлиди от езерата Малави и Танганика, както и храни за тяхната диета! Работя всеки ден! Рибите могат да се видят на място, както и да се изпратят с куриер или автобус!",
   fb="Vasil Vasilev", phone="0896 230 209 – Васил Василев"),
  dict(name="Милчо Василев",
   addr="гр. София, ж.к. Хиподрума",
@@ -627,7 +671,7 @@ S3 = [
   links=[("Уебсайт","https://aquatica-bg.com")], phone="0884 402 222; 0884 999 929", email="office@aquatica-bg.com"),
  dict(name="Зоомагазин Ниагара",
   addr="гр. Горна Оряховица",
-  desc="Зоомагазин Ниагара – изработваме аквариуми и терариуми по индивидуални размери на клиента.",
+  desc="Зоомагазин Ниагара – град Горна Оряховица – изработваме аквариуми и терариуми по индивидуални размери на клиента.",
   fb="Зоомагазин Ниагара", links=[("Уебсайт","https://aqua-zooshop.com")], phone="0869 311 577"),
  dict(name="Фирма AQUA CARE",
   desc="Основна дейност: изработване, аранжиране, монтаж, поддръжка, рестартиране и преместване на аквариуми. Изработка на терариуми и шкафове по поръчка. Също така търговия с храни, препарати, техника, риби и растения – на дребно, с или без куриер. Работи в цялата страна, след предварителна уговорка.",
@@ -671,6 +715,7 @@ FB_URLS = {
                                             ("Растението", "https://www.facebook.com/profile.php?id=61557443643207"),
                                             ("Жоро Химчев", "https://www.facebook.com/georgi.himchev")],
  "Онлайн магазин Aquarium Boutique": [("Aquarium Boutique", "https://www.facebook.com/aquariumboutique.eshop")],
+ "Зоомагазин Aquarium Boutique and Pet Shop": [("Aquarium Boutique", "https://www.facebook.com/aquariumboutique.eshop")],
  "Diskus Fish Bulgaria": [("Diskus Fish Bulgaria", "https://www.facebook.com/groups/296232185599945/user/61565444466960/")],
  "Зоохрани": [("Zoohrani.com", "https://www.facebook.com/profile.php?id=61552819869171")],
  "Храни „МАКСИМА“": [("„МАКСИМА“ Храни", "https://www.facebook.com/AquaristicsPleven")],
@@ -715,6 +760,8 @@ EXTRA_LINKS = {
                          ("TikTok", "https://www.tiktok.com/@zoomagazin_euphoria")],
  "Онлайн магазин Aquarium Boutique": [("Уебсайт", "https://aquarium-boutique.com/bg"),
                                       ("Instagram", "https://www.instagram.com/aquarium_boutique_eshop/")],
+ "Зоомагазин Aquarium Boutique and Pet Shop": [("Уебсайт", "https://aquarium-boutique.com/bg"),
+                                               ("Instagram", "https://www.instagram.com/aquarium_boutique_eshop/")],
  "Зоохрани": [("Instagram", "https://www.instagram.com/zoohrani_com/")],
  "Зоомагазин Кукс Аква": [("Уебсайт — Връзка с нас", "https://kuksaqua.com/produkt-kategoriya/vrazka-s-nas/")],
  "Храни „МАКСИМА“": [("Google", "https://business.google.com/v/_/AKsrIN2vIn_GmDAq1JHnssW5oEmvp8KlFzlfbySwmKtkKNC43tUHmg/80d5/_?exp=17")],
@@ -921,8 +968,12 @@ def build():
     # (или само име, ако записът няма лого). Снимките на участниците стоят
     # само в картите, като малка снимка в края на записа.
     # Всяка плочка е връзка към картата на записа (id="e-{раздел}-{slug}").
-    gallery_tiles = []
+    gallery_parts = []
+    gallery_sec_titles = {"razdel-1": "Раздел 1 — Магазини",
+                          "razdel-2": "Раздел 2 — Размножаване и внос",
+                          "razdel-3": "Раздел 3 — Изработка и поддръжка"}
     for sec_id, title, intro, entries in SECTIONS:
+        tiles = []
         for e in entries:
             slug = slugify(e["name"])
             logo = LOGOS.get(e["name"])
@@ -930,9 +981,11 @@ def build():
                 inner = f'<img class="tile-logo" src="images/logos/{esc(logo)}" alt="Лого — {esc(e["name"])}" loading="lazy">'
             else:
                 inner = f'<span class="tile-name">{esc(e["name"])}</span>'
-            gallery_tiles.append(
+            tiles.append(
                 f'    <a class="tile" href="#e-{sec_id}-{slug}">{inner}<span class="tile-cap">{esc(e["name"])}</span></a>')
-    gallery_tiles = "\n".join(gallery_tiles)
+        gallery_parts.append(
+            f'  <h3 class="tiles-sec">{gallery_sec_titles[sec_id]}</h3>\n  <div class="tiles">\n' + "\n".join(tiles) + '\n  </div>')
+    gallery_tiles = "\n".join(gallery_parts)
     # JSON-LD: WebSite + ItemList с всички записи (котва към картата на записа).
     import json as _json
     _items = []
@@ -1036,12 +1089,15 @@ h2{{color:var(--teal-dark);border-bottom:3px solid var(--teal);padding-bottom:.3
 .hero-gallery .tile img.tile-logo{{object-fit:contain;padding:.5rem}}
 .hero-gallery .tile-name{{display:flex;align-items:center;justify-content:center;min-height:120px;padding:.5rem;background:linear-gradient(135deg,#d8efed,#eef8f7);color:var(--teal-dark);font-weight:700;text-align:center}}
 .hero-gallery .tile-cap{{display:block;font-size:.82rem;color:var(--muted);padding:.35rem .55rem;text-align:center}}
+.tiles-sec{{border-top:1px solid var(--line);padding-top:.8rem;margin:1.2rem 0 .7rem;color:var(--teal-dark);font-size:1.05rem}}
 .intro{{max-width:44rem;margin:1.5rem auto 0;padding:0 1rem;color:var(--muted)}}
 .intro a{{color:var(--teal-dark)}}
 footer{{background:#0a3f3e;color:#cfe8e6;text-align:center;padding:1.5rem 1rem;font-size:.92rem}}
 footer a{{color:#fff}}
 .hidden{{display:none!important}}
 #noresults{{display:none;text-align:center;color:var(--muted);padding:2rem 0}}
+#toTop{{position:fixed;right:1rem;bottom:1rem;z-index:50;display:none;background:var(--teal);color:#fff;border:none;border-radius:2rem;padding:.6rem 1rem;font-size:.9rem;font-weight:700;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.25)}}
+#toTop.show{{display:block}}
 @media (max-width:600px){{header.hero h1{{font-size:1.45rem}}.card dl{{display:block}}.card dt{{margin-top:.5rem}}.card dl dt:first-child{{margin-top:0}}.card dd{{margin:0}}}}
 </style>
 </head>
@@ -1050,21 +1106,20 @@ footer a{{color:#fff}}
   <img class="hero-img" src="images/hero.jpg" alt="Аквариумът на Йордан — версия 2">
   <div class="hero-text">
     <h1>Каталог за акваристика</h1>
-    <p>Магазини, развъдчици и услуги за акваристика в България — събрани от групата „Акваристика — Подаръци и Съвети“.</p>
+    <p>Магазини, развъдчици, вносители и услуги за акваристика в България — събрани от групата <a href="https://www.facebook.com/groups/931459560718079" target="_blank" rel="noopener">„Акваристика — Подаръци и Съвети“</a>.</p>
   </div>
 </header>
 <nav aria-label="Раздели">
   <a href="#razdel-1">1. Магазини</a>
   <a href="#razdel-2">2. Размножаване и внос</a>
   <a href="#razdel-3">3. Изработка и поддръжка</a>
-  <a href="#galeriya">Галерия</a>
+  <a href="#galeriya">Съкратен каталог</a>
+  <a href="#podroben">Подробен каталог</a>
 </nav>
 <div class="hero-gallery" id="galeriya">
-  <h2>Галерия — всички участници в каталога</h2>
-  <p class="sec-intro">Всички 44 записа от каталога — със снимка, с лого или само с име. Натисни плочката, за да отидеш до описанието на участника в каталога.</p>
-  <div class="tiles">
+  <h2>Съкратен каталог</h2>
+  <p class="sec-intro">Позиции в каталога — 44. Натиснете на плочката, за да отидете до описанието и връзките към Вашия избор.</p>
 {gallery_tiles}
-  </div>
 </div>
 <div class="search">
   <label for="q" style="position:absolute;left:-9999px">Търсене в каталога</label>
@@ -1073,10 +1128,11 @@ footer a{{color:#fff}}
 </div>
 <div class="intro">
   <p>Списък с физически и онлайн магазини, търговци, производители и любители, към които може да се обърнете за услуги, ако желаете. Списъкът не е пълен и в него са включени данните само на лица, които са дали своето писмено съгласие за това. Подредбата в него е съобразена единствено с оформлението на страниците.</p>
-  <p>Ако смятате, че имате място в този каталог — а това не е и няма да бъде обвързано с такси и т.н., каквито предположения вече имаше — моля, пишете лично съобщение през Месинджър на <strong><a href="https://www.facebook.com/jordan4ovt" target="_blank" rel="noopener">Jordan Jordanov</a></strong>.</p>
+  <p>Ако смятате, че имате място в този каталог — а това не е и няма да бъде обвързано с такси и т.н., каквито предположения вече имаше — или ако имате промяна в данните си, моля, пишете лично съобщение през Месинджър на <strong><a href="https://www.facebook.com/jordan4ovt" target="_blank" rel="noopener">Jordan Jordanov</a></strong>.</p>
   <p>Оригиналният документ на каталога (PDF): <a href="{PDF_URL}" target="_blank" rel="noopener">Каталог — PDF в Google Drive</a>. Този сайт е направен по него, за да се намира лесно при търсене.</p>
 </div>
 <main>
+  <h2 id="podroben">Подробен каталог</h2>
 {body}
   <p id="noresults">Няма съвпадения за това търсене. Опитайте с друга дума или изчистете полето.</p>
 </main>
@@ -1085,8 +1141,14 @@ footer a{{color:#fff}}
   <p>Общо {total} записа в 3 раздела. Последно обновяване на изходния документ: 1 декември 2026 г.</p>
   <p><a href="{PDF_URL}" target="_blank" rel="noopener">Оригинален PDF каталог</a></p>
 </footer>
+<button id="toTop" type="button" aria-label="Върни ме в началото">↑ Върни ме в началото</button>
 <script>
 (function(){{
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){{
+    toTop.classList.toggle('show',window.scrollY>400);
+  }});
+  toTop.addEventListener('click',function(){{window.scrollTo({{top:0,behavior:'smooth'}});}});
   var q=document.getElementById('q'), info=document.getElementById('resultinfo'), nr=document.getElementById('noresults');
   function norm(s){{return s.toLowerCase();}}
   q.addEventListener('input',function(){{
