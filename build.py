@@ -12,7 +12,8 @@ PDF_URL = "https://drive.google.com/file/d/1CCXfuz749-Y1Kili_O4Iod19ih_tAbcI/vie
 # ---- SEO: публикуван адрес на сайта (GitHub Pages) ----
 SITE_URL = "https://jordan4ovt.github.io/akvaristika-katalog/"
 HERO_URL = SITE_URL + "images/hero.jpg"
-META_DESC = "Каталог за акваристика в България: магазини, развъдчици на рибки и растения, изработка и поддръжка на аквариуми — с адреси, телефони и навигация."
+TITLE = "Магазини за акваристика в България — аквариумен каталог"
+META_DESC = "Аквариумен каталог с магазини за акваристика в България: зоомагазини, развъдчици на рибки и растения, оборудване, аксесоари, филтри, канистри, камъни, корени, азалия, мангров корен, нагреватели, осветление, качествена храна — суха, замразена, артемия, изработка и поддръжка на аквариуми — с адреси, телефони и навигация."
 
 # ---- Оценки със звезди (19.12.2026) ----
 # Гласовете се пазят в Supabase (безплатен план): таблица ratings + изглед
@@ -958,15 +959,19 @@ FB_URLS = {
 # дублирането се премахва при изобразяването.
 EXTRA_LINKS = {
  "Фирма Аквадрийм": [("Търговски регистър", "https://papagal.bg/eik/206711755/cbcc")],
+ "Зоомагазин Аквадрийм": [("Търговски регистър", "https://papagal.bg/eik/206711755/cbcc")],
  "Фирма „Акватика“": [("Търговски регистър", "https://papagal.bg/eik/115900234/9ec1")],
+ "Зоомагазин „Акватика“": [("Търговски регистър", "https://papagal.bg/eik/115900234/9ec1")],
  "Фирма Кукс Аква": [("Търговски регистър", "https://papagal.bg/eik/208637773/cef1")],
  "Фирма КУКС АКВА ЕООД": [("Търговски регистър", "https://papagal.bg/eik/208637773/cef1")],
  "Фирма AquariumBG": [("Търговски регистър", "https://papagal.bg/eik/200349705/22a9"),
                        ("Уебсайт — производство на аквариуми", "https://aquarium.bg/proizvodctvo-na-akvariumi-html")],
+ "Зоомагазини AquariumBG": [("Търговски регистър", "https://papagal.bg/eik/200349705/22a9")],
  "Фирма Аквазона": [("Търговски регистър", "https://papagal.bg/search_results/%D0%90%D0%9A%D0%92%D0%90+%D0%97%D0%9E%D0%9D%D0%90")],
  "Фирма AQUA CARE": [("Търговски регистър", "https://papagal.bg/eik/207973596/ca75")],
  "Зоомагазин ЛЮСИ / Lusizoo": [("Търговски регистър", "https://papagal.bg/eik/203412121/95a2")],
  "База на фирма „Аква Зона“": [("Търговски регистър", "https://papagal.bg/search_results/%D0%90%D0%9A%D0%92%D0%90+%D0%97%D0%9E%D0%9D%D0%90")],
+ "Зоомагазини на „Аква Зона“": [("Търговски регистър", "https://papagal.bg/search_results/%D0%90%D0%9A%D0%92%D0%90+%D0%97%D0%9E%D0%9D%D0%90")],
  "Зоомагазин Fish & Pets zone": [("Търговски регистър", "https://papagal.bg/eik/205772627/b6a0")],
  "Зоомагазин Зооцентър": [("Търговски регистър", "https://papagal.bg/eik/207730210/1ef0"),
                           ("Instagram", "https://www.instagram.com/zoocenterr/"),
@@ -983,7 +988,8 @@ EXTRA_LINKS = {
                                                ("Instagram", "https://www.instagram.com/aquarium_boutique_eshop/")],
  "Фирма зоохрани": [("Търговски регистър", "https://papagal.bg/eik/207730210/1ef0"),
               ("Instagram", "https://www.instagram.com/zoohrani_com/")],
- "Зоомагазин Кукс Аква": [("Уебсайт — Връзка с нас", "https://kuksaqua.com/produkt-kategoriya/vrazka-s-nas/")],
+ "Зоомагазин Кукс Аква": [("Търговски регистър", "https://papagal.bg/eik/208637773/cef1"),
+                          ("Уебсайт — Връзка с нас", "https://kuksaqua.com/produkt-kategoriya/vrazka-s-nas/")],
  "Храни „МАКСИМА“": [("Търговски регистър", "https://papagal.bg/eik/207421819/957e"),
                        ("Google", "https://business.google.com/v/_/AKsrIN2vIn_GmDAq1JHnssW5oEmvp8KlFzlfbySwmKtkKNC43tUHmg/80d5/_?exp=17")],
  "Станислав Великов Желев": [("YouTube", "https://www.youtube.com/@stanislavjelev3079")],
@@ -1277,18 +1283,59 @@ def build():
         gallery_parts.append(
             f'  <h3 class="tiles-sec">{gallery_sec_titles[sec_id]}</h3>\n  <div class="tiles">\n' + "\n".join(tiles) + '\n  </div>')
     gallery_tiles = "\n".join(gallery_parts)
-    # JSON-LD: WebSite + ItemList с всички записи (котва към картата на записа).
+    # JSON-LD: WebSite + ItemList с всички записи. Всеки запис е и бизнес
+    # (раздел 1 — PetStore, раздели 2 и 3 — LocalBusiness) с телефон,
+    # адрес, собствен сайт и Facebook страници, за да го разбира Google
+    # по-добре (schema.org, обогатено на 19.12.2026). Основната разметка
+    # (WebSite + ItemList само с име и котва) вече е на живо от ъпдейта
+    # на 19.12.2026; тук се добавят данните за бизнеса. На живо отива
+    # със следващия ъпдейт при „ъпдейтвай“.
     import json as _json
+    import re as _re2
+    def _ld_phone(e):
+        # Само номерът — в полето понякога има и име след номера
+        # („0876 552 123 – Милчо Василев“), а в schema.org отива номерът.
+        m = _re2.search(r"\+?\d[\d\s]*\d", e.get("phone") or "")
+        return m.group(0).strip() if m else None
+    def _ld_address(e):
+        addr = (e.get("addr") or "").strip()
+        if not addr:
+            return None
+        m = _re2.match(r"^(гр\.|с\.)\s*([^,]+),\s*(.+)$", addr)
+        if m:
+            return {"@type": "PostalAddress",
+                    "addressLocality": m.group(2).strip(),
+                    "streetAddress": m.group(3).strip(),
+                    "addressCountry": "BG"}
+        return {"@type": "PostalAddress",
+                "streetAddress": addr, "addressCountry": "BG"}
+    def _ld_website(e):
+        for label, url in (e.get("links") or []):
+            if label == "Уебсайт":
+                return url
+        return None
     _items = []
     _pos = 0
     for sec_id, _t, _i, entries in _sections:
+        _biz_type = "PetStore" if sec_id == "razdel-1" else "LocalBusiness"
         for e in entries:
             _pos += 1
+            _anchor = SITE_URL + "#e-" + sec_id + "-" + slugify(e["name"])
+            _biz = {"@type": _biz_type, "name": e["name"],
+                    "url": _ld_website(e) or _anchor}
+            _ph = _ld_phone(e)
+            if _ph:
+                _biz["telephone"] = _ph
+            _ad = _ld_address(e)
+            if _ad:
+                _biz["address"] = _ad
+            _fb = FB_URLS.get(e["name"], [])
+            if _fb:
+                _biz["sameAs"] = [u for _l, u in _fb]
             _items.append({
                 "@type": "ListItem",
                 "position": _pos,
-                "name": e["name"],
-                "url": SITE_URL + "#e-" + sec_id + "-" + slugify(e["name"]),
+                "item": _biz,
             })
     _ld = {
         "@context": "https://schema.org",
@@ -1296,6 +1343,7 @@ def build():
             {
                 "@type": "WebSite",
                 "name": "Каталог за акваристика",
+                "description": META_DESC,
                 "inLanguage": "bg",
                 "url": SITE_URL,
             },
@@ -1315,17 +1363,12 @@ def build():
     import os as _os
     with open(_os.path.join(_os.path.dirname(__file__), 'products.json'), encoding='utf-8') as _pf:
         _products = _json.load(_pf)
-    _bg_months = {"01": "януари", "02": "февруари", "03": "март", "04": "април",
-                  "05": "май", "06": "юни", "07": "юли", "08": "август",
-                  "09": "септември", "10": "октомври", "11": "ноември", "12": "декември"}
-    _y, _m, _d = _products['meta']['collected'].split('-')
-    _collected_bg = f"{int(_d)} {_bg_months[_m]} {_y} г."
     products_section = f'''<section class="products" id="produkti">
-  <h2>Случайни продукти от магазините на всеки от каталога</h2>
-  <p class="sec-intro">Нови продукти от онлайн магазините на участниците в каталога — при всяко отваряне се показват различни. Натиснете върху продукта, за да го видите в магазина.</p>
+  <h2>Случайни продукти от онлайн магазините в каталога</h2>
+  <p class="sec-intro">Продукти от онлайн магазините на участници в каталога — при всяко отваряне се показват различни. Натиснете върху продукта, за да го видите в магазина.</p>
   <div class="product-grid" id="product-grid"></div>
   <p class="products-more"><button type="button" id="products-shuffle">Покажи други продукти</button></p>
-  <p class="products-note">Цените са проверени на {_collected_bg} и са в евро — както са обявени в магазините. Актуалната цена и наличността вижте в магазина.</p>
+  <p class="products-note">Възможно е цената тук да се различава от тази в магазина — проверете я там.</p>
 </section>'''
     products_script = PRODUCTS_SCRIPT.replace("__PRODUCTS_JSON__", _json.dumps(
         [{k: v for k, v in p.items() if k != 'price_bgn'} for p in _products['products']], ensure_ascii=False))
@@ -1334,22 +1377,22 @@ def build():
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Каталог за акваристика — магазини, развъдчици и услуги в България</title>
+<title>{TITLE}</title>
 <meta name="description" content="{META_DESC}">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="{SITE_URL}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{SITE_URL}">
 <meta property="og:locale" content="bg_BG">
-<meta property="og:title" content="Каталог за акваристика — магазини, развъдчици и услуги в България">
-<meta property="og:description" content="Списък с физически и онлайн магазини, развъдчици и майстори за аквариуми в България.">
+<meta property="og:title" content="{TITLE}">
+<meta property="og:description" content="{META_DESC}">
 <meta property="og:image" content="{HERO_URL}">
 <meta property="og:image:width" content="2048">
 <meta property="og:image:height" content="621">
 <meta property="og:image:alt" content="Аквариумът на Йордан — версия 2">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Каталог за акваристика — магазини, развъдчици и услуги в България">
-<meta name="twitter:description" content="Списък с физически и онлайн магазини, развъдчици и майстори за аквариуми в България.">
+<meta name="twitter:title" content="{TITLE}">
+<meta name="twitter:description" content="{META_DESC}">
 <meta name="twitter:image" content="{HERO_URL}">
 <meta name="twitter:image:alt" content="Аквариумът на Йордан — версия 2">
 <script type="application/ld+json">
@@ -1374,6 +1417,7 @@ nav a:hover{{background:#d2ebe9}}
 main{{max-width:1100px;margin:0 auto;padding:0 1rem 3rem}}
 section{{margin-top:2.5rem}}
 h2{{color:var(--teal-dark);border-bottom:3px solid var(--teal);padding-bottom:.3rem;text-align:center}}
+.caps{{text-transform:uppercase;letter-spacing:.06em}}
 .sec-intro{{color:var(--muted);text-align:center}}
 .count{{color:var(--muted);font-size:.9rem;text-align:center}}
 .grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem}}
@@ -1434,16 +1478,10 @@ footer a{{color:#fff}}
   <a href="#razdel-1">1. Магазини</a>
   <a href="#razdel-2">2. Размножаване и внос</a>
   <a href="#razdel-3">3. Изработка и поддръжка</a>
-  <a href="#produkti">Случайни продукти</a>
   <a href="#galeriya">Съкратен каталог</a>
   <a href="#podroben">Подробен каталог</a>
 </nav>
 {products_section}
-<div class="hero-gallery" id="galeriya">
-  <h2>Съкратен каталог</h2>
-  <p class="sec-intro">Позиции в каталога — {total}. Натиснете на плочката, за да отидете до описанието и връзките към Вашия избор.</p>
-{gallery_tiles}
-</div>
 <div class="search">
   <label for="q" style="position:absolute;left:-9999px">Търсене в каталога</label>
   <input id="q" type="search" placeholder="Търси по име, град или дума — напр. Пловдив, скариди, L-сомчета…" autocomplete="off">
@@ -1453,10 +1491,15 @@ footer a{{color:#fff}}
   <p>В каталога са {participants} участници, представени в {total} позиции, според дейностите и услугите, които предлагат.</p>
   <p>Списък с физически и онлайн магазини, търговци, производители и любители, към които може да се обърнете за услуги, ако желаете. Списъкът не е пълен и в него са включени данните само на лица, които са дали своето писмено съгласие за това. Подредбата в него е съобразена единствено с оформлението на страниците.</p>
   <p>Ако смятате, че имате място в този каталог — а това не е и няма да бъде обвързано с такси и т.н., каквито предположения вече имаше — или ако имате промяна в данните си, моля, пишете лично съобщение през Месинджър на <strong><a href="https://www.facebook.com/jordan4ovt" target="_blank" rel="noopener">Jordan Jordanov</a></strong>.</p>
-  <p>Оригиналният документ на каталога (PDF): <a href="{PDF_URL}" target="_blank" rel="noopener">Каталог — PDF в Google Drive</a>. Този сайт е направен по него, за да се намира лесно при търсене.</p>
+  <p>Оригиналният документ на каталога (PDF): <a href="{PDF_URL}" target="_blank" rel="noopener">Каталог — PDF</a>.</p>
+</div>
+<div class="hero-gallery" id="galeriya">
+  <h2 class="caps">Съкратен каталог</h2>
+  <p class="sec-intro">Позиции в каталога — {total}. Натиснете на плочката, за да отидете до описанието и връзките към Вашия избор.</p>
+{gallery_tiles}
 </div>
 <main>
-  <h2 id="podroben">Подробен каталог</h2>
+  <h2 id="podroben" class="caps">Подробен каталог</h2>
 {body}
   <p id="noresults">Няма съвпадения за това търсене. Опитайте с друга дума или изчистете полето.</p>
 </main>
@@ -1488,6 +1531,18 @@ footer a{{color:#fff}}
       var any=s.querySelector('.card:not(.hidden)');
       s.classList.toggle('hidden',!any);
     }});
+    document.querySelectorAll('.tile').forEach(function(t){{
+      var hit=!term || norm(t.textContent).indexOf(term)>-1;
+      t.classList.toggle('hidden',!hit);
+    }});
+    document.querySelectorAll('.tiles').forEach(function(g){{
+      var any=g.querySelector('.tile:not(.hidden)');
+      g.classList.toggle('hidden',!any);
+      var h=g.previousElementSibling;
+      if(h && h.classList.contains('tiles-sec')) h.classList.toggle('hidden',!any);
+    }});
+    var gal=document.getElementById('galeriya');
+    if(gal) gal.classList.toggle('hidden',!document.querySelector('.tile:not(.hidden)'));
     nr.style.display=(term && shown===0)?'block':'none';
     info.textContent=term?('Показани '+shown+' от '+total+' записа'):'';
   }});
