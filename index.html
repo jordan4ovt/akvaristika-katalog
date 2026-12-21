@@ -890,6 +890,10 @@ footer a{color:#fff}
 .fb-meta{font-size:.88rem;color:var(--muted)}
 .fb-prices{font-size:1.05rem}
 .fb-card a{color:var(--teal-dark);font-weight:700}
+.fb-card img{width:100%;height:180px;object-fit:cover;display:block;border-radius:.6rem}
+.fb-more{text-align:center;margin:.9rem 0 0}
+.fb-more button{background:var(--teal);color:#fff;border:none;border-radius:2rem;padding:.6rem 1.2rem;font-size:.95rem;font-weight:700;cursor:pointer}
+.fb-more button:hover{background:var(--teal-dark)}
 
 </style>
 </head>
@@ -918,9 +922,8 @@ footer a{color:#fff}
 <section class="fb-news" id="fb-novini">
   <h2>Фейсбук новини от останалите участници</h2>
   <p class="sec-intro">Последните обяви от Facebook на участниците в каталога, които нямат собствен сайт — с връзка към самата публикация.</p>
-  <div class="fb-grid">
-<article class="fb-card"><p class="fb-who">Зоомагазин Пираня — Румяна Бинева</p><p class="fb-meta">21 декември 2026, 11:27 · група „АКВАРИСТИКА СТАРА ЗАГОРА“</p><p><strong>Промоция в зоомагазин „Пираня“ — от 22 до 31 декември</strong></p><p class="fb-prices">Хелер — 1,50 € · Гупа — 1,50 € · Скалар — 2 €</p><p><a href="https://www.facebook.com/groups/427798781115749/permalink/2302568503638758/" target="_blank" rel="noopener">Виж публикацията →</a></p></article>
-  </div>
+  <div class="fb-grid" id="fb-grid"></div>
+  <p class="fb-more"><button type="button" id="fb-shuffle">Покажи друга публикация</button></p>
 </section>
 <div class="search">
   <label for="q" style="position:absolute;left:-9999px">Търсене в каталога</label>
@@ -1630,6 +1633,36 @@ footer a{color:#fff}
   }
   render();
   var btn = document.getElementById('products-shuffle');
+  if(btn) btn.addEventListener('click', render);
+})();
+</script>
+<script>
+(function(){
+  var NEWS = [{"body": "Хелер — 1,50 € · Гупа — 1,50 € · Скалар — 2 €", "date": "21 декември 2026, 11:27", "participant": "Зоомагазин Пираня — Румяна Бинева", "pinned": true, "source": "група „АКВАРИСТИКА СТАРА ЗАГОРА“", "title": "Промоция в зоомагазин „Пираня“ — от 22 до 31 декември", "url": "https://www.facebook.com/groups/427798781115749/permalink/2302568503638758/"}, {"body": "Размер над 17 см, повече инфо на лично или 0888102266, гр. София.", "date": "19 декември 2026, 18:19", "participant": "Diskus Fish Bulgaria", "source": "група „Discus Fan Club Bulgaria“", "title": "Налични диви дискуси", "url": "https://facebook.com/groups/1430988403968408/permalink/2929715544095679/"}, {"body": "Резервации за лотоси, сезон 2027.", "date": "14 декември 2026, 10:04", "participant": "Светлан Николов", "source": "лична стена", "title": "Време е за резервиране на желаните от вас лотоси", "url": "https://facebook.com/reel/2299147764363956/"}];
+  var grid = document.getElementById('fb-grid');
+  var btn = document.getElementById('fb-shuffle');
+  if(!grid || !NEWS || !NEWS.length) return;
+  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+  function shuffle(a){ for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i];a[i]=a[j];a[j]=t; } return a; }
+  var pinned = NEWS.filter(function(n){ return n.pinned; });
+  var rest = NEWS.filter(function(n){ return !n.pinned; });
+  if(btn) btn.style.display = (rest.length > 1) ? '' : 'none';
+  function card(n){
+    var h = '<article class="fb-card">';
+    if(n.img) h += '<img src="images/fb-news/' + esc(n.img) + '" alt="" loading="lazy">';
+    h += '<p class="fb-who">' + esc(n.participant) + '</p>'
+      + '<p class="fb-meta">' + esc(n.date) + ' · ' + esc(n.source) + '</p>'
+      + '<p><strong>' + esc(n.title) + '</strong></p>'
+      + '<p class="fb-prices">' + esc(n.body) + '</p>'
+      + '<p><a href="' + esc(n.url) + '" target="_blank" rel="noopener">Виж публикацията →</a></p>'
+      + '</article>';
+    return h;
+  }
+  function render(){
+    var shown = pinned.concat(shuffle(rest.slice()).slice(0, 5));
+    grid.innerHTML = shown.map(card).join('\n');
+  }
+  render();
   if(btn) btn.addEventListener('click', render);
 })();
 </script>
