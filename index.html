@@ -35,7 +35,7 @@
     {
       "@type": "ItemList",
       "name": "Каталог за акваристика — записи",
-      "numberOfItems": 46,
+      "numberOfItems": 45,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -656,24 +656,6 @@
           "position": 36,
           "item": {
             "@type": "LocalBusiness",
-            "name": "Тоньо Тонев",
-            "url": "https://jordan4ovt.github.io/akvaristika-katalog/#e-razdel-2-тоньо-тонев",
-            "telephone": "0886 299 026",
-            "address": {
-              "@type": "PostalAddress",
-              "streetAddress": "гр. Стара Загора",
-              "addressCountry": "BG"
-            },
-            "sameAs": [
-              "https://www.facebook.com/tonyo.tonev.5"
-            ]
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 37,
-          "item": {
-            "@type": "LocalBusiness",
             "name": "Николай Кайджиев",
             "url": "https://jordan4ovt.github.io/akvaristika-katalog/#e-razdel-2-николай-кайджиев",
             "telephone": "0888 703 123",
@@ -691,7 +673,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 38,
+          "position": 37,
           "item": {
             "@type": "LocalBusiness",
             "name": "Димитър Дерменджиев",
@@ -709,7 +691,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 39,
+          "position": 38,
           "item": {
             "@type": "LocalBusiness",
             "name": "Фирма AquariumBG",
@@ -722,7 +704,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 40,
+          "position": 39,
           "item": {
             "@type": "LocalBusiness",
             "name": "Фирма Аквазона",
@@ -732,7 +714,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 41,
+          "position": 40,
           "item": {
             "@type": "LocalBusiness",
             "name": "Фирма Аквадрийм",
@@ -745,7 +727,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 42,
+          "position": 41,
           "item": {
             "@type": "LocalBusiness",
             "name": "Фирма КУКС АКВА ЕООД",
@@ -758,7 +740,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 43,
+          "position": 42,
           "item": {
             "@type": "LocalBusiness",
             "name": "Фирма „Акватика“",
@@ -771,7 +753,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 44,
+          "position": 43,
           "item": {
             "@type": "LocalBusiness",
             "name": "Зоомагазин Ниагара",
@@ -789,7 +771,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 45,
+          "position": 44,
           "item": {
             "@type": "LocalBusiness",
             "name": "Фирма AQUA CARE",
@@ -802,7 +784,7 @@
         },
         {
           "@type": "ListItem",
-          "position": 46,
+          "position": 45,
           "item": {
             "@type": "LocalBusiness",
             "name": "Карбон Аква",
@@ -887,7 +869,8 @@ footer a{color:#fff}
 .products{max-width:1100px;margin:1.5rem auto 0;padding:0 1rem}
 .products h2{border:none;margin-bottom:.2rem}
 .product-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:.7rem}
-.product-card{display:block;background:#fff;border:1px solid var(--line);border-radius:.6rem;overflow:hidden;text-decoration:none;color:var(--ink)}
+.product-card{position:relative;display:block;background:#fff;border:1px solid var(--line);border-radius:.6rem;overflow:hidden;text-decoration:none;color:var(--ink)}
+.product-badge{position:absolute;top:.4rem;right:.4rem;background:var(--teal);color:#fff;font-size:.72rem;font-weight:700;padding:.15rem .5rem;border-radius:2rem}
 .product-card img{width:100%;height:150px;object-fit:contain;background:#fff;padding:.4rem;display:block}
 .product-name{display:block;font-size:.9rem;font-weight:600;padding:.45rem .6rem 0;min-height:3.4rem}
 .product-price{display:block;color:var(--teal-dark);font-weight:700;padding:.2rem .6rem 0}
@@ -896,6 +879,17 @@ footer a{color:#fff}
 .products-more button{background:var(--teal);color:#fff;border:none;border-radius:2rem;padding:.6rem 1.2rem;font-size:.95rem;font-weight:700;cursor:pointer}
 .products-more button:hover{background:var(--teal-dark)}
 .products-note{color:var(--muted);font-size:.85rem;text-align:center}
+
+
+.fb-news{max-width:1100px;margin:1.5rem auto 0;padding:0 1rem}
+.fb-news h2{border:none;margin-bottom:.2rem}
+.fb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem}
+.fb-card{background:#fff;border:1px solid var(--line);border-radius:.8rem;padding:1rem;box-shadow:0 1px 3px rgba(10,94,93,.08)}
+.fb-card p{margin:.4rem 0}
+.fb-who{font-weight:700;color:var(--teal-dark)}
+.fb-meta{font-size:.88rem;color:var(--muted)}
+.fb-prices{font-size:1.05rem}
+.fb-card a{color:var(--teal-dark);font-weight:700}
 
 </style>
 </head>
@@ -915,11 +909,18 @@ footer a{color:#fff}
   <a href="#podroben">Подробен каталог</a>
 </nav>
 <section class="products" id="produkti">
-  <h2>Случайни продукти от онлайн магазините в каталога</h2>
-  <p class="sec-intro">Продукти от онлайн магазините на участници в каталога — при всяко отваряне се показват различни. Натиснете върху продукта, за да го видите в магазина.</p>
+  <h2>Случайни продукти от магазините и обявите в каталога</h2>
+  <p class="sec-intro">Продукти от онлайн магазините и обяви в OLX на участници в каталога — при всяко отваряне се показват различни. Натиснете върху продукта, за да го видите в магазина или в обявата.</p>
   <div class="product-grid" id="product-grid"></div>
   <p class="products-more"><button type="button" id="products-shuffle">Покажи други продукти</button></p>
-  <p class="products-note">Възможно е цената тук да се различава от тази в магазина — проверете я там.</p>
+  <p class="products-note">Възможно е цената тук да се различава от тази в магазина или в обявата — проверете я там.</p>
+</section>
+<section class="fb-news" id="fb-novini">
+  <h2>Фейсбук новини от останалите участници</h2>
+  <p class="sec-intro">Последните обяви от Facebook на участниците в каталога, които нямат собствен сайт — с връзка към самата публикация.</p>
+  <div class="fb-grid">
+<article class="fb-card"><p class="fb-who">Зоомагазин Пираня — Румяна Бинева</p><p class="fb-meta">21 декември 2026, 11:27 · група „АКВАРИСТИКА СТАРА ЗАГОРА“</p><p><strong>Промоция в зоомагазин „Пираня“ — от 22 до 31 декември</strong></p><p class="fb-prices">Хелер — 1,50 € · Гупа — 1,50 € · Скалар — 2 €</p><p><a href="https://www.facebook.com/groups/427798781115749/permalink/2302568503638758/" target="_blank" rel="noopener">Виж публикацията →</a></p></article>
+  </div>
 </section>
 <div class="search">
   <label for="q" style="position:absolute;left:-9999px">Търсене в каталога</label>
@@ -927,14 +928,14 @@ footer a{color:#fff}
   <p id="resultinfo"></p>
 </div>
 <div class="intro">
-  <p>В каталога са 31 участници, представени в 46 позиции, според дейностите и услугите, които предлагат.</p>
+  <p>В каталога са 30 участници, представени в 45 позиции, според дейностите и услугите, които предлагат.</p>
   <p>Списък с физически и онлайн магазини, търговци, производители и любители, към които може да се обърнете за услуги, ако желаете. Списъкът не е пълен и в него са включени данните само на лица, които са дали своето писмено съгласие за това. Подредбата в него е съобразена единствено с оформлението на страниците.</p>
   <p>Ако смятате, че имате място в този каталог — а това не е и няма да бъде обвързано с такси и т.н., каквито предположения вече имаше — или ако имате промяна в данните си, моля, пишете лично съобщение през Месинджър на <strong><a href="https://www.facebook.com/jordan4ovt" target="_blank" rel="noopener">Jordan Jordanov</a></strong>.</p>
   <p>Оригиналният документ на каталога (PDF): <a href="https://drive.google.com/file/d/1CCXfuz749-Y1Kili_O4Iod19ih_tAbcI/view?usp=drive_link" target="_blank" rel="noopener">Каталог — PDF</a>.</p>
 </div>
 <div class="hero-gallery" id="galeriya">
   <h2 class="caps">Съкратен каталог</h2>
-  <p class="sec-intro">Позиции в каталога — 46. Натиснете на плочката, за да отидете до описанието и връзките към Вашия избор.</p>
+  <p class="sec-intro">Позиции в каталога — 45. Натиснете на плочката, за да отидете до описанието и връзките към Вашия избор.</p>
   <h3 class="tiles-sec">Раздел 1 — Магазини</h3>
   <div class="tiles">
     <a class="tile" href="#e-razdel-1-зоомагазини-aquariumbg"><img class="tile-logo" src="images/logos/aquarium-bg.png" alt="Лого — Зоомагазини AquariumBG" loading="lazy"><span class="tile-cap">Зоомагазини AquariumBG</span></a>
@@ -975,7 +976,6 @@ footer a{color:#fff}
     <a class="tile" href="#e-razdel-2-цветомир-канев"><img class="tile-logo" src="images/logos/go-akvarist.png" alt="Лого — Цветомир Канев" loading="lazy"><span class="tile-cap">Цветомир Канев</span></a>
     <a class="tile" href="#e-razdel-2-станислав-великов-желев"><img class="tile-logo" src="images/logos/zhelev.jpg" alt="Лого — Станислав Великов Желев" loading="lazy"><span class="tile-cap">Станислав Великов Желев</span></a>
     <a class="tile" href="#e-razdel-2-светлан-николов"><img class="tile-logo" src="images/logos/svetlan-nikolov.png" alt="Лого — Светлан Николов" loading="lazy"><span class="tile-cap">Светлан Николов</span></a>
-    <a class="tile" href="#e-razdel-2-тоньо-тонев"><img class="tile-logo" src="images/logos/tonev.jpg" alt="Лого — Тоньо Тонев" loading="lazy"><span class="tile-cap">Тоньо Тонев</span></a>
     <a class="tile" href="#e-razdel-2-николай-кайджиев"><img class="tile-logo" src="images/logos/kaydjiev.jpg" alt="Лого — Николай Кайджиев" loading="lazy"><span class="tile-cap">Николай Кайджиев</span></a>
     <a class="tile" href="#e-razdel-2-димитър-дерменджиев"><img class="tile-logo" src="images/logos/dermendzhiev.jpg" alt="Лого — Димитър Дерменджиев" loading="lazy"><span class="tile-cap">Димитър Дерменджиев</span></a>
   </div>
@@ -1187,7 +1187,7 @@ footer a{color:#fff}
 <section id="razdel-2">
   <h2>2. Размножаване и внос — рибки, растения, скариди</h2>
   <p class="sec-intro">Хора и фирми, занимаващи се професионално или любителски с размножаване и/или внос на рибки, растения, скариди и други стоки, свързани с домашни любимци.</p>
-  <p class="count">23 записа</p>
+  <p class="count">22 записа</p>
   <div class="grid">
 <article class="card" data-search="фирма aquariumbg  внос и продажба на продукти за акваристика и тераристика." id="e-razdel-2-фирма-aquariumbg">
   <div class="photo logo"><img src="images/logos/aquarium-bg.png" alt="Лого — Фирма AquariumBG" loading="lazy"></div>
@@ -1340,13 +1340,6 @@ footer a{color:#fff}
   <a class="thumb" href="images/SvNikolovMedakaLilly.jpg" target="_blank" rel="noopener"><img src="images/SvNikolovMedakaLilly.jpg" alt="Снимка — Светлан Николов" loading="lazy"><span>Снимка от участника — натисни за голяма</span></a>
   <div class="rating" data-entry="razdel-2-светлан-николов"><span class="stars" role="group" aria-label="Оценка със звезди"><button type="button" data-v="1" aria-label="1 звезда">★</button><button type="button" data-v="2" aria-label="2 звезди">★</button><button type="button" data-v="3" aria-label="3 звезди">★</button><button type="button" data-v="4" aria-label="4 звезди">★</button><button type="button" data-v="5" aria-label="5 звезди">★</button></span><span class="rating-info">Зареждане…</span></div>
 </article>
-<article class="card" data-search="тоньо тонев гр. стара загора производител любителски на аквариумни растения, отглежда и скариди каридини. изпраща само след предварителна уговорка." id="e-razdel-2-тоньо-тонев">
-  <div class="photo logo"><img src="images/logos/tonev.jpg" alt="Лого — Тоньо Тонев" loading="lazy"></div>
-  <h3>Тоньо Тонев</h3>
-  <p>Производител любителски на аквариумни растения, отглежда и скариди <a href="https://www.google.com/search?q=%D0%BA%D0%B0%D1%80%D0%B8%D0%B4%D0%B8%D0%BD%D0%B8&amp;udm=2" target="_blank" rel="noopener">каридини.</a> Изпраща само след предварителна уговорка.</p>
-  <dl><dt>Адрес</dt><dd>гр. Стара Загора</dd><dt>Телефон</dt><dd><a href="tel:0886299026">0886 299 026 – Тоньо Тонев</a></dd><dt>Facebook</dt><dd><a href="https://www.facebook.com/tonyo.tonev.5" target="_blank" rel="noopener">Тоньо Тонев</a></dd><dt>YouTube</dt><dd><a href="https://www.youtube.com/@tonyotonev2059" target="_blank" rel="noopener">@tonyotonev2059</a></dd></dl>
-  <div class="rating" data-entry="razdel-2-тоньо-тонев"><span class="stars" role="group" aria-label="Оценка със звезди"><button type="button" data-v="1" aria-label="1 звезда">★</button><button type="button" data-v="2" aria-label="2 звезди">★</button><button type="button" data-v="3" aria-label="3 звезди">★</button><button type="button" data-v="4" aria-label="4 звезди">★</button><button type="button" data-v="5" aria-label="5 звезди">★</button></span><span class="rating-info">Зареждане…</span></div>
-</article>
 <article class="card" data-search="николай кайджиев гр. банкя, ул. „персенк“ № 15 развъждам аулонокари и други цихлиди. мога да ви предложа перфектни пъстри и цветни риби. тези риби никога не са виждали лекарство – здрави, издръжливи, калени. болните се премахват. продавам и на едро и на дребно. предпочитам вземане от място – разглеждаш, харесваш, посочваш, пазарим се и ти хващам рибите." id="e-razdel-2-николай-кайджиев">
   <div class="photo logo"><img src="images/logos/kaydjiev.jpg" alt="Лого — Николай Кайджиев" loading="lazy"></div>
   <h3>Николай Кайджиев</h3>
@@ -1436,7 +1429,7 @@ footer a{color:#fff}
 </main>
 <footer>
   <p>Каталогът е изработен от екипа на <a href="https://www.facebook.com/groups/931459560718079" target="_blank" rel="noopener">„Акваристика — Подаръци и Съвети“</a>.</p>
-  <p>Общо 46 записа в 3 раздела. Последно обновяване на изходния документ: 1 декември 2026 г.</p>
+  <p>Общо 45 записа в 3 раздела. Последно обновяване на изходния документ: 1 декември 2026 г.</p>
   <p id="visit-line">Посетен <span id="visit-count">…</span> пъти</p>
   <p><a href="https://drive.google.com/file/d/1CCXfuz749-Y1Kili_O4Iod19ih_tAbcI/view?usp=drive_link" target="_blank" rel="noopener">Оригинален PDF каталог</a></p>
 </footer>
@@ -1606,18 +1599,29 @@ footer a{color:#fff}
 </script>
 <script>
 (function(){
-  var PRODUCTS = [{"shop": "Aqua Life", "name": "Myloplus rubripinnis (Redhook) Giant Silver Dollar Fish", "price_from": false, "url": "https://aqualife.bg/myloplus_rubripinnis_redhook_giant_silver_dollar_fish-37423.html", "img": "aqua-life-01.jpg", "price_eur": 38.35}, {"shop": "Aqua Life", "name": "Nandopsis tetracanthus", "price_from": false, "url": "https://aqualife.bg/nandopsis_tetracanthus-31643.html", "img": "aqua-life-02.jpg", "price_eur": 9.21}, {"shop": "Aqua Life", "name": "Gymnothorax polyuranodon-20-25см", "price_from": false, "url": "https://aqualife.bg/gymnothorax_polyuranodon_20_25%D1%81%D0%BC-45853.html", "img": "aqua-life-03.jpg", "price_eur": 120.0}, {"shop": "Aqua Life", "name": "Vieja fenestratus marble 4cm", "price_from": false, "url": "https://aqualife.bg/vieja_fenestratus_marble_4cm-39133.html", "img": "aqua-life-04.jpg", "price_eur": 9.21}, {"shop": "Aqua Life", "name": "Барбус цветен-червен 2-3см", "price_from": false, "url": "https://aqualife.bg/%D0%B1%D0%B0%D1%80%D0%B1%D1%83%D1%81_%D1%86%D0%B2%D0%B5%D1%82%D0%B5%D0%BD_%D1%87%D0%B5%D1%80%D0%B2%D0%B5%D0%BD_2_3%D1%81%D0%BC-20583.html", "img": "aqua-life-05.jpg", "price_eur": 2.56}, {"shop": "Aquav", "name": "Оборудван аквариум – черен силикон – д60/ш30/в40 cm – 72 литра", "price_from": false, "url": "https://aquav.bg/product/oborudvan-cheren-72/", "img": "aquav-01.jpg", "price_eur": 79.0}, {"shop": "Aquav", "name": "Оборудван аквариум – прозрачен силикон – д43/ш22/в29 cm – 26 литра", "price_from": false, "url": "https://aquav.bg/product/oborudvan-prozrachen-26/", "img": "aquav-02.jpg", "price_eur": 35.0}, {"shop": "Aquav", "name": "Базов аквариум – 10 мм стъкло – черен силикон – д140/ш45/в60 cm – 378 литра", "price_from": false, "url": "https://aquav.bg/product/base-aquarium-110-50-50/", "img": "aquav-03.jpg", "price_eur": 387.0}, {"shop": "Aquav", "name": "Оборудван аквариум – черен силикон – д50/ш28/в35 cm – 49 литра", "price_from": false, "url": "https://aquav.bg/product/oborudvan-cheren-49/", "img": "aquav-04.jpg", "price_eur": 60.0}, {"shop": "Aquav", "name": "Базов аквариум – 6 мм стъкло – черен силикон – д80/ш35/в45 cm – 126 литра", "price_from": false, "url": "https://aquav.bg/product/bazov-akvarium-6mm-80-35-45/", "img": "aquav-05.jpg", "price_eur": 110.0}, {"shop": "Fish & Pets zone", "name": "Bloodworm Flakes 100гр. – люспи с хирономус", "price_from": false, "url": "https://aquapetshop.com/bg-product-details-13689.html", "img": "fish-pets-zone-01.jpg", "price_eur": 14.0}, {"shop": "Fish & Pets zone", "name": "Blackworm Flakes 100гр. – люспи с черен червей", "price_from": false, "url": "https://aquapetshop.com/bg-product-details-13688.html", "img": "fish-pets-zone-02.jpg", "price_eur": 14.0}, {"shop": "Fish & Pets zone", "name": "Red Booster Flakes 100гр. – люспи за интензивни червени цветове", "price_from": false, "url": "https://aquapetshop.com/bg-product-details-13687.html", "img": "fish-pets-zone-03.jpg", "price_eur": 15.0}, {"shop": "Fish & Pets zone", "name": "Spirulina Chlorella Flakes 100гр. – растителна храна", "price_from": false, "url": "https://aquapetshop.com/bg-product-details-13686.html", "img": "fish-pets-zone-04.jpg", "price_eur": 10.0}, {"shop": "Fish & Pets zone", "name": "Artemia Soft Granules 75гр. – мека гранула с артемия", "price_from": false, "url": "https://aquapetshop.com/bg-product-details-13680.html", "img": "fish-pets-zone-05.jpg", "price_eur": 8.0}, {"shop": "Аквадрийм", "name": "Fish Science – Tropical Flakes", "price_from": true, "url": "https://aquadream.bg/produkt/fish-science-tropical-flakes-%d0%bf%d1%80%d0%b5%d0%bc%d0%b8%d1%83%d0%bc-%d1%85%d1%80%d0%b0%d0%bd%d0%b0-%d0%bd%d0%b0-%d0%bb%d1%8e%d1%81%d0%bf%d0%b8-%d0%b7%d0%b0-%d0%b2%d1%81%d0%b8%d1%87%d0%ba%d0%b8/", "img": "aquadream-01.jpg", "price_eur": 5.49}, {"shop": "Аквадрийм", "name": "Fish Science – Fish Treats with Algae (лепящи за стъклото)", "price_from": true, "url": "https://aquadream.bg/produkt/fish-science-fish-treats-with-algae-%d0%bf%d1%80%d0%b5%d0%bc%d0%b8%d1%83%d0%bc-%d0%bb%d0%b0%d0%ba%d0%be%d0%bc%d1%81%d1%82%d0%b2%d0%b0-%d0%b7%d0%b0-%d1%80%d0%b8%d0%b1%d0%b8-%d1%81-%d0%b2%d0%be/", "img": "aquadream-02.jpg", "price_eur": 6.5}, {"shop": "Аквадрийм", "name": "Fish Science Guppy Flakes", "price_from": true, "url": "https://aquadream.bg/produkt/fish-science-guppy-flakes-%d0%bf%d1%80%d0%b5%d0%bc%d0%b8%d1%83%d0%bc-%d0%bd%d0%b0%d1%82%d1%83%d1%80%d0%b0%d0%bb%d0%bd%d0%b0-%d1%85%d1%80%d0%b0%d0%bd%d0%b0-%d0%bd%d0%b0-%d0%bb%d1%8e%d1%81%d0%bf%d0%b8/", "img": "aquadream-03.jpg", "price_eur": 6.0}, {"shop": "Аквадрийм", "name": "Fish Science Microgranules", "price_from": true, "url": "https://aquadream.bg/produkt/fish-science-microgranules-%d0%bc%d0%b8%d0%ba%d1%80%d0%be%d0%b3%d1%80%d0%b0%d0%bd%d1%83%d0%bb%d0%b8-%d0%b7%d0%b0-%d1%80%d0%b8%d0%b1%d0%b8-%d0%b4%d0%be-3%d1%81%d0%bc-%d0%b2%d0%ba%d0%bb-%d0%b3%d1%83/", "img": "aquadream-04.jpg", "price_eur": 6.5}, {"shop": "Аквадрийм", "name": "eSHa Gdex 20ml Препарат срещу външни паразити", "price_from": false, "url": "https://aquadream.bg/produkt/esha-gdex-20ml-%d0%bf%d1%80%d0%b5%d0%bf%d0%b0%d1%80%d0%b0%d1%82-%d1%81%d1%80%d0%b5%d1%89%d1%83-%d0%b2%d1%8a%d0%bd%d1%88%d0%bd%d0%b8-%d0%bf%d0%b0%d1%80%d0%b0%d0%b7%d0%b8%d1%82%d0%b8/", "img": "aquadream-05.jpg", "price_eur": 12.5}, {"shop": "Кукс Аква", "name": "Power Food AquaFood Special 75g", "price_from": false, "url": "https://kuksaqua.com/produkt/power-food-aquafood-special-75g/", "img": "kuks-aqua-01.png", "price_eur": 12.0}, {"shop": "Кукс Аква", "name": "Power Food Manabi Tanzanit 75g", "price_from": false, "url": "https://kuksaqua.com/produkt/power-food-manabi-tanzanit-75g/", "img": "kuks-aqua-02.png", "price_eur": 18.5}, {"shop": "Кукс Аква", "name": "Power Food Artemia Soft Granule 350g", "price_from": false, "url": "https://kuksaqua.com/produkt/power-food-artemia-soft-granule-350g/", "img": "kuks-aqua-03.png", "price_eur": 36.3}, {"shop": "Кукс Аква", "name": "Power Food Artemia Soft Granule 175g", "price_from": false, "url": "https://kuksaqua.com/produkt/power-food-artemia-soft-granule-175g/", "img": "kuks-aqua-04.png", "price_eur": 25.0}, {"shop": "Кукс Аква", "name": "Power Food Black Food 75g", "price_from": false, "url": "https://kuksaqua.com/produkt/power-food-black-food-75g/", "img": "kuks-aqua-05.png", "price_eur": 18.5}, {"shop": "Ниагара", "name": "Външен филтър SunSun HW303B с UV лампа 9W", "price_from": false, "url": "https://aqua-zooshop.com/produkt/%d0%b2%d1%8a%d0%bd%d1%88%d0%b5%d0%bd-%d1%84%d0%b8%d0%bb%d1%82%d1%8a%d1%80-sunsun-hw303b-%d1%81-uv-%d0%bb%d0%b0%d0%bc%d0%bf%d0%b0-9w/", "img": "niagara-01.jpg", "price_eur": 122.71}, {"shop": "Ниагара", "name": "Prodac Aquacil, керамика за био филтрация, 700 гр", "price_from": false, "url": "https://aqua-zooshop.com/produkt/prodac-aquacil-%d0%ba%d0%b5%d1%80%d0%b0%d0%bc%d0%b8%d0%ba%d0%b0-%d0%b7%d0%b0-%d0%b1%d0%b8%d0%be-%d1%84%d0%b8%d0%bb%d1%82%d1%80%d0%b0%d1%86%d0%b8%d1%8f-%d0%bd%d0%b0-%d0%b0%d0%ba%d0%b2%d0%b0%d1%80/", "img": "niagara-02.jpg", "price_eur": 9.46}, {"shop": "Ниагара", "name": "Prodac Clarocar Активен Въглен, 300 гр", "price_from": false, "url": "https://aqua-zooshop.com/produkt/prodac-clarocar-%d0%b0%d0%ba%d1%82%d0%b8%d0%b2%d0%b5%d0%bd-%d0%b2%d1%8a%d0%b3%d0%bb%d0%b5%d0%bd-%d0%b7%d0%b0-%d0%b0%d0%ba%d0%b2%d0%b0%d1%80%d0%b8%d1%83%d0%bc-300-%d0%b3%d1%80/", "img": "niagara-03.jpg", "price_eur": 7.98}, {"shop": "Ниагара", "name": "Prodac Crystalcil, керамика за био филтрация, 500 гр", "price_from": false, "url": "https://aqua-zooshop.com/produkt/prodac-crystalcil-%d0%ba%d0%b5%d1%80%d0%b0%d0%bc%d0%b8%d0%ba%d0%b0-%d0%b7%d0%b0-%d0%b1%d0%b8%d0%be-%d1%84%d0%b8%d0%bb%d1%82%d1%80%d0%b0%d1%86%d0%b8%d1%8f-%d0%bd%d0%b0-%d0%b0%d0%ba%d0%b2%d0%b0%d1%80/", "img": "niagara-04.jpg", "price_eur": 13.91}, {"shop": "Ниагара", "name": "Био топчета Ferplast BLUBALLS", "price_from": false, "url": "https://aqua-zooshop.com/produkt/%d0%b1%d0%b8%d0%be-%d1%82%d0%be%d0%bf%d1%87%d0%b5%d1%82%d0%b0-ferplast-bluballs/", "img": "niagara-05.webp", "price_eur": 10.17}, {"shop": "AquariumBG", "name": "Замразена храна Ruto Artemia 100 g / 24 дози", "price_from": false, "url": "https://aquarium.bg/artemia-100-g-24-blisters-bg-html", "img": "aquariumbg-01.webp", "price_eur": 2.45}, {"shop": "AquariumBG", "name": "Многосъставна храна на гранули Tropical Supervit Mini Granulat", "price_from": false, "url": "https://aquarium.bg/mnogoc-ctavna-xrana-na-granuli-tropical-supervit-mini-granulat-html", "img": "aquariumbg-02.webp", "price_eur": 0.9}, {"shop": "AquariumBG", "name": "Замразена храна Ruto Bloodworm 1кг", "price_from": false, "url": "https://aquarium.bg/bloodworm-100-g-24-blisters-bg-html", "img": "aquariumbg-03.webp", "price_eur": 27.61}, {"shop": "AquariumBG", "name": "Hikari Fancy Guppy", "price_from": false, "url": "https://aquarium.bg/hikari-fancy-guppy-22102-bg-2-3705", "img": "aquariumbg-04.webp", "price_eur": 5.32}, {"shop": "AquariumBG", "name": "Hikari Algae Wafers", "price_from": false, "url": "https://aquarium.bg/hikari-algae-wafers-html", "img": "aquariumbg-05.webp", "price_eur": 2.97}, {"shop": "Акватика", "name": "Anarex-Bio Logic4 1L", "price_from": false, "url": "https://www.aquatica-bg.com/anarex-bio-logic4-100%20percent%20-%D0%B1%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%BDa-%D0%B1%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%8F-1l", "img": "akvatika-01.jpg", "price_eur": 26.6}, {"shop": "Акватика", "name": "AquaKing Bottomdrain Ø300mm 110 mm Grid", "price_from": false, "url": "https://www.aquatica-bg.com/aquaking-bottomdrain-%C3%98300mm-110-mm-grid", "img": "akvatika-02.jpg", "price_eur": 408.52}, {"shop": "Акватика", "name": "BactoPlus Filter Start Gel 1 L", "price_from": false, "url": "https://www.aquatica-bg.com/bactoplus-filter-start-gel-1-l-%D1%81%D1%82%D0%B0%D1%80%D1%82%D0%B8%D1%80%D0%B0%D1%89%D0%B0-%D0%B3%D0%B5%D0%BB-%D0%B1%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%8F-20-%D0%BA%D1%83%D0%B1%D0%B8%D0%BA%D0%B0-%D0%BD%D0%BE%D0%B2%D0%BE-%D0%B5%D0%B7%D0%B5%D1%80%D0%BE.", "img": "akvatika-03.jpg", "price_eur": 35.8}, {"shop": "Акватика", "name": "Colombo GH plus 5000ml", "price_from": false, "url": "https://www.aquatica-bg.com/colombo-gh-plus-5000ml-%D0%BF%D0%BE%D0%B2%D0%B8%D1%88%D0%B0%D0%B2%D0%B0-%D0%BE%D0%B1%D1%89%D0%B0%D1%82%D0%B0-%D1%82%D0%B2%D1%8A%D1%80%D0%B4%D0%BE%D1%81%D1%82-%D0%BD%D0%B0-%D0%B2%D0%BE%D0%B4%D0%B0%D1%82%D0%B0.", "img": "akvatika-04.jpg", "price_eur": 44.99}, {"shop": "Акватика", "name": "Easy Clear UV water sterilizer 36W", "price_from": false, "url": "https://www.aquatica-bg.com/easy-clear-uv-water-sterilizer-36w-att", "img": "akvatika-05.jpg", "price_eur": 120.15}, {"shop": "Aquarium Boutique", "name": "MasterLine Tweez Multicolor 30 cm", "price_from": false, "url": "https://aquarium-boutique.com/collections/new-arrival/products/masterline-tweez-multicolor-30-cm", "img": "aquarium-boutique-01.jpg", "price_eur": 24.99}, {"shop": "Aquarium Boutique", "name": "Tetra TabiMin XL 133 Tablets", "price_from": false, "url": "https://aquarium-boutique.com/collections/new-arrival/products/tetra-tabimin-xl-133-tabs-135-g", "img": "aquarium-boutique-02.jpg", "price_eur": 19.29}, {"shop": "Aquarium Boutique", "name": "Me CO2 Check Glass", "price_from": false, "url": "https://aquarium-boutique.com/collections/new-arrival/products/me-co2-check-glass", "img": "aquarium-boutique-03.jpg", "price_eur": 12.99}, {"shop": "Aquarium Boutique", "name": "Arka myAqua380 Reverse Osmosis System (до 380 л/ден)", "price_from": false, "url": "https://aquarium-boutique.com/collections/new-arrival/products/arka-myaqua380-reverse-osmosis-system-up-to-380-l-day", "img": "aquarium-boutique-04.jpg", "price_eur": 61.99}, {"shop": "Aquarium Boutique", "name": "Me CO2 Regulator Ultra – CO2 Regulator with Solenoid", "price_from": false, "url": "https://aquarium-boutique.com/collections/new-arrival/products/me-co2-regulator-ultra", "img": "aquarium-boutique-05.jpg", "price_eur": 139.99}, {"shop": "Аква Зона", "name": "DVS UV Lamp 75W Потопяема UVC лампа за езеро", "price_from": false, "url": "https://akvazona.eu/p/potopyaema-uv-c-lampa-lightech-75w-komplekt/", "img": "akva-zona-01.jpeg", "price_eur": 418.0}, {"shop": "Аква Зона", "name": "DVS ECO22 Гравитационен барабанен филтър", "price_from": false, "url": "https://akvazona.eu/p/dvs-eco22-gravitatsionen-barabanen-filtar-do-22-m³-koi-ezera/", "img": "akva-zona-02.jpeg", "price_eur": 2558.0}, {"shop": "Аква Зона", "name": "eSHa Cryptoplus тор за водни растения", "price_from": false, "url": "https://akvazona.eu/p/esha-cryptoplus-tor-buuster-uskoryavasht-rastezha-na-vodnite-rastenia/", "img": "akva-zona-03.jpg", "price_eur": 12.88}, {"shop": "Аква Зона", "name": "Aqua Nova мрежички с цип за филтърна медия, 5 размера", "price_from": true, "url": "https://akvazona.eu/p/mrezhichki-s-tsip-za-filtarna-media-aqua-nova-5-razmera-za-optimalna-poddrazhka-na-akvarium/", "img": "akva-zona-04.jpg", "price_eur": 1.2}, {"shop": "Аква Зона", "name": "DVS UV Lamp 42W Потопяема UVC лампа за езеро", "price_from": false, "url": "https://akvazona.eu/p/dvs-uv-lamp-42w-potopyaema-uvc-lampa-za-chista-voda-v-ezero/", "img": "akva-zona-05.jpeg", "price_eur": 397.0}, {"shop": "Еуфория", "name": "Easy-Life Aquamaker 100 ml кондиционер за чешмяна вода", "price_from": false, "url": "https://zooeuforia.bg/easy-life-aquamaker-100-ml-%D0%BA%D0%BE%D0%BD%D0%B4%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%B5%D1%80-%D0%B7%D0%B0-%D1%87%D0%B5%D1%88%D0%BC%D1%8F%D0%BD%D0%B0-%D0%B2%D0%BE%D0%B4%D0%B0/", "img": "euforia-01.jpg", "price_eur": 3.95}, {"shop": "Еуфория", "name": "Easy-Life Aquamaker 1000 ml кондиционер за чешмяна вода", "price_from": false, "url": "https://zooeuforia.bg/easy-life-aquamaker-1000-ml-%D0%BA%D0%BE%D0%BD%D0%B4%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%B5%D1%80-%D0%B7%D0%B0-%D1%87%D0%B5%D1%88%D0%BC%D1%8F%D0%BD%D0%B0-%D0%B2%D0%BE%D0%B4%D0%B0/", "img": "euforia-02.jpg", "price_eur": 16.7}, {"shop": "Еуфория", "name": "Easy-Life EasyStart 100 ml стартиращи бактерии за аквариум", "price_from": false, "url": "https://zooeuforia.bg/easy-life-easystart-100-ml-%D1%81%D1%82%D0%B0%D1%80%D1%82%D0%B8%D1%80%D0%B0%D1%89%D0%B8-%D0%B1%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D0%B8-%D0%B7%D0%B0-%D0%B0%D0%BA%D0%B2%D0%B0%D1%80%D0%B8%D1%83%D0%BC/", "img": "euforia-03.jpg", "price_eur": 3.95}, {"shop": "Еуфория", "name": "Easy-Life EasyStart 1000 ml стартиращи бактерии за аквариум", "price_from": false, "url": "https://zooeuforia.bg/easy-life-easystart-1000-ml-%D1%81%D1%82%D0%B0%D1%80%D1%82%D0%B8%D1%80%D0%B0%D1%89%D0%B8-%D0%B1%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D0%B8-%D0%B7%D0%B0-%D0%B0%D0%BA%D0%B2%D0%B0%D1%80%D0%B8%D1%83%D0%BC/", "img": "euforia-04.jpg", "price_eur": 16.7}, {"shop": "Еуфория", "name": "Easy-Life Filter Medium 100 ml течен филтър за аквариум", "price_from": false, "url": "https://zooeuforia.bg/easy-life-filter-medium-100-ml-%D1%82%D0%B5%D1%87%D0%B5%D0%BD-%D1%84%D0%B8%D0%BB%D1%82%D1%8A%D1%80-%D0%B7%D0%B0-%D0%B0%D0%BA%D0%B2%D0%B0%D1%80%D0%B8%D1%83%D0%BC/", "img": "euforia-05.jpg", "price_eur": 3.95}, {"shop": "Зоохрани", "name": "Храна за дънни рибки DR. BASSLEER BIOFISH FOOD BETTER TABS", "price_eur": 7.6, "price_from": true, "url": "https://zoohrani.com/better-tabs-dr-bassleer-biofish-food", "img": "zoohrani-01.jpg"}, {"shop": "Зоохрани", "name": "Храна за рибки DR. BASSLEER BIOFISH FOOD BABY+NANO", "price_eur": 15.1, "price_from": true, "url": "https://zoohrani.com/baby-nano-dr-bassleer-biofish-food", "img": "zoohrani-02.jpg"}, {"shop": "Зоохрани", "name": "DR. BASSLEER POWER-FISH - Подсилващ имунитета витаминен комплекс за риби", "price_eur": 7.06, "price_from": false, "url": "https://zoohrani.com/dr-bassleer-power-fish-podsilvasht-imuniteta-vitaminen-kompleks-za-ribi", "img": "zoohrani-03.jpg"}, {"shop": "Зоохрани", "name": "Храна за скариди с чесън Dr. Bassleer BF SHRIMP STICKS GARLIC - 60гр.", "price_eur": 7.1, "price_from": false, "url": "https://zoohrani.com/hrana-za-skaridi-s-chesan-dr-bassleer-bf-shrimp-sticks-garlic-60gr", "img": "zoohrani-04.jpg"}, {"shop": "Зоохрани", "name": "Храна за рибки DR. BASSLEER BIOFISH FOOD PROFESSIONAL TREAT", "price_eur": 49.0, "price_from": false, "url": "https://zoohrani.com/professional-treat-dr-bassleer-biofish-food", "img": "zoohrani-05.jpg"}];
+  var PRODUCTS = [{"shop": "Aqua Life", "name": "Myloplus rubripinnis (Redhook) Giant Silver Dollar Fish", "price_from": false, "url": "https://aqualife.bg/myloplus_rubripinnis_redhook_giant_silver_dollar_fish-37423.html", "img": "aqua-life-01.jpg", "price_eur": 38.35}, {"shop": "Aqua Life", "name": "Nandopsis tetracanthus", "price_from": false, "url": "https://aqualife.bg/nandopsis_tetracanthus-31643.html", "img": "aqua-life-02.jpg", "price_eur": 9.21}, {"shop": "Aqua Life", "name": "Gymnothorax polyuranodon-20-25см", "price_from": false, "url": "https://aqualife.bg/gymnothorax_polyuranodon_20_25%D1%81%D0%BC-45853.html", "img": "aqua-life-03.jpg", "price_eur": 120.0}, {"shop": "Aqua Life", "name": "Vieja fenestratus marble 4cm", "price_from": false, "url": "https://aqualife.bg/vieja_fenestratus_marble_4cm-39133.html", "img": "aqua-life-04.jpg", "price_eur": 9.21}, {"shop": "Aqua Life", "name": "Барбус цветен-червен 2-3см", "price_from": false, "url": "https://aqualife.bg/%D0%B1%D0%B0%D1%80%D0%B1%D1%83%D1%81_%D1%86%D0%B2%D0%B5%D1%82%D0%B5%D0%BD_%D1%87%D0%B5%D1%80%D0%B2%D0%B5%D0%BD_2_3%D1%81%D0%BC-20583.html", "img": "aqua-life-05.jpg", "price_eur": 2.56}, {"shop": "Aquav", "name": "Оборудван аквариум – черен силикон – д60/ш30/в40 cm – 72 литра", "price_from": false, "url": "https://aquav.bg/product/oborudvan-cheren-72/", "img": "aquav-01.jpg", "price_eur": 79.0}, {"shop": "Aquav", "name": "Оборудван аквариум – прозрачен силикон – д43/ш22/в29 cm – 26 литра", "price_from": false, "url": "https://aquav.bg/product/oborudvan-prozrachen-26/", "img": "aquav-02.jpg", "price_eur": 35.0}, {"shop": "Aquav", "name": "Базов аквариум – 10 мм стъкло – черен силикон – д140/ш45/в60 cm – 378 литра", "price_from": false, "url": "https://aquav.bg/product/base-aquarium-110-50-50/", "img": "aquav-03.jpg", "price_eur": 387.0}, {"shop": "Aquav", "name": "Оборудван аквариум – черен силикон – д50/ш28/в35 cm – 49 литра", "price_from": false, "url": "https://aquav.bg/product/oborudvan-cheren-49/", "img": "aquav-04.jpg", "price_eur": 60.0}, {"shop": "Aquav", "name": "Базов аквариум – 6 мм стъкло – черен силикон – д80/ш35/в45 cm – 126 литра", "price_from": false, "url": "https://aquav.bg/product/bazov-akvarium-6mm-80-35-45/", "img": "aquav-05.jpg", "price_eur": 110.0}, {"shop": "Fish & Pets zone", "name": "Bloodworm Flakes 100гр. – люспи с хирономус", "price_from": false, "url": "https://aquapetshop.com/bg-product-details-13689.html", "img": "fish-pets-zone-01.jpg", "price_eur": 14.0}, {"shop": "Fish & Pets zone", "name": "Blackworm Flakes 100гр. – люспи с черен червей", "price_from": false, "url": "https://aquapetshop.com/bg-product-details-13688.html", "img": "fish-pets-zone-02.jpg", "price_eur": 14.0}, {"shop": "Fish & Pets zone", "name": "Red Booster Flakes 100гр. – люспи за интензивни червени цветове", "price_from": false, "url": "https://aquapetshop.com/bg-product-details-13687.html", "img": "fish-pets-zone-03.jpg", "price_eur": 15.0}, {"shop": "Fish & Pets zone", "name": "Spirulina Chlorella Flakes 100гр. – растителна храна", "price_from": false, "url": "https://aquapetshop.com/bg-product-details-13686.html", "img": "fish-pets-zone-04.jpg", "price_eur": 10.0}, {"shop": "Fish & Pets zone", "name": "Artemia Soft Granules 75гр. – мека гранула с артемия", "price_from": false, "url": "https://aquapetshop.com/bg-product-details-13680.html", "img": "fish-pets-zone-05.jpg", "price_eur": 8.0}, {"shop": "Аквадрийм", "name": "Fish Science – Tropical Flakes", "price_from": true, "url": "https://aquadream.bg/produkt/fish-science-tropical-flakes-%d0%bf%d1%80%d0%b5%d0%bc%d0%b8%d1%83%d0%bc-%d1%85%d1%80%d0%b0%d0%bd%d0%b0-%d0%bd%d0%b0-%d0%bb%d1%8e%d1%81%d0%bf%d0%b8-%d0%b7%d0%b0-%d0%b2%d1%81%d0%b8%d1%87%d0%ba%d0%b8/", "img": "aquadream-01.jpg", "price_eur": 5.49}, {"shop": "Аквадрийм", "name": "Fish Science – Fish Treats with Algae (лепящи за стъклото)", "price_from": true, "url": "https://aquadream.bg/produkt/fish-science-fish-treats-with-algae-%d0%bf%d1%80%d0%b5%d0%bc%d0%b8%d1%83%d0%bc-%d0%bb%d0%b0%d0%ba%d0%be%d0%bc%d1%81%d1%82%d0%b2%d0%b0-%d0%b7%d0%b0-%d1%80%d0%b8%d0%b1%d0%b8-%d1%81-%d0%b2%d0%be/", "img": "aquadream-02.jpg", "price_eur": 6.5}, {"shop": "Аквадрийм", "name": "Fish Science Guppy Flakes", "price_from": true, "url": "https://aquadream.bg/produkt/fish-science-guppy-flakes-%d0%bf%d1%80%d0%b5%d0%bc%d0%b8%d1%83%d0%bc-%d0%bd%d0%b0%d1%82%d1%83%d1%80%d0%b0%d0%bb%d0%bd%d0%b0-%d1%85%d1%80%d0%b0%d0%bd%d0%b0-%d0%bd%d0%b0-%d0%bb%d1%8e%d1%81%d0%bf%d0%b8/", "img": "aquadream-03.jpg", "price_eur": 6.0}, {"shop": "Аквадрийм", "name": "Fish Science Microgranules", "price_from": true, "url": "https://aquadream.bg/produkt/fish-science-microgranules-%d0%bc%d0%b8%d0%ba%d1%80%d0%be%d0%b3%d1%80%d0%b0%d0%bd%d1%83%d0%bb%d0%b8-%d0%b7%d0%b0-%d1%80%d0%b8%d0%b1%d0%b8-%d0%b4%d0%be-3%d1%81%d0%bc-%d0%b2%d0%ba%d0%bb-%d0%b3%d1%83/", "img": "aquadream-04.jpg", "price_eur": 6.5}, {"shop": "Аквадрийм", "name": "eSHa Gdex 20ml Препарат срещу външни паразити", "price_from": false, "url": "https://aquadream.bg/produkt/esha-gdex-20ml-%d0%bf%d1%80%d0%b5%d0%bf%d0%b0%d1%80%d0%b0%d1%82-%d1%81%d1%80%d0%b5%d1%89%d1%83-%d0%b2%d1%8a%d0%bd%d1%88%d0%bd%d0%b8-%d0%bf%d0%b0%d1%80%d0%b0%d0%b7%d0%b8%d1%82%d0%b8/", "img": "aquadream-05.jpg", "price_eur": 12.5}, {"shop": "Кукс Аква", "name": "Power Food AquaFood Special 75g", "price_from": false, "url": "https://kuksaqua.com/produkt/power-food-aquafood-special-75g/", "img": "kuks-aqua-01.png", "price_eur": 12.0}, {"shop": "Кукс Аква", "name": "Power Food Manabi Tanzanit 75g", "price_from": false, "url": "https://kuksaqua.com/produkt/power-food-manabi-tanzanit-75g/", "img": "kuks-aqua-02.png", "price_eur": 18.5}, {"shop": "Кукс Аква", "name": "Power Food Artemia Soft Granule 350g", "price_from": false, "url": "https://kuksaqua.com/produkt/power-food-artemia-soft-granule-350g/", "img": "kuks-aqua-03.png", "price_eur": 36.3}, {"shop": "Кукс Аква", "name": "Power Food Artemia Soft Granule 175g", "price_from": false, "url": "https://kuksaqua.com/produkt/power-food-artemia-soft-granule-175g/", "img": "kuks-aqua-04.png", "price_eur": 25.0}, {"shop": "Кукс Аква", "name": "Power Food Black Food 75g", "price_from": false, "url": "https://kuksaqua.com/produkt/power-food-black-food-75g/", "img": "kuks-aqua-05.png", "price_eur": 18.5}, {"shop": "Ниагара", "name": "Външен филтър SunSun HW303B с UV лампа 9W", "price_from": false, "url": "https://aqua-zooshop.com/produkt/%d0%b2%d1%8a%d0%bd%d1%88%d0%b5%d0%bd-%d1%84%d0%b8%d0%bb%d1%82%d1%8a%d1%80-sunsun-hw303b-%d1%81-uv-%d0%bb%d0%b0%d0%bc%d0%bf%d0%b0-9w/", "img": "niagara-01.jpg", "price_eur": 122.71}, {"shop": "Ниагара", "name": "Prodac Aquacil, керамика за био филтрация, 700 гр", "price_from": false, "url": "https://aqua-zooshop.com/produkt/prodac-aquacil-%d0%ba%d0%b5%d1%80%d0%b0%d0%bc%d0%b8%d0%ba%d0%b0-%d0%b7%d0%b0-%d0%b1%d0%b8%d0%be-%d1%84%d0%b8%d0%bb%d1%82%d1%80%d0%b0%d1%86%d0%b8%d1%8f-%d0%bd%d0%b0-%d0%b0%d0%ba%d0%b2%d0%b0%d1%80/", "img": "niagara-02.jpg", "price_eur": 9.46}, {"shop": "Ниагара", "name": "Prodac Clarocar Активен Въглен, 300 гр", "price_from": false, "url": "https://aqua-zooshop.com/produkt/prodac-clarocar-%d0%b0%d0%ba%d1%82%d0%b8%d0%b2%d0%b5%d0%bd-%d0%b2%d1%8a%d0%b3%d0%bb%d0%b5%d0%bd-%d0%b7%d0%b0-%d0%b0%d0%ba%d0%b2%d0%b0%d1%80%d0%b8%d1%83%d0%bc-300-%d0%b3%d1%80/", "img": "niagara-03.jpg", "price_eur": 7.98}, {"shop": "Ниагара", "name": "Prodac Crystalcil, керамика за био филтрация, 500 гр", "price_from": false, "url": "https://aqua-zooshop.com/produkt/prodac-crystalcil-%d0%ba%d0%b5%d1%80%d0%b0%d0%bc%d0%b8%d0%ba%d0%b0-%d0%b7%d0%b0-%d0%b1%d0%b8%d0%be-%d1%84%d0%b8%d0%bb%d1%82%d1%80%d0%b0%d1%86%d0%b8%d1%8f-%d0%bd%d0%b0-%d0%b0%d0%ba%d0%b2%d0%b0%d1%80/", "img": "niagara-04.jpg", "price_eur": 13.91}, {"shop": "Ниагара", "name": "Био топчета Ferplast BLUBALLS", "price_from": false, "url": "https://aqua-zooshop.com/produkt/%d0%b1%d0%b8%d0%be-%d1%82%d0%be%d0%bf%d1%87%d0%b5%d1%82%d0%b0-ferplast-bluballs/", "img": "niagara-05.webp", "price_eur": 10.17}, {"shop": "AquariumBG", "name": "Замразена храна Ruto Artemia 100 g / 24 дози", "price_from": false, "url": "https://aquarium.bg/artemia-100-g-24-blisters-bg-html", "img": "aquariumbg-01.webp", "price_eur": 2.45}, {"shop": "AquariumBG", "name": "Многосъставна храна на гранули Tropical Supervit Mini Granulat", "price_from": false, "url": "https://aquarium.bg/mnogoc-ctavna-xrana-na-granuli-tropical-supervit-mini-granulat-html", "img": "aquariumbg-02.webp", "price_eur": 0.9}, {"shop": "AquariumBG", "name": "Замразена храна Ruto Bloodworm 1кг", "price_from": false, "url": "https://aquarium.bg/bloodworm-100-g-24-blisters-bg-html", "img": "aquariumbg-03.webp", "price_eur": 27.61}, {"shop": "AquariumBG", "name": "Hikari Fancy Guppy", "price_from": false, "url": "https://aquarium.bg/hikari-fancy-guppy-22102-bg-2-3705", "img": "aquariumbg-04.webp", "price_eur": 5.32}, {"shop": "AquariumBG", "name": "Hikari Algae Wafers", "price_from": false, "url": "https://aquarium.bg/hikari-algae-wafers-html", "img": "aquariumbg-05.webp", "price_eur": 2.97}, {"shop": "Акватика", "name": "Anarex-Bio Logic4 1L", "price_from": false, "url": "https://www.aquatica-bg.com/anarex-bio-logic4-100%20percent%20-%D0%B1%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%BDa-%D0%B1%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%8F-1l", "img": "akvatika-01.jpg", "price_eur": 26.6}, {"shop": "Акватика", "name": "AquaKing Bottomdrain Ø300mm 110 mm Grid", "price_from": false, "url": "https://www.aquatica-bg.com/aquaking-bottomdrain-%C3%98300mm-110-mm-grid", "img": "akvatika-02.jpg", "price_eur": 408.52}, {"shop": "Акватика", "name": "BactoPlus Filter Start Gel 1 L", "price_from": false, "url": "https://www.aquatica-bg.com/bactoplus-filter-start-gel-1-l-%D1%81%D1%82%D0%B0%D1%80%D1%82%D0%B8%D1%80%D0%B0%D1%89%D0%B0-%D0%B3%D0%B5%D0%BB-%D0%B1%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%8F-20-%D0%BA%D1%83%D0%B1%D0%B8%D0%BA%D0%B0-%D0%BD%D0%BE%D0%B2%D0%BE-%D0%B5%D0%B7%D0%B5%D1%80%D0%BE.", "img": "akvatika-03.jpg", "price_eur": 35.8}, {"shop": "Акватика", "name": "Colombo GH plus 5000ml", "price_from": false, "url": "https://www.aquatica-bg.com/colombo-gh-plus-5000ml-%D0%BF%D0%BE%D0%B2%D0%B8%D1%88%D0%B0%D0%B2%D0%B0-%D0%BE%D0%B1%D1%89%D0%B0%D1%82%D0%B0-%D1%82%D0%B2%D1%8A%D1%80%D0%B4%D0%BE%D1%81%D1%82-%D0%BD%D0%B0-%D0%B2%D0%BE%D0%B4%D0%B0%D1%82%D0%B0.", "img": "akvatika-04.jpg", "price_eur": 44.99}, {"shop": "Акватика", "name": "Easy Clear UV water sterilizer 36W", "price_from": false, "url": "https://www.aquatica-bg.com/easy-clear-uv-water-sterilizer-36w-att", "img": "akvatika-05.jpg", "price_eur": 120.15}, {"shop": "Aquarium Boutique", "name": "MasterLine Tweez Multicolor 30 cm", "price_from": false, "url": "https://aquarium-boutique.com/collections/new-arrival/products/masterline-tweez-multicolor-30-cm", "img": "aquarium-boutique-01.jpg", "price_eur": 24.99}, {"shop": "Aquarium Boutique", "name": "Tetra TabiMin XL 133 Tablets", "price_from": false, "url": "https://aquarium-boutique.com/collections/new-arrival/products/tetra-tabimin-xl-133-tabs-135-g", "img": "aquarium-boutique-02.jpg", "price_eur": 19.29}, {"shop": "Aquarium Boutique", "name": "Me CO2 Check Glass", "price_from": false, "url": "https://aquarium-boutique.com/collections/new-arrival/products/me-co2-check-glass", "img": "aquarium-boutique-03.jpg", "price_eur": 12.99}, {"shop": "Aquarium Boutique", "name": "Arka myAqua380 Reverse Osmosis System (до 380 л/ден)", "price_from": false, "url": "https://aquarium-boutique.com/collections/new-arrival/products/arka-myaqua380-reverse-osmosis-system-up-to-380-l-day", "img": "aquarium-boutique-04.jpg", "price_eur": 61.99}, {"shop": "Aquarium Boutique", "name": "Me CO2 Regulator Ultra – CO2 Regulator with Solenoid", "price_from": false, "url": "https://aquarium-boutique.com/collections/new-arrival/products/me-co2-regulator-ultra", "img": "aquarium-boutique-05.jpg", "price_eur": 139.99}, {"shop": "Аква Зона", "name": "DVS UV Lamp 75W Потопяема UVC лампа за езеро", "price_from": false, "url": "https://akvazona.eu/p/potopyaema-uv-c-lampa-lightech-75w-komplekt/", "img": "akva-zona-01.jpeg", "price_eur": 418.0}, {"shop": "Аква Зона", "name": "DVS ECO22 Гравитационен барабанен филтър", "price_from": false, "url": "https://akvazona.eu/p/dvs-eco22-gravitatsionen-barabanen-filtar-do-22-m³-koi-ezera/", "img": "akva-zona-02.jpeg", "price_eur": 2558.0}, {"shop": "Аква Зона", "name": "eSHa Cryptoplus тор за водни растения", "price_from": false, "url": "https://akvazona.eu/p/esha-cryptoplus-tor-buuster-uskoryavasht-rastezha-na-vodnite-rastenia/", "img": "akva-zona-03.jpg", "price_eur": 12.88}, {"shop": "Аква Зона", "name": "Aqua Nova мрежички с цип за филтърна медия, 5 размера", "price_from": true, "url": "https://akvazona.eu/p/mrezhichki-s-tsip-za-filtarna-media-aqua-nova-5-razmera-za-optimalna-poddrazhka-na-akvarium/", "img": "akva-zona-04.jpg", "price_eur": 1.2}, {"shop": "Аква Зона", "name": "DVS UV Lamp 42W Потопяема UVC лампа за езеро", "price_from": false, "url": "https://akvazona.eu/p/dvs-uv-lamp-42w-potopyaema-uvc-lampa-za-chista-voda-v-ezero/", "img": "akva-zona-05.jpeg", "price_eur": 397.0}, {"shop": "Еуфория", "name": "Easy-Life Aquamaker 100 ml кондиционер за чешмяна вода", "price_from": false, "url": "https://zooeuforia.bg/easy-life-aquamaker-100-ml-%D0%BA%D0%BE%D0%BD%D0%B4%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%B5%D1%80-%D0%B7%D0%B0-%D1%87%D0%B5%D1%88%D0%BC%D1%8F%D0%BD%D0%B0-%D0%B2%D0%BE%D0%B4%D0%B0/", "img": "euforia-01.jpg", "price_eur": 3.95}, {"shop": "Еуфория", "name": "Easy-Life Aquamaker 1000 ml кондиционер за чешмяна вода", "price_from": false, "url": "https://zooeuforia.bg/easy-life-aquamaker-1000-ml-%D0%BA%D0%BE%D0%BD%D0%B4%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%B5%D1%80-%D0%B7%D0%B0-%D1%87%D0%B5%D1%88%D0%BC%D1%8F%D0%BD%D0%B0-%D0%B2%D0%BE%D0%B4%D0%B0/", "img": "euforia-02.jpg", "price_eur": 16.7}, {"shop": "Еуфория", "name": "Easy-Life EasyStart 100 ml стартиращи бактерии за аквариум", "price_from": false, "url": "https://zooeuforia.bg/easy-life-easystart-100-ml-%D1%81%D1%82%D0%B0%D1%80%D1%82%D0%B8%D1%80%D0%B0%D1%89%D0%B8-%D0%B1%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D0%B8-%D0%B7%D0%B0-%D0%B0%D0%BA%D0%B2%D0%B0%D1%80%D0%B8%D1%83%D0%BC/", "img": "euforia-03.jpg", "price_eur": 3.95}, {"shop": "Еуфория", "name": "Easy-Life EasyStart 1000 ml стартиращи бактерии за аквариум", "price_from": false, "url": "https://zooeuforia.bg/easy-life-easystart-1000-ml-%D1%81%D1%82%D0%B0%D1%80%D1%82%D0%B8%D1%80%D0%B0%D1%89%D0%B8-%D0%B1%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D0%B8-%D0%B7%D0%B0-%D0%B0%D0%BA%D0%B2%D0%B0%D1%80%D0%B8%D1%83%D0%BC/", "img": "euforia-04.jpg", "price_eur": 16.7}, {"shop": "Еуфория", "name": "Easy-Life Filter Medium 100 ml течен филтър за аквариум", "price_from": false, "url": "https://zooeuforia.bg/easy-life-filter-medium-100-ml-%D1%82%D0%B5%D1%87%D0%B5%D0%BD-%D1%84%D0%B8%D0%BB%D1%82%D1%8A%D1%80-%D0%B7%D0%B0-%D0%B0%D0%BA%D0%B2%D0%B0%D1%80%D0%B8%D1%83%D0%BC/", "img": "euforia-05.jpg", "price_eur": 3.95}, {"shop": "Зоохрани", "name": "Храна за дънни рибки DR. BASSLEER BIOFISH FOOD BETTER TABS", "price_eur": 7.6, "price_from": true, "url": "https://zoohrani.com/better-tabs-dr-bassleer-biofish-food", "img": "zoohrani-01.jpg"}, {"shop": "Зоохрани", "name": "Храна за рибки DR. BASSLEER BIOFISH FOOD BABY+NANO", "price_eur": 15.1, "price_from": true, "url": "https://zoohrani.com/baby-nano-dr-bassleer-biofish-food", "img": "zoohrani-02.jpg"}, {"shop": "Зоохрани", "name": "DR. BASSLEER POWER-FISH - Подсилващ имунитета витаминен комплекс за риби", "price_eur": 7.06, "price_from": false, "url": "https://zoohrani.com/dr-bassleer-power-fish-podsilvasht-imuniteta-vitaminen-kompleks-za-ribi", "img": "zoohrani-03.jpg"}, {"shop": "Зоохрани", "name": "Храна за скариди с чесън Dr. Bassleer BF SHRIMP STICKS GARLIC - 60гр.", "price_eur": 7.1, "price_from": false, "url": "https://zoohrani.com/hrana-za-skaridi-s-chesan-dr-bassleer-bf-shrimp-sticks-garlic-60gr", "img": "zoohrani-04.jpg"}, {"shop": "Зоохрани", "name": "Храна за рибки DR. BASSLEER BIOFISH FOOD PROFESSIONAL TREAT", "price_eur": 49.0, "price_from": false, "url": "https://zoohrani.com/professional-treat-dr-bassleer-biofish-food", "img": "zoohrani-05.jpg"}, {"shop": "Killiman Ltd", "name": "Всеки ден е черен петък!", "price_eur": 0.5, "price_from": true, "url": "https://www.olx.bg/d/ad/vseki-den-e-cheren-petak-CID339-ID9gb3E.html", "img": "killiman-olx-01.jpg", "source": "OLX"}];
   var grid = document.getElementById('product-grid');
   if(!grid || !PRODUCTS || !PRODUCTS.length) return;
   function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
   function fmt(n){ return n.toFixed(2).replace('.', ',').replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' €'; }
   function shuffle(a){ for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i];a[i]=a[j];a[j]=t; } return a; }
   function render(){
-    var picked = shuffle(PRODUCTS.slice()).slice(0, 6);
+    var pool = shuffle(PRODUCTS.slice());
+    var picked = [];
+    var seen = {};
+    var i;
+    for(i=0;i<pool.length && picked.length<6;i++){
+      if(!seen[pool[i].shop]){ seen[pool[i].shop]=true; picked.push(pool[i]); }
+    }
+    for(i=0;i<pool.length && picked.length<6;i++){
+      if(picked.indexOf(pool[i])<0) picked.push(pool[i]);
+    }
     grid.innerHTML = picked.map(function(p){
       var img = p.img ? '<img src="images/products/' + esc(p.img) + '" alt="" loading="lazy">' : '';
+      var badge = p.source ? '<span class="product-badge">' + esc(p.source) + '</span>' : '';
       var price = (p.price_from ? 'от ' : '') + fmt(p.price_eur);
       return '<a class="product-card" href="' + esc(p.url) + '" target="_blank" rel="noopener">'
+        + badge
         + img
         + '<span class="product-name">' + esc(p.name) + '</span>'
         + '<span class="product-price">' + price + '</span>'
