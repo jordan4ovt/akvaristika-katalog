@@ -1646,7 +1646,9 @@ footer a{color:#fff}
   function shuffle(a){ for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i];a[i]=a[j];a[j]=t; } return a; }
   var pinned = NEWS.filter(function(n){ return n.pinned; });
   var rest = NEWS.filter(function(n){ return !n.pinned; });
-  if(btn) btn.style.display = (rest.length > 1) ? '' : 'none';
+  var need = 2 - Math.min(pinned.length, 2);
+  if(btn) btn.style.display = (rest.length > need) ? '' : 'none';
+  var shownUrls = [];
   function card(n){
     var h = '<article class="fb-card">';
     if(n.img) h += '<img src="images/fb-news/' + esc(n.img) + '" alt="" loading="lazy">';
@@ -1659,7 +1661,13 @@ footer a{color:#fff}
     return h;
   }
   function render(){
-    var shown = pinned.concat(shuffle(rest.slice()).slice(0, 5));
+    var shown = pinned.slice(0, 2);
+    var pool = rest.filter(function(n){ return shownUrls.indexOf(n.url) === -1; });
+    if(pool.length < need) pool = rest.slice();
+    shuffle(pool);
+    var picked = pool.slice(0, need);
+    shownUrls = picked.map(function(n){ return n.url; });
+    shown = shown.concat(picked);
     grid.innerHTML = shown.map(card).join('\n');
   }
   render();
