@@ -113,6 +113,7 @@ footer a{color:#fff}
 
 
 .fb-news{max-width:1100px;margin:1.5rem auto 0;padding:0 1rem}
+.fb-news.fb-after{border-top:1px solid var(--line);padding-top:1.5rem}
 .fb-news h2{border:none;margin-bottom:.2rem}
 .fb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1rem}
 .fb-card{background:#fff;border:1px solid var(--line);border-radius:.8rem;padding:1rem;box-shadow:0 1px 3px rgba(10,94,93,.08)}
@@ -146,7 +147,11 @@ footer a{color:#fff}
   <div class="product-grid" id="product-grid"></div>
   <p class="products-note">Възможно е цената тук да се различава от тази в магазина или в обявата — проверете я там.</p>
 </section>
-
+<section class="fb-news fb-after" id="fb-novini">
+  <h2>Фейсбук новини от останалите участници</h2>
+  <p class="sec-intro">Последните обяви от Facebook на участниците в каталога, които нямат собствен сайт — с връзка към самата публикация.</p>
+  <div class="fb-grid" id="fb-grid"></div>
+</section>
 
 <footer>
   <p>Продукти от магазините и обявите в <a href="index.html">каталога за акваристика</a>.</p>
@@ -199,6 +204,27 @@ footer a{color:#fff}
   }).join('');
 })();
 </script>
-
+<script>
+(function(){
+  var NEWS = [{"body": "Хелер — 1,50 € · Гупа — 1,50 € · Скалар — 2 €", "date": "21 декември 2026, 11:27", "participant": "Зоомагазин Пираня — Румяна Бинева", "source": "група „АКВАРИСТИКА СТАРА ЗАГОРА“", "title": "Промоция в зоомагазин „Пираня“ — от 22 до 31 декември", "url": "https://www.facebook.com/groups/427798781115749/permalink/2302568503638758/", "img": "rumyana-piranya-01.webp"}, {"body": "Размер над 17 см, повече инфо на лично или 0888102266, гр. София.", "date": "19 декември 2026, 18:19", "participant": "Diskus Fish Bulgaria", "source": "група „Discus Fan Club Bulgaria“", "title": "Налични диви дискуси", "url": "https://facebook.com/groups/1430988403968408/permalink/2929715544095679/", "img": "diskus-01.webp"}, {"body": "Резервации за лотоси, сезон 2027.", "date": "14 декември 2026, 10:04", "participant": "Светлан Николов", "source": "лична стена", "title": "Време е за резервиране на желаните от вас лотоси", "url": "https://facebook.com/reel/2299147764363956/", "img": "svetlan-01.jpg"}, {"participant": "AQUA CARE", "source": "профил", "date": "15 декември 2026, 08:52", "title": "Диви скаларии Алтум", "body": "Истинското бижу на сладководния аквариум — внушителни перки и естествена красота.", "url": "https://www.facebook.com/61569383690264/posts/pfbid0ZsPZEy7kqE6tUFFcWRMF4qqo9moWKnb7XoJ4Wi6trRoQBCrx7korGFESgYAzf4f6l/", "img": "aqua-care-01.webp"}];
+  var grid = document.getElementById('fb-grid');
+  if(!grid || !NEWS || !NEWS.length) return;
+  function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+  function shuffle(a){ for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i];a[i]=a[j];a[j]=t; } return a; }
+  function card(n){
+    var h = '<article class="fb-card">';
+    if(n.img) h += '<img src="images/fb-news/' + esc(n.img) + '" alt="" loading="lazy">';
+    h += '<p class="fb-who">' + esc(n.participant) + '</p>'
+      + '<p class="fb-meta">' + esc(n.date) + ' · ' + esc(n.source) + '</p>'
+      + '<p><strong>' + esc(n.title) + '</strong></p>'
+      + '<p class="fb-prices">' + esc(n.body) + '</p>'
+      + '<p><a href="' + esc(n.url) + '" target="_blank" rel="noopener">Виж публикацията →</a></p>'
+      + '</article>';
+    return h;
+  }
+  shuffle(NEWS);
+  grid.innerHTML = NEWS.map(card).join('\n');
+})();
+</script>
 </body>
 </html>
