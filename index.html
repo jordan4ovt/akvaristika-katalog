@@ -1432,10 +1432,15 @@ footer a{color:#fff}
 <script>
 (function(){
   var toTop=document.getElementById('toTop');
+  if(!toTop) return;
   window.addEventListener('scroll',function(){
     toTop.classList.toggle('show',window.scrollY>400);
   });
   toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+<script>
+(function(){
   var q=document.getElementById('q'), info=document.getElementById('resultinfo'), nr=document.getElementById('noresults');
   function norm(s){return s.toLowerCase();}
   q.addEventListener('input',function(){
