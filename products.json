@@ -2,9 +2,15 @@
   "meta": {
     "collected": "2026-12-19",
     "currency_note": "Цените се показват в евро — както са обявени в магазините (България е в еврозоната от 1 януари 2026 г.). Където страницата показва и лева, еврото е по фиксирания курс 1 EUR = 1.95583 лв. Зоохрани са добавени на 19.12.2026, след като Йордан показа, че сайтът им има цени (първото проучване погрешно ги пропусна).",
-    "shops_included": 12,
-    "total": 60,
-    "title": "Случайни продукти от магазините на всеки от каталога"
+    "shops_included": 13,
+    "total": 87,
+    "olx_included": 1,
+    "olx_note": "От 21.12.2026: обяви в OLX от участници без собствен онлайн магазин (първа — Killiman Ltd, обява „Всеки ден е черен петък!“, проверена на живо на 21.12.2026). Цената е „от“, защото обявата е ценоразпис с много риби. Обявите в OLX изтичат — при седмичното обновяване се проверява дали обявата още е жива.",
+    "title": "Случайни продукти от магазините и обявите в каталога",
+    "rastenieto_note": "От 21.12.2026: 6 промоционални LED лампи WEEK AQUA RGB-UV от „Растението“ (Жоро Химчев) — промоция до 31.12.2026. Магазинът rastenieto.kingeshop.com в момента не се отваря (KingEshop 404, проверено на 21.12.2026 в три браузъра), затова цените и снимките са от Facebook публикациите на страницата от 13.12.2026, а картите сочат към публикациите, не към страници на магазина. Трите лампи P серия споделят една обща снимка (серийна графика), както е в самите публикации. L 600 PRO ver.3 няма снимка в публикацията си — картата е без снимка. След 31.12.2026 лампите се махат или се подменят с актуални цени.",
+    "bazar_included": 10,
+    "bazar_note": "От 25.12.2026: обяви в Bazar.bg от Зооцентър (отделна фирма от Зоохрани, един собственик; 10 обяви за акваристика, проверени на живо на 25.12.2026 — живите обяви са по-старите им ID-та, а по-новите дубликати (48xxxx) вече не са активни). Обявите в Bazar.bg изтичат — при седмичното обновяване се проверява дали всяка още е жива.",
+    "christmas_promo_note": "От 25.12.2026: 10 промоционални продукта от коледни/активни намаления — AquariumBG (Коледни намаления до -55%, до края на декември 2026; само Ciano Aqua 20, останалите 3 аквариума не можаха да се намерят като продуктови страници заради bot-защита), Aqua Life (ПРОМОЦИИ, 4 продукта), Аквадрийм (Горещи оферти, 4 продукта), Fish & Pets zone (WEEK AQUA P600 Pro). Плюс Easy Clear UV 36W на Акватика с промо цена 108.14 € (потвърдена на живо 25.12.2026). НЕ са добавени: SunSun HW302 и Oase BioPlus 100 (отстъпките вече не са активни на живо) и 4-те Power Food на Кукс Аква (страниците показват пълна цена, промото не е потвърдено на живо)."
   },
   "products": [
     {
@@ -361,11 +367,14 @@
     {
       "shop": "Акватика",
       "name": "Easy Clear UV water sterilizer 36W",
-      "price_bgn": 234.99,
+      "price_bgn": 211.5,
       "price_from": false,
       "url": "https://www.aquatica-bg.com/easy-clear-uv-water-sterilizer-36w-att",
       "img": "akvatika-05.jpg",
-      "price_eur": 120.15
+      "price_eur": 108.14,
+      "old_price_eur": 120.15,
+      "old_price_bgn": 234.99,
+      "source": "ПРОМОЦИЯ"
     },
     {
       "shop": "Aquarium Boutique",
@@ -546,6 +555,297 @@
       "price_from": false,
       "url": "https://zoohrani.com/professional-treat-dr-bassleer-biofish-food",
       "img": "zoohrani-05.jpg"
+    },
+    {
+      "shop": "Killiman Ltd",
+      "name": "Всеки ден е черен петък!",
+      "price_bgn": 0.98,
+      "price_eur": 0.5,
+      "price_from": true,
+      "url": "https://www.olx.bg/d/ad/vseki-den-e-cheren-petak-CID339-ID9gb3E.html",
+      "img": "killiman-olx-01.jpg",
+      "source": "OLX"
+    },
+    {
+      "shop": "Растението",
+      "name": "WEEK AQUA RGB-UV LED P 1200 PRO ver.3 (120 см, 180W)",
+      "price_bgn": 467.44,
+      "price_eur": 239,
+      "old_price_bgn": 586.75,
+      "old_price_eur": 300,
+      "price_from": false,
+      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02rhcp6dS5wBJ7JucuBUtP5CuuL2UoBG4tVJAMCYpS746XHi6ojjHckcds6KEVvzKPl&id=61557443643207",
+      "img": "rastenieto-week-aqua-p1200.jpg",
+      "source": "ПРОМОЦИЯ"
+    },
+    {
+      "shop": "Растението",
+      "name": "WEEK AQUA RGB-UV LED P 900 PRO ver.3 (90 см, 135W)",
+      "price_bgn": 395.08,
+      "price_eur": 202,
+      "old_price_bgn": 494.82,
+      "old_price_eur": 253,
+      "price_from": false,
+      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02i2VC5hjH6Zt8117CSTDm2hDnF3iAfghGL2b7p2ffz4bgC4zrxRLM2gQci6G5d5Uyl&id=61557443643207",
+      "img": "rastenieto-week-aqua-p900.jpg",
+      "source": "ПРОМОЦИЯ"
+    },
+    {
+      "shop": "Растението",
+      "name": "WEEK AQUA RGB-UV LED P 600 PRO (60 см, 95W)",
+      "price_bgn": 320.76,
+      "price_eur": 164,
+      "old_price_bgn": 404.86,
+      "old_price_eur": 207,
+      "price_from": false,
+      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02nu1jQ1EEnhTAw4oAxVfAC6eARFzJJ8sNVUsXEEqLaotJ7epjp4H1RacMnKreQAxHl&id=61557443643207",
+      "img": "rastenieto-week-aqua-p600.jpg",
+      "source": "ПРОМОЦИЯ"
+    },
+    {
+      "shop": "Растението",
+      "name": "WEEK AQUA RGB-UV LED L 1200 PRO ver.3 (120–140 см, 130W)",
+      "price_bgn": 371.61,
+      "price_eur": 190,
+      "old_price_bgn": 449.84,
+      "old_price_eur": 230,
+      "price_from": false,
+      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02j14KovKdq5cZw5P9aSWXRvSuxfxxJyHYjuk5yg7mddHp3azq1bPSwFEWGB1yErJ9l&id=61557443643207",
+      "img": "rastenieto-week-aqua-l1200.jpg",
+      "source": "ПРОМОЦИЯ"
+    },
+    {
+      "shop": "Растението",
+      "name": "WEEK AQUA RGB-UV LED L 900 PRO ver.3 (90–110 см, 110W)",
+      "price_bgn": 312.93,
+      "price_eur": 160,
+      "old_price_bgn": 381.39,
+      "old_price_eur": 195,
+      "price_from": false,
+      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0pWwC5XCactJ6ah2yvrgjPpVeh9RswACaZS5Do8MwXcaGMJP5NkCPMAyoXaVpF27El&id=61557443643207",
+      "img": "rastenieto-week-aqua-l900.jpg",
+      "source": "ПРОМОЦИЯ"
+    },
+    {
+      "shop": "Растението",
+      "name": "WEEK AQUA RGB-UV LED L 600 PRO ver.3 (60–80 см, 90W)",
+      "price_bgn": 262.08,
+      "price_eur": 134,
+      "old_price_bgn": 342.27,
+      "old_price_eur": 175,
+      "price_from": false,
+      "url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02oPqxTWUjsrA3H76AX7JihxdCjMbkL145NzCzQpXw6GuSW95ZrH8pDCu4Tp76DVKJl&id=61557443643207",
+      "source": "ПРОМОЦИЯ"
+    },
+    {
+      "shop": "Зооцентър",
+      "name": "Аквариум PVC Hailea",
+      "price_bgn": 26.4,
+      "price_eur": 13.5,
+      "price_from": false,
+      "url": "https://bazar.bg/obiava-48210382/akvarium-pvc-hailea",
+      "img": "zoocenter-bazar-01.webp",
+      "source": "Bazar.bg"
+    },
+    {
+      "shop": "Зооцентър",
+      "name": "Хранилка за новоизлюпена артемия Sieve SF-0",
+      "price_bgn": 14.9,
+      "price_eur": 7.62,
+      "price_from": false,
+      "url": "https://bazar.bg/obiava-43988408/hranilka-za-novoizlyupena-artemiia-sieve-sf-0",
+      "img": "zoocenter-bazar-02.jpg",
+      "source": "Bazar.bg"
+    },
+    {
+      "shop": "Зооцентър",
+      "name": "Керамични укрития caves round red",
+      "price_bgn": 13.91,
+      "price_eur": 7.11,
+      "price_from": false,
+      "url": "https://bazar.bg/obiava-43626789/keramichni-ukritiia-caves-round-red",
+      "img": "zoocenter-bazar-03.jpg",
+      "source": "Bazar.bg"
+    },
+    {
+      "shop": "Зооцентър",
+      "name": "Декорация за аквариум - скала с въздух",
+      "price_bgn": 16.04,
+      "price_eur": 8.2,
+      "price_from": false,
+      "url": "https://bazar.bg/obiava-48196677/dekoratsiia-za-akwarium-skala-s-wazduh",
+      "img": "zoocenter-bazar-04.webp",
+      "source": "Bazar.bg"
+    },
+    {
+      "shop": "Зооцентър",
+      "name": "Вътрешен биохимичен филтър",
+      "price_bgn": 6.26,
+      "price_eur": 3.2,
+      "price_from": false,
+      "url": "https://bazar.bg/obiava-44512224/vatreshen-biohimichen-filtar",
+      "img": "zoocenter-bazar-05.jpg",
+      "source": "Bazar.bg"
+    },
+    {
+      "shop": "Зооцентър",
+      "name": "Биохимичен филтър",
+      "price_bgn": 8.19,
+      "price_eur": 4.19,
+      "price_from": false,
+      "url": "https://bazar.bg/obiava-44514210/biohimichen-filtar",
+      "img": "zoocenter-bazar-09.jpg",
+      "source": "Bazar.bg"
+    },
+    {
+      "shop": "Зооцентър",
+      "name": "Вътрешен биохимичен филтър",
+      "price_bgn": 8.39,
+      "price_eur": 4.29,
+      "price_from": false,
+      "url": "https://bazar.bg/obiava-44513802/vatreshen-biohimichen-filtar",
+      "img": "zoocenter-bazar-08.jpg",
+      "source": "Bazar.bg"
+    },
+    {
+      "shop": "Зооцентър",
+      "name": "Вътрешен биохимичен филтър",
+      "price_bgn": 8.9,
+      "price_eur": 4.55,
+      "price_from": false,
+      "url": "https://bazar.bg/obiava-44512355/vatreshen-biohimichen-filtar",
+      "img": "zoocenter-bazar-06.jpg",
+      "source": "Bazar.bg"
+    },
+    {
+      "shop": "Зооцентър",
+      "name": "Биохимичен филтър",
+      "price_bgn": 10.17,
+      "price_eur": 5.2,
+      "price_from": false,
+      "url": "https://bazar.bg/obiava-44515468/biohimichen-filtar",
+      "img": "zoocenter-bazar-10.jpg",
+      "source": "Bazar.bg"
+    },
+    {
+      "shop": "Зооцентър",
+      "name": "Вътрешен биохимичен филтър",
+      "price_bgn": 11.73,
+      "price_eur": 6.0,
+      "price_from": false,
+      "url": "https://bazar.bg/obiava-44512959/watreshen-biohimichen-filtar",
+      "img": "zoocenter-bazar-07.jpg",
+      "source": "Bazar.bg"
+    },
+    {
+      "shop": "AquariumBG",
+      "name": "Аквариум Ciano Aqua 20, бял",
+      "price_eur": 44.58,
+      "old_price_bgn": 109.0,
+      "old_price_eur": 55.73,
+      "price_from": false,
+      "url": "https://aquarium.bg/akvarium-ciano-aqua-20-byal",
+      "img": "aquariumbg-promo-01.jpg",
+      "source": "ПРОМОЦИЯ"
+    },
+    {
+      "shop": "Aqua Life",
+      "name": "Вътрешен филтър Eheim Aqua 60",
+      "price_eur": 29.56,
+      "old_price_bgn": 77.0,
+      "old_price_eur": 39.37,
+      "price_from": false,
+      "url": "https://aqualife.bg/%D0%B2%D1%8A%D1%82%D1%80%D0%B5%D1%88%D0%B5%D0%BD_%D1%84%D0%B8%D0%BB%D1%82%D1%8A%D1%80_eheim_aqua_60-38523.html",
+      "img": "aqualife-promo-01.jpg",
+      "source": "ПРОМОЦИЯ"
+    },
+    {
+      "shop": "Aqua Life",
+      "name": "Happet филтърна гъба U-jet 3",
+      "price_eur": 9.62,
+      "old_price_bgn": 25.02,
+      "old_price_eur": 12.79,
+      "price_from": false,
+      "url": "https://aqualife.bg/happet_%D1%84%D0%B8%D0%BB%D1%82%D1%8A%D1%80%D0%BD%D0%B0_%D0%B3%D1%8A%D0%B1%D0%B0_u_jet_3-38543.html",
+      "img": "aqualife-promo-02.jpg",
+      "source": "ПРОМОЦИЯ"
+    },
+    {
+      "shop": "Aqua Life",
+      "name": "Zolux Africa baobab 17 см",
+      "price_eur": 12.07,
+      "old_price_bgn": 29.51,
+      "old_price_eur": 15.09,
+      "price_from": false,
+      "url": "https://aqualife.bg/zolux_africa_baobab_17cm-26163.html",
+      "img": "aqualife-promo-03.jpg",
+      "source": "ПРОМОЦИЯ"
+    },
+    {
+      "shop": "Aqua Life",
+      "name": "Zolux сифон S-25-40 см",
+      "price_eur": 6.14,
+      "old_price_bgn": 15.0,
+      "old_price_eur": 7.67,
+      "price_from": false,
+      "url": "https://aqualife.bg/zolux_%D1%81%D0%B8%D1%84%D0%BE%D0%BD_s_25_40cm-38563.html",
+      "img": "aqualife-promo-04.jpg",
+      "source": "ПРОМОЦИЯ"
+    },
+    {
+      "shop": "Аквадрийм",
+      "name": "Nymphea Lotus Pink / Red / Orange",
+      "price_eur": 14.99,
+      "old_price_bgn": 38.92,
+      "old_price_eur": 19.9,
+      "price_from": false,
+      "url": "https://aquadream.bg/produkt/nymphea-lotus-pink-%d0%bd%d0%b8%d0%bc%d1%84%d0%b5%d1%8f-%d0%bb%d0%be%d1%82%d1%83%d1%81-%d0%b7%d0%b0-%d0%b5%d0%b7%d0%b5%d1%80%d0%be-%d1%80%d0%be%d0%b7%d0%b0%d0%b2%d0%b0/",
+      "img": "aquadream-promo-01.jpg",
+      "source": "ПРОМОЦИЯ"
+    },
+    {
+      "shop": "Аквадрийм",
+      "name": "Snow Amano Shrimp (снежно бяла Аманова скарида)",
+      "price_eur": 3.9,
+      "old_price_bgn": 9.58,
+      "old_price_eur": 4.9,
+      "price_from": false,
+      "url": "https://aquadream.bg/produkt/snow-amano-shrimp-%d1%81%d0%bd%d0%b5%d0%b6%d0%bd%d0%be-%d0%b1%d1%8f%d0%bb%d0%b0-%d0%b0%d0%bc%d0%b0%d0%bd%d0%be%d0%b2%d0%b0-%d1%81%d0%ba%d0%b0%d1%80%d0%b8%d0%b4%d0%b0/",
+      "img": "aquadream-promo-02.jpg",
+      "source": "ПРОМОЦИЯ"
+    },
+    {
+      "shop": "Аквадрийм",
+      "name": "Koi Carp Banana Ginrin Grade A, 12 см+",
+      "price_eur": 34.9,
+      "old_price_bgn": 78.21,
+      "old_price_eur": 39.99,
+      "price_from": false,
+      "url": "https://aquadream.bg/produkt/koi-carp-banana-ginrin-grade-a-%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d0%b8-%d1%80%d0%b8%d0%b1%d0%ba%d0%b8-%d0%ba%d0%be%d0%b8-%d0%b1%d0%b0%d0%bd%d0%b0%d0%bd%d0%b0-%d0%b3%d0%b8%d0%bd%d1%80%d0%b8%d0%bd-12/",
+      "img": "aquadream-promo-03.jpg",
+      "source": "ПРОМОЦИЯ"
+    },
+    {
+      "shop": "Аквадрийм",
+      "name": "Anubias Barteri Barteri Tropica",
+      "price_eur": 7.99,
+      "old_price_bgn": 17.58,
+      "old_price_eur": 8.99,
+      "price_from": false,
+      "url": "https://aquadream.bg/produkt/anubias-caladifolia-tropica-%d0%b0%bd%d1%83%d0%b1%d0%b8%d0%b0%d1%81-%d0%ba%d0%b0%d0%bb%d0%b0%d0%b4%d0%b8%d1%84%d0%be%d0%bb%d0%b8%d1%8f-%d1%84%d0%b8%d1%80%d0%bc%d0%b0-%d1%82%d1%80%d0%be%d0%bf/",
+      "img": "aquadream-promo-04.jpg",
+      "source": "ПРОМОЦИЯ"
+    },
+    {
+      "shop": "Fish & Pets zone",
+      "name": "WEEK AQUA P600 Pro ver.3, LED осветление RGB+UVA",
+      "price_eur": 174.25,
+      "old_price_bgn": 400.95,
+      "old_price_eur": 205.0,
+      "price_from": false,
+      "url": "https://aquapetshop.com/en-product-details-13833.html",
+      "img": "fish-pets-zone-promo-01.jpg",
+      "source": "ПРОМОЦИЯ"
     }
   ]
 }
