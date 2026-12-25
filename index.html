@@ -1456,7 +1456,8 @@ footer a{color:#fff}
       s.classList.toggle('hidden',!any);
     });
     document.querySelectorAll('.tile').forEach(function(t){
-      var hit=!term || norm(t.getAttribute('data-search')||'').indexOf(term)>-1 || norm(t.textContent).indexOf(term)>-1;
+      var card=document.getElementById((t.getAttribute('href')||'').slice(1));
+      var hit=!term || (card && !card.classList.contains('hidden'));
       t.classList.toggle('hidden',!hit);
     });
     document.querySelectorAll('.tiles').forEach(function(g){
