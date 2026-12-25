@@ -1430,42 +1430,42 @@ footer a{color:#fff}
 </footer>
 <button id="toTop" type="button" aria-label="Върни ме в началото">↑ Върни ме в началото</button>
 <script>
-(function(){{
+(function(){
   var toTop=document.getElementById('toTop');
-  window.addEventListener('scroll',function(){{
+  window.addEventListener('scroll',function(){
     toTop.classList.toggle('show',window.scrollY>400);
-  }});
-  toTop.addEventListener('click',function(){{window.scrollTo({{top:0,behavior:'smooth'}});}});
+  });
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
   var q=document.getElementById('q'), info=document.getElementById('resultinfo'), nr=document.getElementById('noresults');
-  function norm(s){{return s.toLowerCase();}}
-  q.addEventListener('input',function(){{
+  function norm(s){return s.toLowerCase();}
+  q.addEventListener('input',function(){
     var term=norm(q.value.trim()), shown=0, total=0;
-    document.querySelectorAll('.card').forEach(function(c){{
+    document.querySelectorAll('.card').forEach(function(c){
       total++;
       var hit=!term || norm(c.getAttribute('data-search')||'').indexOf(term)>-1 || norm(c.textContent).indexOf(term)>-1;
       c.classList.toggle('hidden',!hit);
       if(hit) shown++;
-    }});
-    document.querySelectorAll('main section').forEach(function(s){{
+    });
+    document.querySelectorAll('main section').forEach(function(s){
       var any=s.querySelector('.card:not(.hidden)');
       s.classList.toggle('hidden',!any);
-    }});
-    document.querySelectorAll('.tile').forEach(function(t){{
+    });
+    document.querySelectorAll('.tile').forEach(function(t){
       var hit=!term || norm(t.textContent).indexOf(term)>-1;
       t.classList.toggle('hidden',!hit);
-    }});
-    document.querySelectorAll('.tiles').forEach(function(g){{
+    });
+    document.querySelectorAll('.tiles').forEach(function(g){
       var any=g.querySelector('.tile:not(.hidden)');
       g.classList.toggle('hidden',!any);
       var h=g.previousElementSibling;
       if(h && h.classList.contains('tiles-sec')) h.classList.toggle('hidden',!any);
-    }});
+    });
     var gal=document.getElementById('galeriya');
     if(gal) gal.classList.toggle('hidden',!document.querySelector('.tile:not(.hidden)'));
     nr.style.display=(term && shown===0)?'block':'none';
     info.textContent=term?('Показани '+shown+' от '+total+' записа'):'';
-  }});
-}})();
+  });
+})();
 </script>
 <script>
 (function(){
