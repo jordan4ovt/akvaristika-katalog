@@ -128,6 +128,11 @@ footer a{color:#fff}
 .shop-card p{margin:.3rem 0;font-size:.92rem}
 .shop-card .shop-addr{color:var(--muted);font-size:.85rem}
 .shop-card .shop-site{color:var(--teal-dark);font-weight:700;font-size:.9rem}
+.shop-search{margin-top:1.2rem}
+.shop-search h3{color:var(--teal-dark);text-align:center;font-size:1.05rem}
+.shop-search-list{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center}
+.shop-search-list a{display:inline-block;background:#fff;border:1px solid var(--teal);color:var(--teal-dark);border-radius:2rem;padding:.45rem .9rem;font-size:.92rem;font-weight:700;text-decoration:none}
+.shop-search-list a:hover{background:var(--aqua)}
 
 
 .fb-news{max-width:1100px;margin:1.5rem auto 0;padding:0 1rem}
@@ -172,6 +177,11 @@ footer a{color:#fff}
     <h3>Не намерихме такъв продукт — вижте тези записи от каталога</h3>
     <p class="products-note">Това са магазини и участници от каталога, които може да предлагат търсеното — натиснете върху името, за да видите записа в каталога, или върху сайта на магазина.</p>
     <div class="shop-list" id="shop-list"></div>
+  </div>
+  <div class="shop-search" id="shop-search" hidden>
+    <h3 id="shop-search-title"></h3>
+    <p class="products-note">Връзките отварят търсенето на всеки магазин с вашата заявка, в нов раздел.</p>
+    <ul class="shop-search-list" id="shop-search-list"></ul>
   </div>
   <p class="products-note">Възможно е цената тук да се различава от тази в магазина или в обявата — проверете я там.</p>
 </section>
@@ -232,7 +242,24 @@ footer a{color:#fff}
   var info = document.getElementById('product-info');
   var shopBox = document.getElementById('shop-results');
   var shopList = document.getElementById('shop-list');
+  var searchBox = document.getElementById('shop-search');
+  var searchTitle = document.getElementById('shop-search-title');
+  var searchList = document.getElementById('shop-search-list');
   if(!grid || !PRODUCTS || !PRODUCTS.length) return;
+  // Връзки към търсенето в сайтовете на магазините (27.12.2026, Йордан):
+  // всеки шаблон е ПРОВЕРЕН с истинска заявка „гупа" — отваря търсенето
+  // на магазина с готова заявка. Магазини, чийто шаблон не можа да се
+  // провери (AquariumBG, Зоохрани, Aqua Life, Fish & Pets zone, Аква Зона),
+  // НЕ са в списъка — вж. дневника за обновяванията.
+  var SHOP_SEARCH = [
+    {name: 'Аквадрийм', url: 'https://aquadream.bg/?s='},
+    {name: 'Кукс Аква', url: 'https://kuksaqua.com/?s='},
+    {name: 'Aquav', url: 'https://aquav.bg/?s='},
+    {name: 'Aquarium Boutique', url: 'https://aquarium-boutique.com/search?q='},
+    {name: 'Еуфория', url: 'https://zooeuforia.bg/index.php?route=product/search&search='},
+    {name: 'Ниагара', url: 'https://aqua-zooshop.com/?s='},
+    {name: 'Акватика', url: 'https://www.aquatica-bg.com/index.php?route=product/search&search='}
+  ];
   var byUrl = {};
   PRODUCTS.forEach(function(p){ byUrl[p.url] = p; });
   function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
@@ -350,12 +377,26 @@ footer a{color:#fff}
     h += '</article>';
     return h;
   }
+  // Връзки към търсенето в сайтовете на магазините (27.12.2026, Йордан):
+  // показват се винаги, когато има въведена заявка — и при намерени
+  // локални резултати, и при липса на такива — под локалните резултати
+  // и под резултатите от каталога. Всяка връзка отваря търсенето на
+  // магазина с готовата заявка, в нов раздел.
+  function renderShopSearch(raw){
+    if(!searchBox || !searchList) return;
+    searchTitle.textContent = 'Търси „' + raw + '“ и в сайтовете на магазините:';
+    searchList.innerHTML = SHOP_SEARCH.map(function(s){
+      return '<li><a href="' + esc(s.url) + encodeURIComponent(raw) + '" target="_blank" rel="noopener">Търси „' + esc(raw) + '“ в ' + esc(s.name) + ' →</a></li>';
+    }).join('');
+    searchBox.hidden = false;
+  }
   // Търсачка за продуктите (27.12.2026, Йордан): търси в името, магазина
   // и източника на продукта. Ако търсеното го няма в продуктите, показва
   // и резултати от записите в каталога (име, адрес, описание, какво
   // предлагат) — с различна визуализация. Живо търсене вътре в сайтовете
   // на магазините не е възможно от статичен сайт, затова се търси в
-  // записите от каталога. Търсенето не пипа „Фейсбук новини".
+  // записите от каталога, а под резултатите има връзки към търсенето във
+  // всеки магазин с готова заявка. Търсенето не пипа „Фейсбук новини".
   function onSearch(){
     var raw = q.value.trim();
     var term = norm(raw).replace(/iya/g,'ia');
@@ -363,9 +404,11 @@ footer a{color:#fff}
     if(!term){
       currentList = order; currentPage = 0;
       shopBox.hidden = true; shopList.innerHTML = '';
+      if(searchBox) searchBox.hidden = true;
       render();
       return;
     }
+    renderShopSearch(raw);
     var hits = order.filter(function(url){
       var p = byUrl[url];
       return matches(term, p.name + ' ' + p.shop + ' ' + (p.source || ''));
