@@ -1,152 +1,67 @@
 {
   "meta": {
-    "collected": "2026-12-19",
+    "collected": "2026-12-27",
     "currency_note": "Цените се показват в евро — както са обявени в магазините (България е в еврозоната от 1 януари 2026 г.). Където страницата показва и лева, еврото е по фиксирания курс 1 EUR = 1.95583 лв. Зоохрани са добавени на 19.12.2026, след като Йордан показа, че сайтът им има цени (първото проучване погрешно ги пропусна).",
     "shops_included": 13,
-    "total": 90,
+    "total": 80,
     "olx_included": 1,
     "olx_note": "От 21.12.2026: обяви в OLX от участници без собствен онлайн магазин (първа — Killiman Ltd, обява „Всеки ден е черен петък!“, проверена на живо на 21.12.2026). Цената е „от“, защото обявата е ценоразпис с много риби. Обявите в OLX изтичат — при седмичното обновяване се проверява дали обявата още е жива.",
     "title": "Случайни продукти от магазините и обявите в каталога",
     "rastenieto_note": "От 21.12.2026: 6 промоционални LED лампи WEEK AQUA RGB-UV от „Растението“ (Жоро Химчев) — промоция до 31.12.2026. Магазинът rastenieto.kingeshop.com в момента не се отваря (KingEshop 404, проверено на 21.12.2026 в три браузъра), затова цените и снимките са от Facebook публикациите на страницата от 13.12.2026, а картите сочат към публикациите, не към страници на магазина. Трите лампи P серия споделят една обща снимка (серийна графика), както е в самите публикации. L 600 PRO ver.3 няма снимка в публикацията си — картата е без снимка. След 31.12.2026 лампите се махат или се подменят с актуални цени.",
     "bazar_included": 10,
     "bazar_note": "От 25.12.2026: обяви в Bazar.bg от Зооцентър (отделна фирма от Зоохрани, един собственик; 10 обяви за акваристика, проверени на живо на 25.12.2026 — живите обяви са по-старите им ID-та, а по-новите дубликати (48xxxx) вече не са активни). Обявите в Bazar.bg изтичат — при седмичното обновяване се проверява дали всяка още е жива.",
-    "christmas_promo_note": "От 25.12.2026: 13 промоционални продукта от коледни/активни намаления — AquariumBG (Коледни намаления до -55%, до края на декември 2026: Ciano Aqua 20 55,73→44,58 € + UltraScape 90 751,60→450,96 € + Fluval Siena 160 1063,49→850,79 € + Fluval Siena 330 1631,02→1223,27 €, всички намерени с точни продуктови страници и потвърдени цени на живо на 25.12.2026; и четирите са налични по 1 бр.), Aqua Life (ПРОМОЦИИ, 4 продукта), Аквадрийм (Горещи оферти, 4 продукта), Fish & Pets zone (WEEK AQUA P600 Pro). Плюс Easy Clear UV 36W на Акватика с промо цена 108.14 € (потвърдена на живо 25.12.2026). НЕ са добавени: SunSun HW302 и Oase BioPlus 100 (отстъпките вече не са активни на живо) и 4-те Power Food на Кукс Аква (страниците показват пълна цена, промото не е потвърдено на живо)."
+    "christmas_promo_note": "Коледните промоционални карти от 25.12.2026 са заменени при седмичното обновяване на 27.12.2026 с нови продукти от магазините; промоциите в самите магазини текат до края на декември 2026 г.",
+    "refresh_note_2026_12_27": "Седмично обновяване 27.12.2026: 11 магазина с нови продукти (54 карти; Aqua Life — 4, списъкът с нови продукти на сайта им връща 403); Аквадрийм си пази досегашните 9 карти — новите 5 продукта са проверени на живо (Anubias Gracilis 7,99 €, Барбус Панда 3,99 €, Koi Shiro Utsuri 29,99 €, Nature Aquarium Soil 34,99 €, Fzone lily pipe 43,99 €), но снимките им не можаха да се свалят — aquadream.bg връща празен отговор на заявките от този сървър (блокиран изходящ адрес), затова остават за следващото обновяване. OLX и 10-те Bazar.bg обяви проверени живи на 27.12.2026, 6-те лампи на „Растението“ остават до 31.12.2026."
   },
   "products": [
     {
-      "shop": "Aqua Life",
-      "name": "Myloplus rubripinnis (Redhook) Giant Silver Dollar Fish",
-      "price_bgn": 75.01,
+      "shop": "AquariumBG",
+      "name": "Аквариум Ciano Aqua 30 - бял",
+      "price_bgn": 109.37,
       "price_from": false,
-      "url": "https://aqualife.bg/myloplus_rubripinnis_redhook_giant_silver_dollar_fish-37423.html",
-      "img": "aqua-life-01.jpg",
-      "price_eur": 38.35
+      "url": "https://aquarium.bg/akvarium-ciano-aqua-30-byal-nov",
+      "img": "aquariumbg-01.webp",
+      "price_eur": 55.92,
+      "old_price_bgn": 136.71,
+      "old_price_eur": 69.9
     },
     {
-      "shop": "Aqua Life",
-      "name": "Nandopsis tetracanthus",
-      "price_bgn": 18.01,
+      "shop": "AquariumBG",
+      "name": "Препарат за избистряне на водата Tropical Ecoclar 250 мл",
+      "price_bgn": 20.54,
       "price_from": false,
-      "url": "https://aqualife.bg/nandopsis_tetracanthus-31643.html",
-      "img": "aqua-life-02.jpg",
-      "price_eur": 9.21
+      "url": "https://aquarium.bg/preparat-za-izbistryane-na-vodata-tropical-ecoclar-250-ml",
+      "img": "aquariumbg-02.png",
+      "price_eur": 10.5
     },
     {
-      "shop": "Aqua Life",
-      "name": "Gymnothorax polyuranodon-20-25см",
-      "price_bgn": 234.7,
+      "shop": "AquariumBG",
+      "name": "Аквариумна сол Tropical Sanital 100 мл",
+      "price_bgn": 5.3,
       "price_from": false,
-      "url": "https://aqualife.bg/gymnothorax_polyuranodon_20_25%D1%81%D0%BC-45853.html",
-      "img": "aqua-life-03.jpg",
-      "price_eur": 120.0
+      "url": "https://aquarium.bg/akvariumna-sol-tropical-sanital",
+      "img": "aquariumbg-03.png",
+      "price_eur": 2.71
     },
     {
-      "shop": "Aqua Life",
-      "name": "Vieja fenestratus marble 4cm",
-      "price_bgn": 18.01,
+      "shop": "AquariumBG",
+      "name": "Дигитален термометър Ciano",
+      "price_bgn": 17.52,
       "price_from": false,
-      "url": "https://aqualife.bg/vieja_fenestratus_marble_4cm-39133.html",
-      "img": "aqua-life-04.jpg",
-      "price_eur": 9.21
+      "url": "https://aquarium.bg/digitalen-termometar-ciano",
+      "img": "aquariumbg-04.webp",
+      "price_eur": 8.96,
+      "old_price_bgn": 21.91,
+      "old_price_eur": 11.2
     },
     {
-      "shop": "Aqua Life",
-      "name": "Барбус цветен-червен 2-3см",
-      "price_bgn": 5.01,
+      "shop": "AquariumBG",
+      "name": "Грунд за дъно Aquael Aqua Decoris Coloured quartz WHITE (бял кварц) 1KG",
+      "price_bgn": 6.81,
       "price_from": false,
-      "url": "https://aqualife.bg/%D0%B1%D0%B0%D1%80%D0%B1%D1%83%D1%81_%D1%86%D0%B2%D0%B5%D1%82%D0%B5%D0%BD_%D1%87%D0%B5%D1%80%D0%B2%D0%B5%D0%BD_2_3%D1%81%D0%BC-20583.html",
-      "img": "aqua-life-05.jpg",
-      "price_eur": 2.56
-    },
-    {
-      "shop": "Aquav",
-      "name": "Оборудван аквариум – черен силикон – д60/ш30/в40 cm – 72 литра",
-      "price_bgn": 154.51,
-      "price_from": false,
-      "url": "https://aquav.bg/product/oborudvan-cheren-72/",
-      "img": "aquav-01.jpg",
-      "price_eur": 79.0
-    },
-    {
-      "shop": "Aquav",
-      "name": "Оборудван аквариум – прозрачен силикон – д43/ш22/в29 cm – 26 литра",
-      "price_bgn": 68.45,
-      "price_from": false,
-      "url": "https://aquav.bg/product/oborudvan-prozrachen-26/",
-      "img": "aquav-02.jpg",
-      "price_eur": 35.0
-    },
-    {
-      "shop": "Aquav",
-      "name": "Базов аквариум – 10 мм стъкло – черен силикон – д140/ш45/в60 cm – 378 литра",
-      "price_bgn": 756.91,
-      "price_from": false,
-      "url": "https://aquav.bg/product/base-aquarium-110-50-50/",
-      "img": "aquav-03.jpg",
-      "price_eur": 387.0
-    },
-    {
-      "shop": "Aquav",
-      "name": "Оборудван аквариум – черен силикон – д50/ш28/в35 cm – 49 литра",
-      "price_bgn": 117.35,
-      "price_from": false,
-      "url": "https://aquav.bg/product/oborudvan-cheren-49/",
-      "img": "aquav-04.jpg",
-      "price_eur": 60.0
-    },
-    {
-      "shop": "Aquav",
-      "name": "Базов аквариум – 6 мм стъкло – черен силикон – д80/ш35/в45 cm – 126 литра",
-      "price_bgn": 215.14,
-      "price_from": false,
-      "url": "https://aquav.bg/product/bazov-akvarium-6mm-80-35-45/",
-      "img": "aquav-05.jpg",
-      "price_eur": 110.0
-    },
-    {
-      "shop": "Fish & Pets zone",
-      "name": "Bloodworm Flakes 100гр. – люспи с хирономус",
-      "price_bgn": 27.38,
-      "price_from": false,
-      "url": "https://aquapetshop.com/bg-product-details-13689.html",
-      "img": "fish-pets-zone-01.jpg",
-      "price_eur": 14.0
-    },
-    {
-      "shop": "Fish & Pets zone",
-      "name": "Blackworm Flakes 100гр. – люспи с черен червей",
-      "price_bgn": 27.38,
-      "price_from": false,
-      "url": "https://aquapetshop.com/bg-product-details-13688.html",
-      "img": "fish-pets-zone-02.jpg",
-      "price_eur": 14.0
-    },
-    {
-      "shop": "Fish & Pets zone",
-      "name": "Red Booster Flakes 100гр. – люспи за интензивни червени цветове",
-      "price_bgn": 29.34,
-      "price_from": false,
-      "url": "https://aquapetshop.com/bg-product-details-13687.html",
-      "img": "fish-pets-zone-03.jpg",
-      "price_eur": 15.0
-    },
-    {
-      "shop": "Fish & Pets zone",
-      "name": "Spirulina Chlorella Flakes 100гр. – растителна храна",
-      "price_bgn": 19.56,
-      "price_from": false,
-      "url": "https://aquapetshop.com/bg-product-details-13686.html",
-      "img": "fish-pets-zone-04.jpg",
-      "price_eur": 10.0
-    },
-    {
-      "shop": "Fish & Pets zone",
-      "name": "Artemia Soft Granules 75гр. – мека гранула с артемия",
-      "price_bgn": 15.65,
-      "price_from": false,
-      "url": "https://aquapetshop.com/bg-product-details-13680.html",
-      "img": "fish-pets-zone-05.jpg",
-      "price_eur": 8.0
+      "url": "https://aquarium.bg/qua-decoris-coloured-quartz-white-1kg",
+      "img": "aquariumbg-05.webp",
+      "price_eur": 3.48
     },
     {
       "shop": "Аквадрийм",
@@ -194,367 +109,497 @@
       "price_eur": 12.5
     },
     {
-      "shop": "Кукс Аква",
-      "name": "Power Food AquaFood Special 75g",
-      "price_bgn": 23.47,
+      "shop": "Аквадрийм",
+      "name": "Nymphea Lotus Pink / Red / Orange",
+      "price_bgn": 29.32,
+      "price_eur": 14.99,
+      "old_price_bgn": 38.92,
+      "old_price_eur": 19.9,
       "price_from": false,
-      "url": "https://kuksaqua.com/produkt/power-food-aquafood-special-75g/",
-      "img": "kuks-aqua-01.png",
-      "price_eur": 12.0
-    },
-    {
-      "shop": "Кукс Аква",
-      "name": "Power Food Manabi Tanzanit 75g",
-      "price_bgn": 36.18,
-      "price_from": false,
-      "url": "https://kuksaqua.com/produkt/power-food-manabi-tanzanit-75g/",
-      "img": "kuks-aqua-02.png",
-      "price_eur": 18.5
-    },
-    {
-      "shop": "Кукс Аква",
-      "name": "Power Food Artemia Soft Granule 350g",
-      "price_bgn": 71.0,
-      "price_from": false,
-      "url": "https://kuksaqua.com/produkt/power-food-artemia-soft-granule-350g/",
-      "img": "kuks-aqua-03.png",
-      "price_eur": 36.3
-    },
-    {
-      "shop": "Кукс Аква",
-      "name": "Power Food Artemia Soft Granule 175g",
-      "price_bgn": 48.9,
-      "price_from": false,
-      "url": "https://kuksaqua.com/produkt/power-food-artemia-soft-granule-175g/",
-      "img": "kuks-aqua-04.png",
-      "price_eur": 25.0
-    },
-    {
-      "shop": "Кукс Аква",
-      "name": "Power Food Black Food 75g",
-      "price_bgn": 36.18,
-      "price_from": false,
-      "url": "https://kuksaqua.com/produkt/power-food-black-food-75g/",
-      "img": "kuks-aqua-05.png",
-      "price_eur": 18.5
-    },
-    {
-      "shop": "Ниагара",
-      "name": "Външен филтър SunSun HW303B с UV лампа 9W",
-      "price_bgn": 240.0,
-      "price_from": false,
-      "url": "https://aqua-zooshop.com/produkt/%d0%b2%d1%8a%d0%bd%d1%88%d0%b5%d0%bd-%d1%84%d0%b8%d0%bb%d1%82%d1%8a%d1%80-sunsun-hw303b-%d1%81-uv-%d0%bb%d0%b0%d0%bc%d0%bf%d0%b0-9w/",
-      "img": "niagara-01.jpg",
-      "price_eur": 122.71
-    },
-    {
-      "shop": "Ниагара",
-      "name": "Prodac Aquacil, керамика за био филтрация, 700 гр",
-      "price_bgn": 18.5,
-      "price_from": false,
-      "url": "https://aqua-zooshop.com/produkt/prodac-aquacil-%d0%ba%d0%b5%d1%80%d0%b0%d0%bc%d0%b8%d0%ba%d0%b0-%d0%b7%d0%b0-%d0%b1%d0%b8%d0%be-%d1%84%d0%b8%d0%bb%d1%82%d1%80%d0%b0%d1%86%d0%b8%d1%8f-%d0%bd%d0%b0-%d0%b0%d0%ba%d0%b2%d0%b0%d1%80/",
-      "img": "niagara-02.jpg",
-      "price_eur": 9.46
-    },
-    {
-      "shop": "Ниагара",
-      "name": "Prodac Clarocar Активен Въглен, 300 гр",
-      "price_bgn": 15.61,
-      "price_from": false,
-      "url": "https://aqua-zooshop.com/produkt/prodac-clarocar-%d0%b0%d0%ba%d1%82%d0%b8%d0%b2%d0%b5%d0%bd-%d0%b2%d1%8a%d0%b3%d0%bb%d0%b5%d0%bd-%d0%b7%d0%b0-%d0%b0%d0%ba%d0%b2%d0%b0%d1%80%d0%b8%d1%83%d0%bc-300-%d0%b3%d1%80/",
-      "img": "niagara-03.jpg",
-      "price_eur": 7.98
-    },
-    {
-      "shop": "Ниагара",
-      "name": "Prodac Crystalcil, керамика за био филтрация, 500 гр",
-      "price_bgn": 27.21,
-      "price_from": false,
-      "url": "https://aqua-zooshop.com/produkt/prodac-crystalcil-%d0%ba%d0%b5%d1%80%d0%b0%d0%bc%d0%b8%d0%ba%d0%b0-%d0%b7%d0%b0-%d0%b1%d0%b8%d0%be-%d1%84%d0%b8%d0%bb%d1%82%d1%80%d0%b0%d1%86%d0%b8%d1%8f-%d0%bd%d0%b0-%d0%b0%d0%ba%d0%b2%d0%b0%d1%80/",
-      "img": "niagara-04.jpg",
-      "price_eur": 13.91
-    },
-    {
-      "shop": "Ниагара",
-      "name": "Био топчета Ferplast BLUBALLS",
-      "price_bgn": 19.89,
-      "price_from": false,
-      "url": "https://aqua-zooshop.com/produkt/%d0%b1%d0%b8%d0%be-%d1%82%d0%be%d0%bf%d1%87%d0%b5%d1%82%d0%b0-ferplast-bluballs/",
-      "img": "niagara-05.webp",
-      "price_eur": 10.17
-    },
-    {
-      "shop": "AquariumBG",
-      "name": "Замразена храна Ruto Artemia 100 g / 24 дози",
-      "price_bgn": 4.79,
-      "price_from": false,
-      "url": "https://aquarium.bg/artemia-100-g-24-blisters-bg-html",
-      "img": "aquariumbg-01.webp",
-      "price_eur": 2.45
-    },
-    {
-      "shop": "AquariumBG",
-      "name": "Многосъставна храна на гранули Tropical Supervit Mini Granulat",
-      "price_bgn": 1.76,
-      "price_from": false,
-      "url": "https://aquarium.bg/mnogoc-ctavna-xrana-na-granuli-tropical-supervit-mini-granulat-html",
-      "img": "aquariumbg-02.webp",
-      "price_eur": 0.9
-    },
-    {
-      "shop": "AquariumBG",
-      "name": "Замразена храна Ruto Bloodworm 1кг",
-      "price_bgn": 54.0,
-      "price_from": false,
-      "url": "https://aquarium.bg/bloodworm-100-g-24-blisters-bg-html",
-      "img": "aquariumbg-03.webp",
-      "price_eur": 27.61
-    },
-    {
-      "shop": "AquariumBG",
-      "name": "Hikari Fancy Guppy",
-      "price_bgn": 10.41,
-      "price_from": false,
-      "url": "https://aquarium.bg/hikari-fancy-guppy-22102-bg-2-3705",
-      "img": "aquariumbg-04.webp",
-      "price_eur": 5.32
-    },
-    {
-      "shop": "AquariumBG",
-      "name": "Hikari Algae Wafers",
-      "price_bgn": 5.81,
-      "price_from": false,
-      "url": "https://aquarium.bg/hikari-algae-wafers-html",
-      "img": "aquariumbg-05.webp",
-      "price_eur": 2.97
-    },
-    {
-      "shop": "Акватика",
-      "name": "Anarex-Bio Logic4 1L",
-      "price_bgn": 52.03,
-      "price_from": false,
-      "url": "https://www.aquatica-bg.com/anarex-bio-logic4-100%20percent%20-%D0%B1%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%BDa-%D0%B1%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%8F-1l",
-      "img": "akvatika-01.jpg",
-      "price_eur": 26.6
-    },
-    {
-      "shop": "Акватика",
-      "name": "AquaKing Bottomdrain Ø300mm 110 mm Grid",
-      "price_bgn": 799.0,
-      "price_from": false,
-      "url": "https://www.aquatica-bg.com/aquaking-bottomdrain-%C3%98300mm-110-mm-grid",
-      "img": "akvatika-02.jpg",
-      "price_eur": 408.52
-    },
-    {
-      "shop": "Акватика",
-      "name": "BactoPlus Filter Start Gel 1 L",
-      "price_bgn": 70.02,
-      "price_from": false,
-      "url": "https://www.aquatica-bg.com/bactoplus-filter-start-gel-1-l-%D1%81%D1%82%D0%B0%D1%80%D1%82%D0%B8%D1%80%D0%B0%D1%89%D0%B0-%D0%B3%D0%B5%D0%BB-%D0%B1%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D1%8F-20-%D0%BA%D1%83%D0%B1%D0%B8%D0%BA%D0%B0-%D0%BD%D0%BE%D0%B2%D0%BE-%D0%B5%D0%B7%D0%B5%D1%80%D0%BE.",
-      "img": "akvatika-03.jpg",
-      "price_eur": 35.8
-    },
-    {
-      "shop": "Акватика",
-      "name": "Colombo GH plus 5000ml",
-      "price_bgn": 87.99,
-      "price_from": false,
-      "url": "https://www.aquatica-bg.com/colombo-gh-plus-5000ml-%D0%BF%D0%BE%D0%B2%D0%B8%D1%88%D0%B0%D0%B2%D0%B0-%D0%BE%D0%B1%D1%89%D0%B0%D1%82%D0%B0-%D1%82%D0%B2%D1%8A%D1%80%D0%B4%D0%BE%D1%81%D1%82-%D0%BD%D0%B0-%D0%B2%D0%BE%D0%B4%D0%B0%D1%82%D0%B0.",
-      "img": "akvatika-04.jpg",
-      "price_eur": 44.99
-    },
-    {
-      "shop": "Акватика",
-      "name": "Easy Clear UV water sterilizer 36W",
-      "price_bgn": 211.5,
-      "price_from": false,
-      "url": "https://www.aquatica-bg.com/easy-clear-uv-water-sterilizer-36w-att",
-      "img": "akvatika-05.jpg",
-      "price_eur": 108.14,
-      "old_price_eur": 120.15,
-      "old_price_bgn": 234.99,
+      "url": "https://aquadream.bg/produkt/nymphea-lotus-pink-%d0%bd%d0%b8%d0%bc%d1%84%d0%b5%d1%8f-%d0%bb%d0%be%d1%82%d1%83%d1%81-%d0%b7%d0%b0-%d0%b5%d0%b7%d0%b5%d1%80%d0%be-%d1%80%d0%be%d0%b7%d0%b0%d0%b2%d0%b0/",
+      "img": "aquadream-promo-01.jpg",
       "source": "ПРОМОЦИЯ"
     },
     {
-      "shop": "Aquarium Boutique",
-      "name": "MasterLine Tweez Multicolor 30 cm",
-      "price_bgn": 48.87,
+      "shop": "Аквадрийм",
+      "name": "Snow Amano Shrimp (снежно бяла Аманова скарида)",
+      "price_bgn": 7.63,
+      "price_eur": 3.9,
+      "old_price_bgn": 9.58,
+      "old_price_eur": 4.9,
       "price_from": false,
-      "url": "https://aquarium-boutique.com/collections/new-arrival/products/masterline-tweez-multicolor-30-cm",
+      "url": "https://aquadream.bg/produkt/snow-amano-shrimp-%d1%81%d0%bd%d0%b5%d0%b6%d0%bd%d0%be-%d0%b1%d1%8f%d0%bb%d0%b0-%d0%b0%d0%bc%d0%b0%d0%bd%d0%be%d0%b2%d0%b0-%d1%81%d0%ba%d0%b0%d1%80%d0%b8%d0%b4%d0%b0/",
+      "img": "aquadream-promo-02.jpg",
+      "source": "ПРОМОЦИЯ"
+    },
+    {
+      "shop": "Аквадрийм",
+      "name": "Koi Carp Banana Ginrin Grade A, 12 см+",
+      "price_bgn": 68.26,
+      "price_eur": 34.9,
+      "old_price_bgn": 78.21,
+      "old_price_eur": 39.99,
+      "price_from": false,
+      "url": "https://aquadream.bg/produkt/koi-carp-banana-ginrin-grade-a-%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d0%b8-%d1%80%d0%b8%d0%b1%d0%ba%d0%b8-%d0%ba%d0%be%d0%b8-%d0%b1%d0%b0%d0%bd%d0%b0%d0%bd%d0%b0-%d0%b3%d0%b8%d0%bd%d1%80%d0%b8%d0%bd-12/",
+      "img": "aquadream-promo-03.jpg",
+      "source": "ПРОМОЦИЯ"
+    },
+    {
+      "shop": "Аквадрийм",
+      "name": "Anubias Barteri Barteri Tropica",
+      "price_bgn": 15.63,
+      "price_eur": 7.99,
+      "old_price_bgn": 17.58,
+      "old_price_eur": 8.99,
+      "price_from": false,
+      "url": "https://aquadream.bg/produkt/anubias-caladifolia-tropica-%d0%b0%d0%bd%d1%83%d0%b1%d0%b8%d0%b0%d1%81-%d0%ba%d0%b0%d0%bb%d0%b0%d0%b4%d0%b8%d1%84%d0%be%d0%bb%d0%b8%d1%8f-%d1%84%d0%b8%d1%80%d0%bc%d0%b0-%d1%82%d1%80%d0%be%d0%bf/",
+      "img": "aquadream-promo-04.jpg",
+      "source": "ПРОМОЦИЯ"
+    },
+    {
+      "shop": "Кукс Аква",
+      "name": "Chihiros WRGB II 45 / 45-60cm / 49W 4700lm - 10th Edition",
+      "price_bgn": 435.66,
+      "price_from": false,
+      "url": "https://kuksaqua.com/produkt/chihiros-wrgb-ii-45-45-60cm-49w-4700lm-10th-edition/",
+      "img": "kuks-aqua-01.jpg",
+      "price_eur": 222.75
+    },
+    {
+      "shop": "Кукс Аква",
+      "name": "Аквариум Dennerle Nano Cube 60л",
+      "price_bgn": 240.57,
+      "price_from": false,
+      "url": "https://kuksaqua.com/produkt/akvarium-dennerle-nano-cube-60l/",
+      "img": "kuks-aqua-02.webp",
+      "price_eur": 123.0
+    },
+    {
+      "shop": "Кукс Аква",
+      "name": "Въздушен био филтър 3820 (Xinyou XY-3820)",
+      "price_bgn": 23.08,
+      "price_from": false,
+      "url": "https://kuksaqua.com/produkt/vazdushen-bio-filtar-3820/",
+      "img": "kuks-aqua-03.jpg",
+      "price_eur": 11.8
+    },
+    {
+      "shop": "Кукс Аква",
+      "name": "Въздушен компресор Hailea V-20",
+      "price_bgn": 125.17,
+      "price_from": false,
+      "url": "https://kuksaqua.com/produkt/vazdushen-kompresor-hailea-v-20/",
+      "img": "kuks-aqua-04.jpg",
+      "price_eur": 64.0
+    },
+    {
+      "shop": "Кукс Аква",
+      "name": "Керамична пещера Cichlid Cave Medium",
+      "price_bgn": 40.68,
+      "price_from": false,
+      "url": "https://kuksaqua.com/produkt/keramichna-pesthera-cichlid-cave-medium/",
+      "img": "kuks-aqua-05.webp",
+      "price_eur": 20.8
+    },
+    {
+      "shop": "Aquav",
+      "name": "Базов аквариум – 10 мм стъкло – черен силикон – д120 / ш45 / в50 cm – 270 литра",
+      "price_bgn": 539.81,
+      "price_from": false,
+      "url": "https://aquav.bg/product/base-aquarium-120-45-50/",
+      "img": "aquav-01.jpg",
+      "price_eur": 276.0
+    },
+    {
+      "shop": "Aquav",
+      "name": "Базов аквариум – 6 мм стъкло – черен силикон – д70 / ш35 / в45 cm – 110 литра",
+      "price_bgn": 187.76,
+      "price_from": false,
+      "url": "https://aquav.bg/product/bazov-akvarium-6mm-70-35-45/",
+      "img": "aquav-02.webp",
+      "price_eur": 96.0
+    },
+    {
+      "shop": "Aquav",
+      "name": "Базов аквариум – 5 мм стъкло – черен силикон – д50 / ш35 / в35 cm – 61 литра",
+      "price_bgn": 105.61,
+      "price_from": false,
+      "url": "https://aquav.bg/product/bazov-akvarium-5mm-50-35-35/",
+      "img": "aquav-03.jpg",
+      "price_eur": 54.0
+    },
+    {
+      "shop": "Aquav",
+      "name": "Оборудван аквариум – прозрачен силикон – д41 / ш20 / в27 cm – 21 литра (с филтър, нагревател, капак и термометър)",
+      "price_bgn": 62.59,
+      "price_from": false,
+      "url": "https://aquav.bg/product/oborudvan-prozrachen-21/",
+      "img": "aquav-04.jpg",
+      "price_eur": 32.0
+    },
+    {
+      "shop": "Aquav",
+      "name": "Оборудван аквариум – черен силикон – д55 / ш28 / в33 cm – 50 литра (с филтър, нагревател, капак и термометър)",
+      "price_bgn": 119.31,
+      "price_from": false,
+      "url": "https://aquav.bg/product/oborudvan-cheren-50/",
+      "img": "aquav-05.jpg",
+      "price_eur": 61.0
+    },
+    {
+      "shop": "Aquarium Boutique",
+      "name": "TetraMin Pro XL Crisps 500 ml – Food for Larger Fish",
+      "price_bgn": 29.32,
+      "price_from": false,
+      "url": "https://aquarium-boutique.com/collections/new-arrival/products/tetramin-pro-xl-crisps-500-ml",
       "img": "aquarium-boutique-01.jpg",
-      "price_eur": 24.99
+      "price_eur": 14.99
     },
     {
       "shop": "Aquarium Boutique",
-      "name": "Tetra TabiMin XL 133 Tablets",
-      "price_bgn": 37.73,
+      "name": "Tetra Guppy Colour 100 ml – Colour Flakes for Guppies",
+      "price_bgn": 9.56,
       "price_from": false,
-      "url": "https://aquarium-boutique.com/collections/new-arrival/products/tetra-tabimin-xl-133-tabs-135-g",
+      "url": "https://aquarium-boutique.com/collections/new-arrival/products/tetra-guppy-colour-100-ml",
       "img": "aquarium-boutique-02.jpg",
-      "price_eur": 19.29
+      "price_eur": 4.89
     },
     {
       "shop": "Aquarium Boutique",
-      "name": "Me CO2 Check Glass",
-      "price_bgn": 25.41,
+      "name": "Crusta Plus Insect Chips 40 g – Shrimp & Crustacean Food",
+      "price_bgn": 19.54,
       "price_from": false,
-      "url": "https://aquarium-boutique.com/collections/new-arrival/products/me-co2-check-glass",
+      "url": "https://aquarium-boutique.com/collections/new-arrival/products/crusta-plus-insect-chips-40-g",
       "img": "aquarium-boutique-03.jpg",
-      "price_eur": 12.99
+      "price_eur": 9.99
     },
     {
       "shop": "Aquarium Boutique",
-      "name": "Arka myAqua380 Reverse Osmosis System (до 380 л/ден)",
-      "price_bgn": 121.24,
+      "name": "Aquadeco Finger-Wood L 40–50 cm – Natural Aquarium Wood",
+      "price_bgn": 58.66,
       "price_from": false,
-      "url": "https://aquarium-boutique.com/collections/new-arrival/products/arka-myaqua380-reverse-osmosis-system-up-to-380-l-day",
+      "url": "https://aquarium-boutique.com/collections/new-arrival/products/aquadeco-finger-wood-l-40-50-cm",
       "img": "aquarium-boutique-04.jpg",
-      "price_eur": 61.99
+      "price_eur": 29.99
     },
     {
       "shop": "Aquarium Boutique",
-      "name": "Me CO2 Regulator Ultra – CO2 Regulator with Solenoid",
-      "price_bgn": 273.8,
+      "name": "Aqua & Terra Glass Inflow/Outflow Set 16 mm – Lily Pipes",
+      "price_bgn": 64.52,
       "price_from": false,
-      "url": "https://aquarium-boutique.com/collections/new-arrival/products/me-co2-regulator-ultra",
+      "url": "https://aquarium-boutique.com/collections/new-arrival/products/aqua-terra-glass-inlet-outlet-wheels-16-mm",
       "img": "aquarium-boutique-05.jpg",
-      "price_eur": 139.99
-    },
-    {
-      "shop": "Аква Зона",
-      "name": "DVS UV Lamp 75W Потопяема UVC лампа за езеро",
-      "price_bgn": 817.54,
-      "price_from": false,
-      "url": "https://akvazona.eu/p/potopyaema-uv-c-lampa-lightech-75w-komplekt/",
-      "img": "akva-zona-01.jpeg",
-      "price_eur": 418.0
-    },
-    {
-      "shop": "Аква Зона",
-      "name": "DVS ECO22 Гравитационен барабанен филтър",
-      "price_bgn": 5003.01,
-      "price_from": false,
-      "url": "https://akvazona.eu/p/dvs-eco22-gravitatsionen-barabanen-filtar-do-22-m³-koi-ezera/",
-      "img": "akva-zona-02.jpeg",
-      "price_eur": 2558.0
-    },
-    {
-      "shop": "Аква Зона",
-      "name": "eSHa Cryptoplus тор за водни растения",
-      "price_bgn": 25.19,
-      "price_from": false,
-      "url": "https://akvazona.eu/p/esha-cryptoplus-tor-buuster-uskoryavasht-rastezha-na-vodnite-rastenia/",
-      "img": "akva-zona-03.jpg",
-      "price_eur": 12.88
-    },
-    {
-      "shop": "Аква Зона",
-      "name": "Aqua Nova мрежички с цип за филтърна медия, 5 размера",
-      "price_bgn": 2.35,
-      "price_from": true,
-      "url": "https://akvazona.eu/p/mrezhichki-s-tsip-za-filtarna-media-aqua-nova-5-razmera-za-optimalna-poddrazhka-na-akvarium/",
-      "img": "akva-zona-04.jpg",
-      "price_eur": 1.2
-    },
-    {
-      "shop": "Аква Зона",
-      "name": "DVS UV Lamp 42W Потопяема UVC лампа за езеро",
-      "price_bgn": 776.46,
-      "price_from": false,
-      "url": "https://akvazona.eu/p/dvs-uv-lamp-42w-potopyaema-uvc-lampa-za-chista-voda-v-ezero/",
-      "img": "akva-zona-05.jpeg",
-      "price_eur": 397.0
-    },
-    {
-      "shop": "Еуфория",
-      "name": "Easy-Life Aquamaker 100 ml кондиционер за чешмяна вода",
-      "price_bgn": 7.73,
-      "price_from": false,
-      "url": "https://zooeuforia.bg/easy-life-aquamaker-100-ml-%D0%BA%D0%BE%D0%BD%D0%B4%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%B5%D1%80-%D0%B7%D0%B0-%D1%87%D0%B5%D1%88%D0%BC%D1%8F%D0%BD%D0%B0-%D0%B2%D0%BE%D0%B4%D0%B0/",
-      "img": "euforia-01.jpg",
-      "price_eur": 3.95
-    },
-    {
-      "shop": "Еуфория",
-      "name": "Easy-Life Aquamaker 1000 ml кондиционер за чешмяна вода",
-      "price_bgn": 32.66,
-      "price_from": false,
-      "url": "https://zooeuforia.bg/easy-life-aquamaker-1000-ml-%D0%BA%D0%BE%D0%BD%D0%B4%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%B5%D1%80-%D0%B7%D0%B0-%D1%87%D0%B5%D1%88%D0%BC%D1%8F%D0%BD%D0%B0-%D0%B2%D0%BE%D0%B4%D0%B0/",
-      "img": "euforia-02.jpg",
-      "price_eur": 16.7
-    },
-    {
-      "shop": "Еуфория",
-      "name": "Easy-Life EasyStart 100 ml стартиращи бактерии за аквариум",
-      "price_bgn": 7.73,
-      "price_from": false,
-      "url": "https://zooeuforia.bg/easy-life-easystart-100-ml-%D1%81%D1%82%D0%B0%D1%80%D1%82%D0%B8%D1%80%D0%B0%D1%89%D0%B8-%D0%B1%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D0%B8-%D0%B7%D0%B0-%D0%B0%D0%BA%D0%B2%D0%B0%D1%80%D0%B8%D1%83%D0%BC/",
-      "img": "euforia-03.jpg",
-      "price_eur": 3.95
-    },
-    {
-      "shop": "Еуфория",
-      "name": "Easy-Life EasyStart 1000 ml стартиращи бактерии за аквариум",
-      "price_bgn": 32.66,
-      "price_from": false,
-      "url": "https://zooeuforia.bg/easy-life-easystart-1000-ml-%D1%81%D1%82%D0%B0%D1%80%D1%82%D0%B8%D1%80%D0%B0%D1%89%D0%B8-%D0%B1%D0%B0%D0%BA%D1%82%D0%B5%D1%80%D0%B8%D0%B8-%D0%B7%D0%B0-%D0%B0%D0%BA%D0%B2%D0%B0%D1%80%D0%B8%D1%83%D0%BC/",
-      "img": "euforia-04.jpg",
-      "price_eur": 16.7
-    },
-    {
-      "shop": "Еуфория",
-      "name": "Easy-Life Filter Medium 100 ml течен филтър за аквариум",
-      "price_bgn": 7.73,
-      "price_from": false,
-      "url": "https://zooeuforia.bg/easy-life-filter-medium-100-ml-%D1%82%D0%B5%D1%87%D0%B5%D0%BD-%D1%84%D0%B8%D0%BB%D1%82%D1%8A%D1%80-%D0%B7%D0%B0-%D0%B0%D0%BA%D0%B2%D0%B0%D1%80%D0%B8%D1%83%D0%BC/",
-      "img": "euforia-05.jpg",
-      "price_eur": 3.95
+      "price_eur": 32.99
     },
     {
       "shop": "Зоохрани",
-      "name": "Храна за дънни рибки DR. BASSLEER BIOFISH FOOD BETTER TABS",
-      "price_bgn": 14.86,
-      "price_eur": 7.6,
-      "price_from": true,
-      "url": "https://zoohrani.com/better-tabs-dr-bassleer-biofish-food",
-      "img": "zoohrani-01.jpg"
-    },
-    {
-      "shop": "Зоохрани",
-      "name": "Храна за рибки DR. BASSLEER BIOFISH FOOD BABY+NANO",
-      "price_bgn": 29.53,
-      "price_eur": 15.1,
-      "price_from": true,
-      "url": "https://zoohrani.com/baby-nano-dr-bassleer-biofish-food",
-      "img": "zoohrani-02.jpg"
-    },
-    {
-      "shop": "Зоохрани",
-      "name": "DR. BASSLEER POWER-FISH - Подсилващ имунитета витаминен комплекс за риби",
-      "price_bgn": 13.81,
-      "price_eur": 7.06,
-      "price_from": false,
-      "url": "https://zoohrani.com/dr-bassleer-power-fish-podsilvasht-imuniteta-vitaminen-kompleks-za-ribi",
-      "img": "zoohrani-03.jpg"
-    },
-    {
-      "shop": "Зоохрани",
-      "name": "Храна за скариди с чесън Dr. Bassleer BF SHRIMP STICKS GARLIC - 60гр.",
+      "name": "Dr. Bassleer BF Shrimp Sticks Acai",
       "price_bgn": 13.89,
-      "price_eur": 7.1,
       "price_from": false,
-      "url": "https://zoohrani.com/hrana-za-skaridi-s-chesan-dr-bassleer-bf-shrimp-sticks-garlic-60gr",
-      "img": "zoohrani-04.jpg"
+      "url": "https://zoohrani.com/dr-bassleer-shrimp-sticks-acai-naturalna-hrana-za-akvariumni-skaridi",
+      "img": "zoohrani-01.webp",
+      "price_eur": 7.1
     },
     {
       "shop": "Зоохрани",
-      "name": "Храна за рибки DR. BASSLEER BIOFISH FOOD PROFESSIONAL TREAT",
-      "price_bgn": 95.84,
-      "price_eur": 49.0,
+      "name": "DR. BASSLEER BIOFISH FOOD ALOE",
+      "price_bgn": 14.86,
+      "price_from": true,
+      "url": "https://zoohrani.com/aloe-dr-bassleer-biofish-food",
+      "img": "zoohrani-02.webp",
+      "price_eur": 7.6
+    },
+    {
+      "shop": "Зоохрани",
+      "name": "DR. BASSLEER BIOFISH FOOD REGULAR 6 кг",
+      "price_bgn": 316.84,
       "price_from": false,
-      "url": "https://zoohrani.com/professional-treat-dr-bassleer-biofish-food",
-      "img": "zoohrani-05.jpg"
+      "url": "https://zoohrani.com/dr-bassleer-biofish-food-regular-hrana-za-dekorativni-ribki-6kg-za-fermi-i-razvadchitsi",
+      "img": "zoohrani-03.webp",
+      "price_eur": 162.0
+    },
+    {
+      "shop": "Зоохрани",
+      "name": "Dr. Bassleer BF Shrimp Sticks Chlorella 60 гр",
+      "price_bgn": 13.89,
+      "price_from": false,
+      "url": "https://zoohrani.com/visokokachestvena-hrana-za-skaridi-dr-bassleer-bf-shrimp-sticks-chlorella-60gr",
+      "img": "zoohrani-04.webp",
+      "price_eur": 7.1
+    },
+    {
+      "shop": "Зоохрани",
+      "name": "DR. BASSLEER ACAI",
+      "price_bgn": 14.86,
+      "price_from": true,
+      "url": "https://zoohrani.com/acai-dr-bassleer-biofish-food",
+      "img": "zoohrani-05.webp",
+      "price_eur": 7.6
+    },
+    {
+      "shop": "Aqua Life",
+      "name": "Аквариум за бета — Aquael Betta Kit - Tank + Plant + Gravel",
+      "price_bgn": 39.02,
+      "price_from": false,
+      "url": "https://aqualife.bg/%D0%B0%D0%BA%D0%B2%D0%B0%D1%80%D0%B8%D1%83%D0%BC_%D0%B7%D0%B0_%D0%B1%D0%B5%D1%82%D0%B0_aquael_betta_kit_tank_plant_gravel-30113.html",
+      "img": "aqua-life-01.jpg",
+      "price_eur": 19.95
+    },
+    {
+      "shop": "Aqua Life",
+      "name": "TERRA PUMP — дренажна помпа за водни местообитания (Zoo Med)",
+      "price_bgn": 159.4,
+      "price_from": false,
+      "url": "https://aqualife.bg/terra_pump_%D0%B4%D1%80%D0%B5%D0%BD%D0%B0%D0%B6%D0%BD%D0%B0_%D0%BF%D0%BE%D0%BC%D0%BF%D0%B0_%D0%B7%D0%B0_%D0%B2%D0%BE%D0%B4%D0%BD%D0%B8_%D0%BC%D0%B5%D1%81%D1%82%D0%BE%D0%BE%D0%B1%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F-39373.html",
+      "img": "aqua-life-02.jpg",
+      "price_eur": 81.5
+    },
+    {
+      "shop": "Aqua Life",
+      "name": "Декорация за аквариум (13,9×7×9,5 см)",
+      "price_bgn": 24.45,
+      "price_from": false,
+      "url": "https://aqualife.bg/%D0%B4%D0%B5%D0%BA%D0%BE%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%B7%D0%B0_%D0%B0%D0%BA%D0%B2%D0%B0%D1%80%D0%B8%D1%83%D0%BC-42913.html",
+      "img": "aqua-life-03.jpeg",
+      "price_eur": 12.5
+    },
+    {
+      "shop": "Aqua Life",
+      "name": "Водна костенурка — Pseudemys nelsoni",
+      "price_bgn": 62.59,
+      "price_from": false,
+      "url": "https://aqualife.bg/%D0%B2%D0%BE%D0%B4%D0%BD%D0%B0_%D0%BA%D0%BE%D1%81%D1%82%D0%B5%D0%BD%D1%83%D1%80%D0%BA%D0%B0_pseudemys_nelsoni-24683.html",
+      "img": "aqua-life-04.jpg",
+      "price_eur": 32.0
+    },
+    {
+      "shop": "Еуфория",
+      "name": "Въздушна помпа Hailea ACO 6600 — 120 л/ч",
+      "price_bgn": 13.5,
+      "price_from": false,
+      "url": "https://zooeuforia.bg/%D1%80%D0%B8%D0%B1%D0%B8/%D0%B2%D1%8A%D0%B7%D0%B4%D1%83%D1%88%D0%BD%D0%B0-%D0%BF%D0%BE%D0%BC%D0%BF%D0%B0-hailea-aco-6600/",
+      "img": "euforia-01.jpg",
+      "price_eur": 6.9
+    },
+    {
+      "shop": "Еуфория",
+      "name": "Въздушна помпа Hailea ACO 6602 — 240 л/ч",
+      "price_bgn": 18.97,
+      "price_from": false,
+      "url": "https://zooeuforia.bg/%D1%80%D0%B8%D0%B1%D0%B8/%D0%B2%D1%8A%D0%B7%D0%B4%D1%83%D1%88%D0%BD%D0%B0-%D0%BF%D0%BE%D0%BC%D0%BF%D0%B0-hailea-aco-6602/",
+      "img": "euforia-02.jpg",
+      "price_eur": 9.7
+    },
+    {
+      "shop": "Еуфория",
+      "name": "Въздушна помпа Hailea ACO 7700",
+      "price_bgn": 15.55,
+      "price_from": false,
+      "url": "https://zooeuforia.bg/%D1%80%D0%B8%D0%B1%D0%B8/%D0%B2%D1%8A%D0%B7%D0%B4%D1%83%D1%88%D0%BD%D0%B0-%D0%BF%D0%BE%D0%BC%D0%BF%D0%B0-hailea-aco-7700/",
+      "img": "euforia-03.jpg",
+      "price_eur": 7.95
+    },
+    {
+      "shop": "Еуфория",
+      "name": "Въздушна помпа Marina 100 — 85 л/ч (Hagen)",
+      "price_bgn": 25.23,
+      "price_from": false,
+      "url": "https://zooeuforia.bg/%D1%80%D0%B8%D0%B1%D0%B8/%D0%B2%D1%8A%D0%B7%D0%B4%D1%83%D1%88%D0%BD%D0%B0-%D0%BF%D0%BE%D0%BC%D0%BF%D0%B0-marina-100/",
+      "img": "euforia-04.jpg",
+      "price_eur": 12.9
+    },
+    {
+      "shop": "Еуфория",
+      "name": "Вътрешен филтър Hailea RP 400",
+      "price_bgn": 26.4,
+      "price_from": false,
+      "url": "https://zooeuforia.bg/%D1%80%D0%B8%D0%B1%D0%B8/%D0%B2%D1%8A%D1%82%D1%80%D0%B5%D1%88%D0%B5%D0%BD-%D1%84%D0%B8%D0%BB%D1%82%D1%8A%D1%80-hailea-rp-400/",
+      "img": "euforia-05.jpg",
+      "price_eur": 13.5
+    },
+    {
+      "shop": "Ниагара",
+      "name": "Cryptocoryne wendtii Tropica",
+      "price_bgn": 9.99,
+      "price_from": false,
+      "url": "https://aqua-zooshop.com/produkt/cryptocoryne-wendtii-tropica/",
+      "img": "niagara-01.png",
+      "price_eur": 5.11
+    },
+    {
+      "shop": "Ниагара",
+      "name": "Императорска тетра Кери Синя",
+      "price_bgn": 3.52,
+      "price_from": false,
+      "url": "https://aqua-zooshop.com/produkt/%d0%b8%d0%bc%d0%bf%d0%b5%d1%80%d0%b0%d1%82%d0%be%d1%80%d1%81%d0%ba%d0%b0-%d1%82%d0%b5%d1%82%d1%80%d0%b0-%d0%ba%d0%b5%d1%80%d0%b8-%d1%81%d0%b8%d0%bd%d1%8f/",
+      "img": "niagara-02.webp",
+      "price_eur": 1.8
+    },
+    {
+      "shop": "Ниагара",
+      "name": "LED Осветление за аквариум 30-45см",
+      "price_bgn": 58.67,
+      "price_from": false,
+      "url": "https://aqua-zooshop.com/produkt/led-%d0%be%d1%81%d0%b2%d0%b5%d1%82%d0%bb%d0%b5%d0%bd%d0%b8%d0%b5-%d0%b7%d0%b0-%d0%b0%d0%ba%d0%b2%d0%b0%d1%80%d0%b8%d1%83%d0%bc-30-45%d1%81%d0%bc/",
+      "img": "niagara-03.jpg",
+      "price_eur": 30.0
+    },
+    {
+      "shop": "Ниагара",
+      "name": "Външен филтър SunSun HW304B / с UV лампа-9 W/",
+      "price_bgn": 280.0,
+      "price_from": false,
+      "url": "https://aqua-zooshop.com/produkt/%d0%b2%d1%8a%d0%bd%d1%88%d0%b5%d0%bd-%d1%84%d0%b8%d0%bb%d1%82%d1%8a%d1%80-sunsun-hw304b-%d1%81-uv-%d0%bb%d0%b0%d0%bc%d0%bf%d0%b0-9-w/",
+      "img": "niagara-04.jpg",
+      "price_eur": 143.16
+    },
+    {
+      "shop": "Ниагара",
+      "name": "Аквариум Aquael Leddy Day&Night Plus 40",
+      "price_bgn": 218.99,
+      "price_from": false,
+      "url": "https://aqua-zooshop.com/produkt/a%d0%ba%d0%b2%d0%b0%d1%80%d0%b8%d1%83%d0%bc-aquael-leddy-daynight-plus-40/",
+      "img": "niagara-05.webp",
+      "price_eur": 111.97
+    },
+    {
+      "shop": "Fish & Pets zone",
+      "name": "34л. Оборудван аквариум RS-420B с LED осветление и филтрация",
+      "price_bgn": 87.5,
+      "price_from": false,
+      "url": "https://aquapetshop.com/bg-product-details-13525.html",
+      "img": "fish-pets-zone-01.webp",
+      "price_eur": 44.74,
+      "old_price_bgn": 125.0,
+      "old_price_eur": 63.91
+    },
+    {
+      "shop": "Fish & Pets zone",
+      "name": "55л. Оборудван аквариум RS-500B с LED осветление и филтрация",
+      "price_bgn": 108.49,
+      "price_from": false,
+      "url": "https://aquapetshop.com/bg-product-details-13526.html",
+      "img": "fish-pets-zone-02.webp",
+      "price_eur": 55.47,
+      "old_price_bgn": 155.0,
+      "old_price_eur": 79.25
+    },
+    {
+      "shop": "Fish & Pets zone",
+      "name": "Вътрешен филтър за аквариум RS Electrical RS-718А",
+      "price_bgn": 35.69,
+      "price_from": false,
+      "url": "https://aquapetshop.com/bg-product-details-13527.html",
+      "img": "fish-pets-zone-03.jpg",
+      "price_eur": 18.25
+    },
+    {
+      "shop": "Fish & Pets zone",
+      "name": "Сифон за аквариум Jeneca AS-999",
+      "price_bgn": 9.51,
+      "price_from": false,
+      "url": "https://aquapetshop.com/bg-product-details-13534.html",
+      "img": "fish-pets-zone-04.jpg",
+      "price_eur": 4.86
+    },
+    {
+      "shop": "Fish & Pets zone",
+      "name": "Магнит за почистване на аквариум голям (Resun MB-L)",
+      "price_bgn": 21.4,
+      "price_from": false,
+      "url": "https://aquapetshop.com/bg-product-details-13537.html",
+      "img": "fish-pets-zone-05.png",
+      "price_eur": 10.94
+    },
+    {
+      "shop": "Аква Зона",
+      "name": "SOBO T-390F акрилен аквариум 35 л, черен",
+      "price_bgn": 156.08,
+      "price_from": false,
+      "url": "https://akvazona.eu/p/sobo-t-390f-akrilen-akvarium-35-l-s-filtar-led-osvetlenie-i-kapak-cheren/",
+      "img": "akva-zona-01.jpg",
+      "price_eur": 79.8
+    },
+    {
+      "shop": "Аква Зона",
+      "name": "SOBO T-290F акрилен аквариум 17 л, черен",
+      "price_bgn": 117.74,
+      "price_from": false,
+      "url": "https://akvazona.eu/p/sobo-t-290f-akrilen-akvarium-17-l-s-filtar-led-osvetlenie-i-kapak-cheren/",
+      "img": "akva-zona-02.webp",
+      "price_eur": 60.2
+    },
+    {
+      "shop": "Аква Зона",
+      "name": "SOBO T-240F акрилен аквариум 9 л, черен",
+      "price_bgn": 87.62,
+      "price_from": false,
+      "url": "https://akvazona.eu/p/sobo-t-240f-akrilen-akvarium-9-l-s-filtar-led-osvetlenie-i-kapak-cheren/",
+      "img": "akva-zona-03.png",
+      "price_eur": 44.8
+    },
+    {
+      "shop": "Аква Зона",
+      "name": "Естествена декорация корени XXL 80-100 см",
+      "price_bgn": 45.38,
+      "price_from": false,
+      "url": "https://akvazona.eu/p/estestvena-dekoratsia-za-akvarium-koreni-kamani-xxl-80-100-sm-tsena-za-1-kg/",
+      "img": "akva-zona-04.png",
+      "price_eur": 23.2
+    },
+    {
+      "shop": "Аква Зона",
+      "name": "SV 2000 Super Vital Natural кайма за дискус 200 г",
+      "price_bgn": 12.71,
+      "price_from": false,
+      "url": "https://akvazona.eu/p/sv-2000-super-vital-natural-naturalna-kayma-za-diskus-200-g/",
+      "img": "akva-zona-05.webp",
+      "price_eur": 6.5
+    },
+    {
+      "shop": "Акватика",
+      "name": "Colombo KH plus 2500ml — повишава карбонатна твърдост",
+      "price_bgn": 63.96,
+      "price_from": false,
+      "url": "https://www.aquatica-bg.com/colombo-kh-plus-2500ml-%D0%BF%D0%BE%D0%B2%D0%B8%D1%88%D0%B0%D0%B2%D0%B0-%D0%BA%D0%B0%D1%80%D0%B1%D0%BE%D0%BD%D0%B0%D1%82%D0%BD%D0%B0-%D1%82%D0%B2%D1%8A%D1%80%D0%B4%D0%BE%D1%81%D1%82",
+      "img": "akvatika-01.png",
+      "price_eur": 32.7
+    },
+    {
+      "shop": "Акватика",
+      "name": "Filtreau UV-C Compact 75W",
+      "price_bgn": 389.99,
+      "price_from": false,
+      "url": "https://www.aquatica-bg.com/filtreau-uv-c-compact-75w",
+      "img": "akvatika-02.png",
+      "price_eur": 199.4
+    },
+    {
+      "shop": "Акватика",
+      "name": "Аквариум AquaEL GLOSSY 150",
+      "price_bgn": 1848.26,
+      "price_from": false,
+      "url": "https://www.aquatica-bg.com/%D0%90%D0%BA%D0%B2%D0%B0%D1%80%D0%B8%D1%83%D0%BC-aquael-glossy-150",
+      "img": "akvatika-03.jpg",
+      "price_eur": 945.0
+    },
+    {
+      "shop": "Акватика",
+      "name": "Аквариум Ciano Aqua 30",
+      "price_bgn": 134.99,
+      "price_from": false,
+      "url": "https://www.aquatica-bg.com/%D0%90%D0%BA%D0%B2%D0%B0%D1%80%D0%B8%D1%83%D0%BC-ciano-aqua-30",
+      "img": "akvatika-04.png",
+      "price_eur": 69.02
+    },
+    {
+      "shop": "Акватика",
+      "name": "JBL Pond Thermometer — термометър за езера",
+      "price_bgn": 20.01,
+      "price_from": false,
+      "url": "https://www.aquatica-bg.com/jbl-pond-thermometer-%D1%82%D0%B5%D1%80%D0%BC%D0%BE%D0%BC%D0%B5%D1%82%D1%8A%D1%80-%D0%B7%D0%B0-%D0%B5%D0%B7%D0%B5%D1%80%D0%B0",
+      "img": "akvatika-05.png",
+      "price_eur": 10.23
     },
     {
       "shop": "Killiman Ltd",
@@ -736,149 +781,6 @@
       "url": "https://bazar.bg/obiava-44512959/watreshen-biohimichen-filtar",
       "img": "zoocenter-bazar-07.jpg",
       "source": "Bazar.bg"
-    },
-    {
-      "shop": "AquariumBG",
-      "name": "Аквариум Ciano Aqua 20, бял",
-      "price_eur": 44.58,
-      "old_price_bgn": 109.0,
-      "old_price_eur": 55.73,
-      "price_from": false,
-      "url": "https://aquarium.bg/akvarium-ciano-aqua-20-byal",
-      "img": "aquariumbg-promo-01.jpg",
-      "source": "ПРОМОЦИЯ"
-    },
-    {
-      "shop": "Aqua Life",
-      "name": "Вътрешен филтър Eheim Aqua 60",
-      "price_eur": 29.56,
-      "old_price_bgn": 77.0,
-      "old_price_eur": 39.37,
-      "price_from": false,
-      "url": "https://aqualife.bg/%D0%B2%D1%8A%D1%82%D1%80%D0%B5%D1%88%D0%B5%D0%BD_%D1%84%D0%B8%D0%BB%D1%82%D1%8A%D1%80_eheim_aqua_60-38523.html",
-      "img": "aqualife-promo-01.jpg",
-      "source": "ПРОМОЦИЯ"
-    },
-    {
-      "shop": "Aqua Life",
-      "name": "Happet филтърна гъба U-jet 3",
-      "price_eur": 9.62,
-      "old_price_bgn": 25.02,
-      "old_price_eur": 12.79,
-      "price_from": false,
-      "url": "https://aqualife.bg/happet_%D1%84%D0%B8%D0%BB%D1%82%D1%8A%D1%80%D0%BD%D0%B0_%D0%B3%D1%8A%D0%B1%D0%B0_u_jet_3-38543.html",
-      "img": "aqualife-promo-02.jpg",
-      "source": "ПРОМОЦИЯ"
-    },
-    {
-      "shop": "Aqua Life",
-      "name": "Zolux Africa baobab 17 см",
-      "price_eur": 12.07,
-      "old_price_bgn": 29.51,
-      "old_price_eur": 15.09,
-      "price_from": false,
-      "url": "https://aqualife.bg/zolux_africa_baobab_17cm-26163.html",
-      "img": "aqualife-promo-03.jpg",
-      "source": "ПРОМОЦИЯ"
-    },
-    {
-      "shop": "Aqua Life",
-      "name": "Zolux сифон S-25-40 см",
-      "price_eur": 6.14,
-      "old_price_bgn": 15.0,
-      "old_price_eur": 7.67,
-      "price_from": false,
-      "url": "https://aqualife.bg/zolux_%D1%81%D0%B8%D1%84%D0%BE%D0%BD_s_25_40cm-38563.html",
-      "img": "aqualife-promo-04.jpg",
-      "source": "ПРОМОЦИЯ"
-    },
-    {
-      "shop": "Аквадрийм",
-      "name": "Nymphea Lotus Pink / Red / Orange",
-      "price_eur": 14.99,
-      "old_price_bgn": 38.92,
-      "old_price_eur": 19.9,
-      "price_from": false,
-      "url": "https://aquadream.bg/produkt/nymphea-lotus-pink-%d0%bd%d0%b8%d0%bc%d1%84%d0%b5%d1%8f-%d0%bb%d0%be%d1%82%d1%83%d1%81-%d0%b7%d0%b0-%d0%b5%d0%b7%d0%b5%d1%80%d0%be-%d1%80%d0%be%d0%b7%d0%b0%d0%b2%d0%b0/",
-      "img": "aquadream-promo-01.jpg",
-      "source": "ПРОМОЦИЯ"
-    },
-    {
-      "shop": "Аквадрийм",
-      "name": "Snow Amano Shrimp (снежно бяла Аманова скарида)",
-      "price_eur": 3.9,
-      "old_price_bgn": 9.58,
-      "old_price_eur": 4.9,
-      "price_from": false,
-      "url": "https://aquadream.bg/produkt/snow-amano-shrimp-%d1%81%d0%bd%d0%b5%d0%b6%d0%bd%d0%be-%d0%b1%d1%8f%d0%bb%d0%b0-%d0%b0%d0%bc%d0%b0%d0%bd%d0%be%d0%b2%d0%b0-%d1%81%d0%ba%d0%b0%d1%80%d0%b8%d0%b4%d0%b0/",
-      "img": "aquadream-promo-02.jpg",
-      "source": "ПРОМОЦИЯ"
-    },
-    {
-      "shop": "Аквадрийм",
-      "name": "Koi Carp Banana Ginrin Grade A, 12 см+",
-      "price_eur": 34.9,
-      "old_price_bgn": 78.21,
-      "old_price_eur": 39.99,
-      "price_from": false,
-      "url": "https://aquadream.bg/produkt/koi-carp-banana-ginrin-grade-a-%d0%b5%d0%b7%d0%b5%d1%80%d0%bd%d0%b8-%d1%80%d0%b8%d0%b1%d0%ba%d0%b8-%d0%ba%d0%be%d0%b8-%d0%b1%d0%b0%d0%bd%d0%b0%d0%bd%d0%b0-%d0%b3%d0%b8%d0%bd%d1%80%d0%b8%d0%bd-12/",
-      "img": "aquadream-promo-03.jpg",
-      "source": "ПРОМОЦИЯ"
-    },
-    {
-      "shop": "Аквадрийм",
-      "name": "Anubias Barteri Barteri Tropica",
-      "price_eur": 7.99,
-      "old_price_bgn": 17.58,
-      "old_price_eur": 8.99,
-      "price_from": false,
-      "url": "https://aquadream.bg/produkt/anubias-caladifolia-tropica-%d0%b0%bd%d1%83%d0%b1%d0%b8%d0%b0%d1%81-%d0%ba%d0%b0%d0%bb%d0%b0%d0%b4%d0%b8%d1%84%d0%be%d0%bb%d0%b8%d1%8f-%d1%84%d0%b8%d1%80%d0%bc%d0%b0-%d1%82%d1%80%d0%be%d0%bf/",
-      "img": "aquadream-promo-04.jpg",
-      "source": "ПРОМОЦИЯ"
-    },
-    {
-      "shop": "Fish & Pets zone",
-      "name": "WEEK AQUA P600 Pro ver.3, LED осветление RGB+UVA",
-      "price_eur": 174.25,
-      "old_price_bgn": 400.95,
-      "old_price_eur": 205.0,
-      "price_from": false,
-      "url": "https://aquapetshop.com/en-product-details-13833.html",
-      "img": "fish-pets-zone-promo-01.jpg",
-      "source": "ПРОМОЦИЯ"
-    },
-    {
-      "shop": "AquariumBG",
-      "name": "Аквариум с поставка AquaEL UltraScape 90, бял",
-      "price_eur": 450.96,
-      "old_price_bgn": 1470.0,
-      "old_price_eur": 751.6,
-      "price_from": false,
-      "url": "https://aquarium.bg/akvarium-s-postavka-aquael-ultrascape-90-snow-255764-bg",
-      "img": "aquariumbg-promo-02.webp",
-      "source": "ПРОМОЦИЯ"
-    },
-    {
-      "shop": "AquariumBG",
-      "name": "Аквариум с поставка Fluval Siena 160, бял",
-      "price_eur": 850.79,
-      "old_price_bgn": 2080.01,
-      "old_price_eur": 1063.49,
-      "price_from": false,
-      "url": "https://aquarium.bg/akvarium-s-postavka-fluval-siena-160-18479-bg-2-7150",
-      "img": "aquariumbg-promo-03.webp",
-      "source": "ПРОМОЦИЯ"
-    },
-    {
-      "shop": "AquariumBG",
-      "name": "Аквариум с поставка Fluval Siena 330, бял",
-      "price_eur": 1223.27,
-      "old_price_bgn": 3190.0,
-      "old_price_eur": 1631.02,
-      "price_from": false,
-      "url": "https://aquarium.bg/akvarium-s-postavka-fluval-siena-330-byal-18478-bg",
-      "img": "aquariumbg-promo-04.webp",
-      "source": "ПРОМОЦИЯ"
     }
   ]
 }
