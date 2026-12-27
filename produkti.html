@@ -113,6 +113,10 @@ footer a{color:#fff}
 
 .products-search{max-width:44rem;margin:0 auto 1rem}
 .products-search input{width:100%;padding:.8rem 1rem;font-size:1.05rem;border:2px solid var(--teal);border-radius:.6rem}
+.products-search-row{display:flex;gap:.5rem;align-items:stretch}
+.products-search-row input{flex:1;min-width:0;width:auto}
+#google-search{background:var(--teal);color:#fff;border:2px solid var(--teal);border-radius:.6rem;padding:.8rem .9rem;font-size:.95rem;font-weight:700;cursor:pointer;white-space:nowrap}
+#google-search:disabled{opacity:.45;cursor:not-allowed}
 .products-info{color:var(--muted);font-size:.9rem;text-align:center;min-height:1.2em;margin:.4rem 0 0}
 .pagination{display:flex;flex-wrap:wrap;gap:.4rem;justify-content:center;margin:1rem 0 .4rem}
 .page-btn{background:#fff;color:var(--teal-dark);border:1px solid var(--line);border-radius:.5rem;padding:.45rem .8rem;font-size:.95rem;font-weight:700;cursor:pointer;min-width:2.6rem}
@@ -168,7 +172,10 @@ footer a{color:#fff}
   <p class="sec-intro">Всички продукти от онлайн магазините и обяви в OLX и Bazar.bg на участници в каталога — разбъркани по участници при всяко отваряне. Първа страница — 10 продукта, всяка следваща — по 20. Натиснете върху продукта, за да го видите в магазина или в обявата.</p>
   <div class="products-search">
     <label for="pq" style="position:absolute;left:-9999px">Търсене в продуктите</label>
-    <input id="pq" type="search" placeholder="Търси в продуктите — напр. аквариум, храна, Ciano…" autocomplete="off">
+    <div class="products-search-row">
+      <input id="pq" type="search" placeholder="Търси в продуктите — напр. аквариум, храна, Ciano…" autocomplete="off">
+      <button type="button" id="google-search" title="Разширено търсене в Google — търси заявката из сайтовете на всички магазини от каталога" disabled>Разширено търсене</button>
+    </div>
     <p class="products-info" id="product-info"></p>
   </div>
   <div class="product-grid" id="product-grid"></div>
@@ -262,6 +269,25 @@ footer a{color:#fff}
     {name: 'Акватика', url: 'https://www.aquatica-bg.com/index.php?route=product/search&search='},
     {name: 'Аква Зона', url: 'https://akvazona.eu/?s='}
   ];
+  // Разширено търсене в Google (27.12.2026, Йордан): бутон край
+  // търсачката, отваря Google с готова заявка, ограничена до сайтовете
+  // на всички 12 онлайн магазина от каталога (site: ... OR site: ...).
+  // Безплатно е и е по начина на Google — резултатите се показват на
+  // страницата на Google, с неговите реклами. Работи и за магазините,
+  // чието собствено търсене не позволява директна връзка.
+  var GOOGLE_SITES = ['aquarium.bg','aquadream.bg','kuksaqua.com','aquav.bg','aquarium-boutique.com','zoohrani.com','aqualife.bg','zooeuforia.bg','aqua-zooshop.com','aquapetshop.com','akvazona.eu','aquatica-bg.com'];
+  var googleBtn = document.getElementById('google-search');
+  function updateGoogleBtn(){ if(googleBtn) googleBtn.disabled = !q.value.trim(); }
+  if(googleBtn) googleBtn.addEventListener('click', function(){
+    var raw = q.value.trim();
+    if(!raw){ q.focus(); return; }
+    var query = raw + ' (' + GOOGLE_SITES.map(function(d){ return 'site:' + d; }).join(' OR ') + ')';
+    var a = document.createElement('a');
+    a.href = 'https://www.google.com/search?q=' + encodeURIComponent(query);
+    a.target = '_blank'; a.rel = 'noopener'; a.click();
+  });
+  if(q) q.addEventListener('input', updateGoogleBtn);
+  updateGoogleBtn();
   var byUrl = {};
   PRODUCTS.forEach(function(p){ byUrl[p.url] = p; });
   function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
